@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1210" media="(prefers-color-scheme: dark)">
+<title>编程社团面试题 · 瓜田存档</title>
+<meta name="description" content="出完题我感觉我们社团大概是没人了 满足以下任意要求可以成为我们社团的联合创始人 从Python3和前端部分任选5题回答正确 从Python3部分任选3题或前端部分任选4题回答正确（不可混选） 正确回答…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg transform='rotate(-20 32 30)'%3E%3Cpath d='M4 22h56a28 28 0 0 1-56 0Z' fill='%231d7a4c'/%3E%3Cpath d='M7.5 22h49a24.5 24.5 0 0 1-49 0Z' fill='%23cfeec0'/%3E%3Cpath d='M10.5 22h43a21.5 21.5 0 0 1-43 0Z' fill='%23ef4b50'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css?v=mxgdee6f">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 64 64"><g transform="rotate(-20 32 30)"><path d="M4 22h56a28 28 0 0 1-56 0Z" fill="#1d7a4c"/><path d="M7.5 22h49a24.5 24.5 0 0 1-49 0Z" fill="#cfeec0"/><path d="M10.5 22h43a21.5 21.5 0 0 1-43 0Z" fill="#ef4b50"/><path d="M10.5 22h43" stroke="#f7838a" stroke-width="2"/><g fill="#1b201d"><ellipse cx="21" cy="29" rx="1.7" ry="2.7" transform="rotate(-25 21 29)"/><ellipse cx="32" cy="34" rx="1.7" ry="2.7"/><ellipse cx="43" cy="29" rx="1.7" ry="2.7" transform="rotate(25 43 29)"/><ellipse cx="26.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(-15 26.5 38.5)"/><ellipse cx="37.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(15 37.5 38.5)"/></g></g></symbol></svg>
+<div class="progress" data-progress></div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../index.html"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg><span class="brand-text"><span class="brand-name">瓜田存档</span><span class="brand-sub">QA · ARCHIVE</span></span></a>
+    <div class="top-actions">
+      <button type="button" class="search-btn" data-search-open aria-label="搜索（快捷键 /）"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd>/</kbd></button>
+      <nav class="nav"><a href="../index.html">首页</a><a href="../articles.html" class="active" aria-current="page">文章</a><a href="../users.html">用户</a></nav>
+    </div>
+  </div>
+</header>
+<main class="main">
+<div class="wrap narrow">
+<article class="card article">
+  <nav class="crumbs"><a href="../articles.html">全部文章</a><span>/</span><span>#11929</span></nav>
+  <h1 class="article-title">编程社团面试题</h1>
+  <div class="byline">
+    <span class="avatar md" style="--h:339" aria-hidden="true">D</span>
+    <div class="byline-main"><div class="byline-name"><a class="user-link" href="../u/5.html">dw</a></div>
+    <div class="byline-meta"><time>2022-06-10 01:37</time><span>编辑于 2022-06-10 07:57</span><span class="tag warn" title="原始状态码">状态 -3</span></div></div>
+    <a href="#comments"><span class="pill hot">28</span></a>
+  </div>
+  <div class="prose"><p><del>出完题我感觉我们社团大概是没人了</del></p>
+<p>满足以下任意要求可以成为我们社团的<strong>联合创始人</strong></p>
+<ol>
+<li>从Python3和前端部分任选5题回答正确</li>
+<li>从Python3部分任选3题或前端部分任选4题回答正确（不可混选）</li>
+<li>正确回答其它相关知识简答部分的10题</li>
+<li>从Python3和前端部分任选4题回答正确，正确回答其它相关知识简答部分的5题</li>
+<li>从Python3和前端部分任选3题回答正确，正确回答其它相关知识简答部分的7题</li>
+</ol>
+<p>从所有题目中任选五道题作答，即可加入我们开发团队一起贡献代码/学习。</p>
+<blockquote>
+<p>虽然我们是一个项目社团，但是也会对必要知识做讲授！</p>
+</blockquote>
+<h2>Python3</h2>
+<h3>1. 请阅读程序，说出程序的输出</h3>
+<pre><code class="language-python">a, b, c = 1, 2, 3
+def main(a):
+    b = a
+    return a
+print(main(100), b)
+</code></pre>
+<ul>
+<li>A. 1 2</li>
+<li>B. 100 2</li>
+<li>C. 1 100</li>
+<li>D. 100 100</li>
+</ul>
+<h3>2. 请阅读程序，说出程序的输出</h3>
+<pre><code class="language-python">class A:
+    chinese = '你好'
+    english = 'Hello'
+    def __init__(self, chinese):
+        self.chinese = chinese
+
+a = A('晚上好')
+a.chinese = '早上好'
+print(a.chinese, a.english)
+</code></pre>
+<ul>
+<li>A. 你好 Hello</li>
+<li>B. 早上好 Hello</li>
+<li>C. 晚上好 Hello</li>
+<li>D. 早上好 晚上好</li>
+</ul>
+<h3>3. 请阅读程序，说出程序的输出</h3>
+<pre><code class="language-python">class Father:
+    id: int
+    name: str
+    living: bool
+    def __str__(self):
+        return f"{self.name}"
+
+class Son(Father):
+    age: int
+    def __init__(self, name):
+        self.name = name
+
+a = Son('QA瓜田')
+print(a)
+</code></pre>
+<p>输出：_________</p>
+<h3>4. 请阅读程序，说出程序的输出</h3>
+<p>这道题太难了我也不会、、大家图一乐吧[破涕为笑]</p>
+<pre><code class="language-python"># a.py
+
+x = 1
+
+def print_x():
+    print(x)
+
+def plus_x():
+    global x
+    x += 1
+</code></pre>
+<pre><code class="language-python"># b.py
+
+import a
+from a import print_x, x, plus_x
+
+a.x = 10
+print_x()
+plus_x()
+print(x, a.x)
+print_x()
+</code></pre>
+<h2>前端</h2>
+<h3>1. 请读下方HTML+CSS代码，绘制出其渲染出的</h3>
+<p>（防国家一级抬杠运动员）设备UA：Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/102.0.5005.63 Safari/537.36；可用渲染屏幕尺寸：1920*1080像素</p>
+<pre><code class="language-html">&lt;html&gt;
+    &lt;head&gt;
+        &lt;style&gt;
+            div {
+                background-color: lightgrey;
+                width: 300px;
+                border: 5px solid green;
+                padding: 25px;
+                margin: 425px;
+            }
+        &lt;/style&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;h2&gt;盒子模型演示&lt;/h2&gt;
+
+        &lt;p&gt;
+            CSS盒模型本质上是一个盒子，封装周围的HTML元素。
+            它包括：边距，边框，填充，和实际内容。
+        &lt;/p&gt;
+
+        &lt;div&gt;这里是盒子内的实际内容。&lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+<h3>2. 说出下列HTML语句的作用</h3>
+<pre><code class="language-html">&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+&lt;link rel="stylesheet" href="https://cdn.staticfile.org/twitter-bootstrap/4.3.1/css/bootstrap.min.css" /&gt;
+&lt;script src="//cdn.yixiangzhilv.com/js/yxzl.js" type="module"&gt;&lt;/script&gt;
+</code></pre>
+<h3>3. 说出下列路径转换为绝对路径后的值</h3>
+<p>假设当前网页地址为 <code>https://gt.yxzl.top/test/index.html</code></p>
+<pre><code>./about.html
+//cdn.yixiangzhilv.com/js/yxzl.js
+/favicon.ico
+</code></pre>
+<h3>4. JS阅读程序写结果</h3>
+<p>在第一个输入框中填写 <code>5</code>，第二个输入框中填写 <code>20</code>，点击“提交”按钮，请问在按钮下方会显示出什么文字？</p>
+<pre><code class="language-javascript">&lt;input id="numb" /&gt;
+&lt;input name="numb" /&gt;
+&lt;button type="button" onclick="myFunction()"&gt;提交&lt;/button&gt;
+
+&lt;p id="demo"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+function myFunction() {
+    let x, text;
+    x = document.getElementById("numb").value;
+    if (isNaN(x) || x &lt; 1 || x &gt; 10)
+        text = "输入错误";
+    else
+        text = "输入正确";
+    document.getElementById("demo").innerHTML = text;
+}
+&lt;/script&gt;
+</code></pre>
+<ul>
+<li>A. 输入正确</li>
+<li>B. 输入错误</li>
+<li>C. （空）</li>
+<li>D. 无法确定</li>
+</ul>
+<h3>5. JS阅读程序写结果</h3>
+<pre><code>for (let i = 0; i &lt; 10; i++) {
+    setTimeout(() =&gt; {
+        console.log(i);
+    }, 100);
+}
+</code></pre>
+<h3>6. JS阅读程序写结果（送分题）</h3>
+<p>阅读代码，点击按钮后产生的行为可能是</p>
+<pre><code class="language-html">&lt;button onclick="this.innerHTML=Date()"&gt;现在的时间是?&lt;/button&gt;
+</code></pre>
+<ul>
+<li>A. 页面无变化</li>
+<li>B. 按钮文本变为 <code>Fri Jun 10 2022 13:53:44 GMT+0800 (中国标准时间)</code></li>
+<li>C. 按钮文本变为 <code>1654840444000</code></li>
+<li>D. 按钮文本变为 <code>2022-06-10 13:53:44</code></li>
+</ul>
+<h2>其它相关知识简答</h2>
+<h3>云开发相关</h3>
+<ul>
+<li>简述CDN的优势、使用场景和原理</li>
+<li>简述对象存储优略势</li>
+<li>以下哪些云服务商不支持未成年实名认证：阿里 腾讯 百度 华为 七牛</li>
+<li>DNS解析类型有哪些</li>
+<li>DNS与hosts关系</li>
+<li>以下http错误码含义：200 201 301 302 304 400 403 404 405 500 502</li>
+<li>http和https区别</li>
+<li>tcp和udp区别</li>
+<li>HTTP头 <code>User-Agent</code> 和 <code>Referer</code> 是什么？</li>
+<li>简述跨域问题</li>
+<li>常见的HTTP请求方法？</li>
+<li>简述IP和Mac的关系和区别**（能解释清楚免试直接来副社长起步！！）**</li>
+</ul>
+<h3>常识题</h3>
+<ul>
+<li>Git/Linux开发者是谁？</li>
+<li>Github属于哪个科技公司？</li>
+<li>SEO是什么？</li>
+<li>与其余网站主要功能不同的：开源中国 github gitlab gitee</li>
+<li>API和SDK区别</li>
+</ul>
+<h3>Linux和运维相关</h3>
+<ul>
+<li>提权命令是什么？</li>
+<li>ls会隐藏什么样的文件？如何显示出来？</li>
+<li>简述软链接是什么</li>
+<li>以下哪个Linux发行版不内置apt-get：Ubuntu Debian Deepin CentOS</li>
+<li>以下与其余者功能不同的是：pip npm yarn yum vim</li>
+<li>以下与其余者功能不同的是：nginx tomcat mongodb Apache</li>
+</ul>
+<h3>Git相关</h3>
+<ul>
+<li>github克隆项目到本地可用的协议类型？</li>
+<li>git协议进行推送和拉取时如何进行操作者身份认证？</li>
+<li>git添加远程源站的命令</li>
+<li>git分支合并和pull request</li>
+</ul>
+<h3>数据和数据库</h3>
+<ul>
+<li>关系型数据库有哪些？</li>
+<li>SQL语言基本主句操作（增删改查）</li>
+<li>非关系型数据库有哪些？</li>
+<li>redis用途？</li>
+<li>简述json数据类型的结构和用途</li>
+</ul>
+</div>
+</article>
+<section class="card comments-card" id="comments">
+  <div class="card-head"><h2>评论 <span class="muted">28</span></h2></div>
+  <ol class="comments"><li class="comment" id="c7683">
+<span class="avatar " style="--h:73" aria-hidden="true">I</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/256.html">Iron_Grey_</a><time>2022-06-10 02:45</time><span class="floor">#1</span></div>
+  
+  <div class="prose small"><p>1没有加global</p>
+</div>
+  <time class="comment-time-m">2022-06-10 02:45</time>
+</div>
+</li>
+<li class="comment" id="c7684">
+<span class="avatar " style="--h:85" aria-hidden="true">Z</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/33.html">zzmz</a><time>2022-06-10 08:02</time><span class="floor">#2</span></div>
+  
+  <div class="prose small"><p>1</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:02</time>
+</div>
+</li>
+<li class="comment" id="c7685">
+<span class="avatar " style="--h:334" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test114514</span><time>2022-06-10 08:04</time><span class="floor">#3</span></div>
+  
+  <div class="prose small"><p>python第一题，D，100 100</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:04</time>
+</div>
+</li>
+<li class="comment" id="c7686">
+<span class="avatar " style="--h:334" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test114514</span><time>2022-06-10 08:05</time><span class="floor">#4</span></div>
+  
+  <div class="prose small"><p>第二题 早上好 Hello</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:05</time>
+</div>
+</li>
+<li class="comment" id="c7687">
+<span class="avatar " style="--h:334" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test114514</span><time>2022-06-10 08:06</time><span class="floor">#5</span></div>
+  
+  <div class="prose small"><p>python 密码QA瓜田</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:06</time>
+</div>
+</li>
+<li class="comment" id="c7688">
+<span class="avatar " style="--h:334" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test114514</span><time>2022-06-10 08:06</time><span class="floor">#6</span></div>
+  
+  <div class="prose small"><p>python第三题答案QA瓜田</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:06</time>
+</div>
+</li>
+<li class="comment" id="c7689">
+<span class="avatar " style="--h:334" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test114514</span><time>2022-06-10 08:16</time><span class="floor">#7</span></div>
+  
+  <div class="prose small"><p>云开发最后一题<br />  最近参加一个考试，总是遇到mac地址的相关问题，于是在网上做一个知识整理，记得这些知识还是大二的时候学的，已经基本还回给黄沛杰老师了，不过很感谢他耐心又负责地教导我们计算机组成原理的知识，起码还是记得他曾经给我们带来很多美好的大学记忆。<br />MAC地址和IP地址的区别与联系<br />简单地说：ip地址是服务商给你的，mac地址是你的网卡物理地址。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:16</time>
+</div>
+</li>
+<li class="comment" id="c7690">
+<span class="avatar " style="--h:334" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test114514</span><time>2022-06-10 08:16</time><span class="floor">#8</span></div>
+  
+  <div class="prose small"><p>　　一、IP地址</p>
+<p>　　对于IP地址，相信大家都很熟悉，即指使用TCP/IP协议指定给主机的32位地址。IP地址由用点分隔开的4个8八位组构成，如192.168.0.1就是一个IP地址，这种写法叫点分十进制格式。IP地址由网络地址和主机地址两部分组成，分配给这两部分的位数随地址类（A类、B类、C类等）的不同而不同。网络地址用于路由选择，而主机地址用于在网络或子网内部寻找一个单独的主机。一个IP地址使得将来自源地址的数据通过路由而传送到目的地址变为可能。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:16</time>
+</div>
+</li>
+<li class="comment" id="c7691">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:18</time><span class="floor">#9</span></div>
+  
+  <div class="prose small"><p>　　二、MAC地址</p>
+<p>　　对于MAC地址，由于我们不直接和它接触，所以大家不一定很熟悉。在OSI（Open System Interconnection，开放系统互连）7层网络协议（物理层，数据链路层，网络层，传输层，会话层，表示层，应用层）参考模型中，第二层为数据链路层（Data Link）。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:18</time>
+</div>
+</li>
+<li class="comment" id="c7692">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:18</time><span class="floor">#10</span></div>
+  
+  <div class="prose small"><p>它包含两个子层，上一层是逻辑链路控制（LLC：Logical Link Control），下一层即是我们前面所提到的MAC（Media Access Control）层，即介质访问控制层。所谓介质（Media），是指传输信号所通过的多种物理环境。常用网络介质包括电缆（如：双绞线，同轴电缆，光纤），还有微波、激光、红外线等，有时也称介质为物理介质。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:18</time>
+</div>
+</li>
+<li class="comment" id="c7693">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:19</time><span class="floor">#11</span></div>
+  
+  <div class="prose small"><p>MAC地址也叫物理地址、硬件地址或链路地址，由网络设备制造商生产时写在硬件内部。这个地址与网络无关，也即无论将带有这个地址的硬件（如网卡、集线器、路由器等）接入到网络的何处，它都有相同的MAC地址，MAC地址一般不可改变，不能由用户自己设定。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:19</time>
+</div>
+</li>
+<li class="comment" id="c7694">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:19</time><span class="floor">#12</span></div>
+  
+  <div class="prose small"><p>三、MAC地址的长度、表示方法、分配方法及其唯一性</p>
+<p>　　MAC地址的长度为48位（6个字节），通常表示为12个16进制数，每2个16进制数之间用冒号隔开，如：08:00:20:0A:8C:6D就是一个MAC地址，其中前6位16进制数08:00:20代表网络硬件制造商的编号，它由IEEE（Istitute of Electrical and Electronics Engineers，电气与电子工程师协会）分配，而后3位16进制数0A:8C:6D代表该制造商所制造的某个网络产品（如网卡）的系列号。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:19</time>
+</div>
+</li>
+<li class="comment" id="c7695">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:19</time><span class="floor">#13</span></div>
+  
+  <div class="prose small"><p>每个网络制造商必须确保它所制造的每个以太网设备都具有相同的前三字节以及不同的后三个字节。这样就可保证世界上每个以太网设备都具有唯一的MAC地址。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:19</time>
+</div>
+</li>
+<li class="comment" id="c7696">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:19</time><span class="floor">#14</span></div>
+  
+  <div class="prose small"><p>　四、IP地址与MAC地址在互连网中的作用</p>
+<p>　　既然每个以太网设备在出厂时都有一个唯一的MAC地址了，那为什么还需要为每台主机再分配一个IP地址呢？或者说为什么每台主机都分配唯一的IP地址了，为什么还要在网络设备（如网卡，集线器，路由器等）生产时内嵌一个唯一的MAC地址呢？主要原因有以下几点：</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:19</time>
+</div>
+</li>
+<li class="comment" id="c7697">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:19</time><span class="floor">#15</span></div>
+  
+  <div class="prose small"><p>（1）IP地址的分配是根据网络的拓朴结构，而不是根据谁制造了网络设置。若将高效的路由选择方案建立在设备制造商的基础上而不是网络所处的拓朴位置基础上，这种方案是不可行的。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:19</time>
+</div>
+</li>
+<li class="comment" id="c7698">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:20</time><span class="floor">#16</span></div>
+  
+  <div class="prose small"><p>2）当存在一个附加层的地址寻址时，设备更易于移动和维修。例如，如果一个以太网卡坏了，可以被更换，而无须取得一个新的IP地址。如果一个IP主机从一个网络移到另一个网络，可以给它一个新的IP地址，而无须换一个新的网卡</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:20</time>
+</div>
+</li>
+<li class="comment" id="c7699">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:20</time><span class="floor">#17</span></div>
+  
+  <div class="prose small"><p>（3）无论是局域网，还是广域网中的计算机之间的通信，最终都表现为将数据包从某种形式的链路上的初始节点出发，从一个节点传递到另一个节点，最终传送到目的节点。数据包在这些节点之间的移动都是由ARP（Address Resolution Protocol：地址解析协议）负责将IP地址映射到MAC地址上来完成的。下面我们来通过一个例子看看IP地址和MAC地址是怎样结合来传送数据包的。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:20</time>
+</div>
+</li>
+<li class="comment" id="c7700">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:20</time><span class="floor">#18</span></div>
+  
+  <div class="prose small"><p>　　假设网络上要将一个数据包（名为PAC）由北京的一台主机（名称为A，IP地址为IP_A，MAC地址为MAC_A）发送到华盛顿的一台主机（名称为B，IP地址为IP_B，MAC地址为MAC_B）。这两台主机之间不可能是直接连接起来的，因而数据包在传递时必然要经过许多中间节点（如路由器，服务器等等），我们假定在传输过程中要经过C1、C2、C3（其MAC地址分别为M1，M2，M3）三个节点。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:20</time>
+</div>
+</li>
+<li class="comment" id="c7701">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:20</time><span class="floor">#19</span></div>
+  
+  <div class="prose small"><p>A在将PAC发出之前，先发送一个ARP请求，找到其要到达IP_B所必须经历的第一个中间节点C1的MAC地址M1，然后在其数据包中封装（Encapsulation）这些地址：IP_A、IP_B，MAC_A和M1。当PAC传到C1后，再由ARP根据其目的IP地址IP_B，找到其要经历的第二个中间节点C2的MAC地址M2，然后再将带有M2的数据包传送到C2。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:20</time>
+</div>
+</li>
+<li class="comment" id="c7702">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:21</time><span class="floor">#20</span></div>
+  
+  <div class="prose small"><p>如此类推，直到最后找到带有IP地址为IP_B的B主机的地址MAC_B，最终传送给主机B。在传输过程中，IP_A、IP_B和MAC_A不变，而中间节点的MAC地址通过ARP在不断改变（M1，M2，M3），直至目的地址MAC_B。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:21</time>
+</div>
+</li>
+<li class="comment" id="c7703">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:21</time><span class="floor">#21</span></div>
+  
+  <div class="prose small"><p>　综合上面所述，我们可以归纳出IP地址和MAC地址相同点是它们都唯一，不同的特点主要有：</p>
+<p>　　1. 对于网络上的某一设备，如一台计算机或一台路由器，其IP地址可变（但必须唯一），而MAC地址不可变。我们可以根据需要给一台主机指定任意的IP地址，如我们可以给局域网上的某台计算机分配IP地址为192.168.0.112 ，也可以将它改成192.168.0.200。而任一网络设备（如网卡，路由器）一旦生产出来以后，其MAC地址永远唯一且不能由用户改变。</p>
+<p>　　2. 长度不同。IP地址为32位，MAC地址为48位。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:21</time>
+</div>
+</li>
+<li class="comment" id="c7704">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:21</time><span class="floor">#22</span></div>
+  
+  <div class="prose small"><p>　　3. 分配依据不同。IP地址的分配是基于网络拓朴，MAC地址的分配是基于制造商。</p>
+<p>　　4. 寻址协议层不同。IP地址应用于OSI第三层，即网络层，而MAC地址应用在OSI第二层，即数据链路层。 数据链路层协议可以使数据从一个节点传递到相同链路的另一个节点上（通过MAC地址），</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:21</time>
+</div>
+</li>
+<li class="comment" id="c7705">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:21</time><span class="floor">#23</span></div>
+  
+  <div class="prose small"><p>　　4. 寻址协议层不同。IP地址应用于OSI第三层，即网络层，而MAC地址应用在OSI第二层，即数据链路层。 数据链路层协议可以使数据从一个节点传递到相同链路的另一个节点上（通过MAC地址），而网络层协议使数据可以从一个网络传递到另一个网络上（ARP根据目的IP地址，找到中间节点的MAC地址，通过中间节点传送，从而最终到达目的网络）。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:21</time>
+</div>
+</li>
+<li class="comment" id="c7706">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:21</time><span class="floor">#24</span></div>
+  
+  <div class="prose small"><p>mac地址和ip地址有什么区别</p>
+<p>IP地址是指Internet协议使用的地址，而MAC地址是Ethernet协议使用的地址。IP地址与MAC地址之间并没有什么必然的联系，MAC地址是Ethernet网卡上带的地址，长度为48位。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:21</time>
+</div>
+</li>
+<li class="comment" id="c7707">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:21</time><span class="floor">#25</span></div>
+  
+  <div class="prose small"><p>每个Ethernet网卡生产厂家必须向IEEE组织申请一组MAC地址，在生产网卡时在网卡的串行EEPROM中写入一个唯一的MAC地址。任何两个Ethernet网卡的MAC地址，不管是哪一个厂家生产的都不应相同。Ethernet芯片厂家不必负责MAC地址的申请，MAC地址存在于每一个Ethernet包中，是Ethernet包头的组成部分，Ethernet交换机根据Ethernet包头中的MAC源地址和MAC目的地址实现包的交换和传递。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:21</time>
+</div>
+</li>
+<li class="comment" id="c7708">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:22</time><span class="floor">#26</span></div>
+  
+  <div class="prose small"><p>IP地址是Internet协议地址，每个Internet包必须带有IP地址，每个Internet服务提供商（ISP）必须向有关组织申请一组IP地址，然后一般是动态分配给其用户。IP地址现是32位长，正在扩充到128位。IP地址与MAC地址无关，因为Ethernet的用户，仍然可通过Modem连接Internet，取得一个动态的IP地址，这个地址每次可以不一致。IP地址通常工作于广域网，路由器处理的就是IP地址。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:22</time>
+</div>
+</li>
+<li class="comment" id="c7709">
+<span class="avatar " style="--h:30" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><span class="user-link">test1145141919</span><time>2022-06-10 08:22</time><span class="floor">#27</span></div>
+  
+  <div class="prose small"><p> MAC地址工作于局域网，局域网之间的互连一般通过现有的公用网或专用线路，需要进行网间协议转换。可以在Ethernet上传送IP信息，此时IP地址只是Ethernet信息包数据域的一部分，Ethernet交换机或处理器看不见IP地址，只是将其作为普通数据处理。</p>
+</div>
+  <time class="comment-time-m">2022-06-10 08:22</time>
+</div>
+</li>
+<li class="comment" id="c7717">
+<span class="avatar " style="--h:325" aria-hidden="true">朱</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/1083.html">朱梓骏</a><time>2022-06-10 11:56</time><span class="floor">#28</span></div>
+  
+  <div class="prose small"><p>Mac地址是数据链路层的，IP地址是网络层；Mac地址是硬件制造商分配的，IP是网络运营商分配</p>
+</div>
+  <time class="comment-time-m">2022-06-10 11:56</time>
+</div>
+</li></ol>
+</section>
+<nav class="prevnext"><a class="pn prev" href="11928.html"><small>← 上一篇</small><span>忽然发现我id好往前啊</span></a><a class="pn next" href="11931.html"><small>下一篇 →</small><span>【征集？】有关高中/竞赛/升学(综招强基等等)的问题！（？</span></a></nav>
+</div>
+</main>
+<script src="../assets/app.js?v=mxgdee6f" defer></script>
+</body>
+</html>

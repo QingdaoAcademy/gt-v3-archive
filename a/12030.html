@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1210" media="(prefers-color-scheme: dark)">
+<title>瓜田 IM 即时通讯服务 · 瓜田存档</title>
+<meta name="description" content="（原题：瓜田IM功能的需求调研） 一些废话 先贴地址： [链接] 。瓜田电脑版可直接通过界面右上角的“聊天”按钮进入，手机由于没有做页面适配没有展示入口并且不建议使用。 IM 是一个我们从 2022 …">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg transform='rotate(-20 32 30)'%3E%3Cpath d='M4 22h56a28 28 0 0 1-56 0Z' fill='%231d7a4c'/%3E%3Cpath d='M7.5 22h49a24.5 24.5 0 0 1-49 0Z' fill='%23cfeec0'/%3E%3Cpath d='M10.5 22h43a21.5 21.5 0 0 1-43 0Z' fill='%23ef4b50'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css?v=mxgdee6f">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 64 64"><g transform="rotate(-20 32 30)"><path d="M4 22h56a28 28 0 0 1-56 0Z" fill="#1d7a4c"/><path d="M7.5 22h49a24.5 24.5 0 0 1-49 0Z" fill="#cfeec0"/><path d="M10.5 22h43a21.5 21.5 0 0 1-43 0Z" fill="#ef4b50"/><path d="M10.5 22h43" stroke="#f7838a" stroke-width="2"/><g fill="#1b201d"><ellipse cx="21" cy="29" rx="1.7" ry="2.7" transform="rotate(-25 21 29)"/><ellipse cx="32" cy="34" rx="1.7" ry="2.7"/><ellipse cx="43" cy="29" rx="1.7" ry="2.7" transform="rotate(25 43 29)"/><ellipse cx="26.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(-15 26.5 38.5)"/><ellipse cx="37.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(15 37.5 38.5)"/></g></g></symbol></svg>
+<div class="progress" data-progress></div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../index.html"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg><span class="brand-text"><span class="brand-name">瓜田存档</span><span class="brand-sub">QA · ARCHIVE</span></span></a>
+    <div class="top-actions">
+      <button type="button" class="search-btn" data-search-open aria-label="搜索（快捷键 /）"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd>/</kbd></button>
+      <nav class="nav"><a href="../index.html">首页</a><a href="../articles.html" class="active" aria-current="page">文章</a><a href="../users.html">用户</a></nav>
+    </div>
+  </div>
+</header>
+<main class="main">
+<div class="wrap narrow">
+<article class="card article">
+  <nav class="crumbs"><a href="../articles.html">全部文章</a><span>/</span><span>#12030</span></nav>
+  <h1 class="article-title">瓜田 IM 即时通讯服务</h1>
+  <div class="byline">
+    <span class="avatar md" style="--h:312" aria-hidden="true">青</span>
+    <div class="byline-main"><div class="byline-name"><a class="user-link" href="../u/1116.html">青岛中学HCC项目开发社团</a></div>
+    <div class="byline-meta"><time>2022-09-10 02:11</time><span>编辑于 2022-10-05 04:58</span></div></div>
+    <a href="#comments"><span class="pill hot">15</span></a>
+  </div>
+  <div class="prose"><p>（原题：瓜田IM功能的需求调研）</p>
+<h2>一些废话</h2>
+<p>先贴地址：<a href="https://gt.qdzx.icu/im" target="_blank" rel="noopener noreferrer nofollow">https://gt.qdzx.icu/im</a>。瓜田电脑版可直接通过界面右上角的“聊天”按钮进入，手机由于没有做页面适配没有展示入口并且不建议使用。</p>
+<p>IM 是一个我们从 2022 年 2 月底创建瓜田起就一直想要做的模块，但是难度极大：服务器需要使用 WebSocket 技术向客户端推送消息，消息（特别是文件）会占用大量的存储和网络资源……</p>
+<p>受限于开发精力、服务器性能限制 <del>以及我们懒</del> 等因素，该计划被长期搁置。终于在中秋节，我们重新捡起这个计划，并花费一天时间开发出了第一个可用版本。</p>
+<p><strong>现在，瓜田 IM 已经稳定上线，可以满足大家在校园内不方便使用微信等软件时，同学间的信息传递和文件传输需求。</strong></p>
+<p>（虽然你也可以把它当一个个人网盘用，但是为了更好的体验和更小的服务器压力，建议使用 <a href="https://cloud.yixiangzhilv.com/" target="_blank" rel="noopener noreferrer nofollow">https://cloud.yixiangzhilv.com/</a> 来做文件存储）</p>
+<h2>使用说明</h2>
+<p>目前的 UI 界面还不完善，因此部分功能的用法由我在此先做说明。如果你有 UI 方面的建议（例如某个按钮放在哪里合适），欢迎评论。</p>
+<h3>文字消息</h3>
+<p>文字消息可直接在输入框中编辑，按下 <code>Ctrl + Enter</code> 或点击发送按钮发送。文字消息有长度限制，我忘记是多少了反正很高就是了，一般人应该用不满。</p>
+<h3>图片消息</h3>
+<p>图片消息有两种发送方式：</p>
+<ul>
+<li>复制图片后在输入框处粘贴</li>
+<li>点击“发送图片”按钮选择图片</li>
+</ul>
+<p>图片存储于 DogeCloud 云存储。</p>
+<p>图片支持单击放大预览，单击后展示可能略有卡顿，因为未放大时加载的是压缩后的图片，放大后需重新下载原图；因此，若要保存，建议在放大后的界面右键另存为。</p>
+<p>目前图片展示有一个小bug：当你切换一个聊天时，网页会自动滚动到最后一条消息的位置，然而图片加载比较慢且未加载完成时没有高度，因此会导致最终用户看到的进度条稍考上。贴在这里，希望有知道怎么改的人可以献计。</p>
+<h3>文件消息</h3>
+<p>所有人的文件都将存储于 OneDrive 上，共享 5TB 空间。若空间满后将考虑扩容。</p>
+<p>发送文件的方式：将文件拖拽至消息区域（图中红框处）。</p>
+<p><img src="../cdn/atc_images/1116/1663421940741png" alt="" loading="lazy" decoding="async" /></p>
+<p>松开鼠标后，网页将立即发送一条文件类型的消息（如图中 <code>444.jpg</code> 等）。目前文件还未上传，因此大家虽然能看到此文件，但是无法下载。</p>
+<p>发送这条消息后，网页紧接着开始上传文件。上传文件过程中将有进度条展示于页面右上角。上传完成后即可点击下载。</p>
+<h3>好友</h3>
+<p>懒得写了，目前 a和b 两人加好友的方式是 a关注b 或 b关注a 中的任何一个条件在IM上线后曾满足过或仍满足。</p>
+<p>（说人话：如果你想联系一个人但是你发现ta没出现在你的好友列表里，那就去关注一下ta；如果已经关注了还没有，就取关再关注一次）</p>
+<p>说到这里，大家可能会关系黑名单问题……未来也许会有吧，看情况。</p>
+<h3>群聊</h3>
+<h4>创建群聊</h4>
+<p>点击页面左侧列表上方的“更多”按钮，选择“创建群聊”。</p>
+<p>（顺便说一句：搜索框现在还没用）</p>
+<p>创建群聊需要提供群聊名称和头像。这两个信息均支持后期修改，只是修改的入口还没写。头像需要填写URL地址，具体可以参 <a href="../a/11593.html">https://gt.qdzx.icu/article/11593</a>。创建者将自动成为群主，<del>显然群管理界面也还没写</del>。</p>
+<p>创建后，你将获得一个邀请码。邀请码可用于邀请别人加入群聊。很显然，群聊管理界面也没写完。</p>
+<h4>加入群聊</h4>
+<p>点击“创建群聊”下方的“加入群聊”，输入收到的邀请码，确认后再刷新界面即可加入。</p>
+<p>另：瓜田IM的系统消息（若“aa邀请bb加入了群聊”）与微信不同，其文本内容是固定的，若信息发生更改，比如谁改了用户名，这个消息的内容不会变。事实上，瓜田的设计让这种情况，例如完全不允许用户名的修改，这也是我们选择静态内容的原因。但是可能有一些疏忽，导致你看到了一些奇怪的系统提示，请忽略。</p>
+<h2>常见问题</h2>
+<ul>
+<li>瓜田IM的消息会在主站通知中显示吗？不会。</li>
+<li>文件大小限制？图片10M一张，文件不限制。</li>
+<li>考虑语音类型的消息吗？不考虑，会牵扯过多开发精力，且不是刚需。除非要的人很多的话在手机端考虑。</li>
+<li><strong>图片和文件多久会过期？目前图片和文件消息的保存时长为永久，但是我们不保证未来不对此策略做出更改，未来若用户增多可能会加入定时删除机制。与此同时，我们不对不可抗力因素导致的文件的丢失负责，请注意备份。</strong></li>
+<li>自定义皮肤有无？没有，瓜田的深色模式我都写不明白……</li>
+</ul>
+<h2>开发计划</h2>
+<ul>
+<li>手机端预计明年春节才可能上线（开发团队主力都是高中竞赛牲 能搞出电脑版不错了），包括小程序和带有消息推送服务的安卓APP</li>
+<li>群聊功能的完善预计十一完成吧，这个不是很复杂</li>
+<li>聊天记录导出</li>
+<li><del>联系人列表中显示最近一条消息（这个主要是界面会不会变丑的问题，看心情完成吧）</del></li>
+</ul>
+<h2>写在最后</h2>
+<p>这是一个利人利己的公益项目，请大家合理使用，不要对其发起攻击。我相信发图片和文件前先做一个人机验证这样的事情是大家所不希望的。</p>
+</div>
+</article>
+<section class="card comments-card" id="comments">
+  <div class="card-head"><h2>评论 <span class="muted">15</span></h2></div>
+  <ol class="comments"><li class="comment" id="c7963">
+<span class="avatar " style="--h:150" aria-hidden="true">A</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/1041.html">Aleph-1</a><time>2022-09-10 02:18</time><span class="floor">#1</span></div>
+  
+  <div class="prose small"><p>我觉得可以</p>
+</div>
+  <time class="comment-time-m">2022-09-10 02:18</time>
+</div>
+</li>
+<li class="comment" id="c7964">
+<span class="avatar " style="--h:125" aria-hidden="true">攸</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/65.html">攸の心</a><time>2022-09-10 14:14</time><span class="floor">#2</span></div>
+  
+  <div class="prose small"><p>那必须有</p>
+</div>
+  <time class="comment-time-m">2022-09-10 14:14</time>
+</div>
+</li>
+<li class="comment" id="c7965">
+<span class="avatar " style="--h:126" aria-hidden="true">A</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/1001.html">Alpha</a><time>2022-09-11 00:55</time><span class="floor">#3</span></div>
+  
+  <div class="prose small"><p>我的一些想法：<br />1.聊天记录导出为HTML或MD<br />2.黑名单/白名单功能<br />3.隐私模式，双方都同意时退出即删除聊天记录<br />再提一句题外话，能不能给头像加个圆角矩形或者圆形遮罩，圆角UI里就头像是方的感觉好怪</p>
+</div>
+  <time class="comment-time-m">2022-09-11 00:55</time>
+</div>
+</li>
+<li class="comment" id="c7967">
+<span class="avatar " style="--h:73" aria-hidden="true">I</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/256.html">Iron_Grey_</a><time>2022-09-11 15:29</time><span class="floor">#4</span></div>
+  <a class="quote" href="#c7965"><b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg> Alpha</b> · #3<span>我的一些想法： 1.聊天记录导出为HTML或MD 2.黑名单/白名单功能 3.隐私模式，双方都同意时退出即删除聊天记录 再提一句题外话，能不…</span></a>
+  <div class="prose small"><p>您好，你可以通过油猴插件BigHardMaker让所有网页变成方角，该插件发布于greasyfork.org，本人是插件作者</p>
+</div>
+  <time class="comment-time-m">2022-09-11 15:29</time>
+</div>
+</li>
+<li class="comment" id="c7969">
+<span class="avatar " style="--h:312" aria-hidden="true">青</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/1116.html">青岛中学HCC项目开发社团</a><span class="tag op">楼主</span><time>2022-09-11 17:46</time><span class="floor">#5</span></div>
+  <a class="quote" href="#c7965"><b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg> Alpha</b> · #3<span>我的一些想法： 1.聊天记录导出为HTML或MD 2.黑名单/白名单功能 3.隐私模式，双方都同意时退出即删除聊天记录 再提一句题外话，能不…</span></a>
+  <div class="prose small"><p>聊天记录导出记下啦</p>
+</div>
+  <time class="comment-time-m">2022-09-11 17:46</time>
+</div>
+</li>
+<li class="comment" id="c7973">
+<span class="avatar " style="--h:126" aria-hidden="true">A</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/1001.html">Alpha</a><time>2022-09-12 04:56</time><span class="floor">#6</span></div>
+  
+  <div class="prose small"><p>期待一下手机端app（不会就是套webview吧<br />（还有我在手机上没有ctrl+enter可按啊qwq</p>
+</div>
+  <time class="comment-time-m">2022-09-12 04:56</time>
+</div>
+</li>
+<li class="comment" id="c7974">
+<span class="avatar " style="--h:75" aria-hidden="true">M</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/6.html">modenicheng</a><time>2022-09-12 06:11</time><span class="floor">#7</span></div>
+  <a class="quote" href="#c7973"><b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg> Alpha</b> · #6<span>期待一下手机端app（不会就是套webview吧 （还有我在手机上没有ctrl+enter可按啊qwq</span></a>
+  <div class="prose small"><p>这个确实，不过开发时间只有一个中秋（我划水比较多）就没太做移动适配</p>
+</div>
+  <time class="comment-time-m">2022-09-12 06:11</time>
+</div>
+</li>
+<li class="comment" id="c7975">
+<span class="avatar " style="--h:75" aria-hidden="true">M</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/6.html">modenicheng</a><time>2022-09-12 06:16</time><span class="floor">#8</span></div>
+  <a class="quote" href="#c7965"><b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg> Alpha</b> · #3<span>我的一些想法： 1.聊天记录导出为HTML或MD 2.黑名单/白名单功能 3.隐私模式，双方都同意时退出即删除聊天记录 再提一句题外话，能不…</span></a>
+  <div class="prose small"><p>关于这个……应该改一下前端的图片填充模式就好了</p>
+</div>
+  <time class="comment-time-m">2022-09-12 06:16</time>
+</div>
+</li>
+<li class="comment" id="c7976">
+<span class="avatar " style="--h:75" aria-hidden="true">M</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/6.html">modenicheng</a><time>2022-09-12 06:28</time><span class="floor">#9</span></div>
+  
+  <div class="prose small"><p>“具体开发速度取决于下周上不上网课”（正文倒数第二行）<br />关于这个，我们已经确定，要 正 常 上 课 ……<br />所以开发进度就……<br />（别催<br />:p</p>
+</div>
+  <time class="comment-time-m">2022-09-12 06:28</time>
+</div>
+</li>
+<li class="comment" id="c7977">
+<span class="avatar " style="--h:312" aria-hidden="true">青</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/1116.html">青岛中学HCC项目开发社团</a><span class="tag op">楼主</span><time>2022-09-12 07:07</time><span class="floor">#10</span></div>
+  <a class="quote" href="#c7965"><b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg> Alpha</b> · #3<span>我的一些想法： 1.聊天记录导出为HTML或MD 2.黑名单/白名单功能 3.隐私模式，双方都同意时退出即删除聊天记录 再提一句题外话，能不…</span></a>
+  <div class="prose small"><p>评论头像这个已经修了<br />（我这两天Ctrl+Enter按多了现在发评论也想按<br />（（话说我记得最开始的3代瓜田可以这么发评论来着咋不行了……</p>
+</div>
+  <time class="comment-time-m">2022-09-12 07:07</time>
+</div>
+</li>
+<li class="comment" id="c7984">
+<span class="avatar " style="--h:199" aria-hidden="true">D</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/1123.html">dw‪‪‪‪‪‪‪</a><time>2022-09-13 11:09</time><span class="floor">#11</span></div>
+  
+  <div class="prose small"><p>支持</p>
+</div>
+  <time class="comment-time-m">2022-09-13 11:09</time>
+</div>
+</li>
+<li class="comment" id="c8002">
+<span class="avatar " style="--h:75" aria-hidden="true">M</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/6.html">modenicheng</a><time>2022-09-17 14:56</time><span class="floor">#12</span></div>
+  
+  <div class="prose small"><p>对于发送图片，你可以直接在页面Ctrl+V，这会把你剪贴板中的图像发送出去；也可以点击按钮，选择一张本地图片上传；当然也可以拖动上传</p>
+</div>
+  <time class="comment-time-m">2022-09-17 14:56</time>
+</div>
+</li>
+<li class="comment" id="c8003">
+<span class="avatar " style="--h:312" aria-hidden="true">青</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/1116.html">青岛中学HCC项目开发社团</a><span class="tag op">楼主</span><time>2022-09-18 01:07</time><span class="floor">#13</span></div>
+  <a class="quote" href="#c8002"><b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg> modenicheng</b> · #12<span>对于发送图片，你可以直接在页面Ctrl+V，这会把你剪贴板中的图像发送出去；也可以点击按钮，选择一张本地图片上传；当然也可以拖动上传</span></a>
+  <div class="prose small"><p>是的，但是拖动进来的话是按照文件格式发送的，不能在线预览~</p>
+</div>
+  <time class="comment-time-m">2022-09-18 01:07</time>
+</div>
+</li>
+<li class="comment" id="c8004">
+<span class="avatar " style="--h:75" aria-hidden="true">M</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/6.html">modenicheng</a><time>2022-09-18 04:22</time><span class="floor">#14</span></div>
+  <a class="quote" href="#c7977"><b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg> 青岛中学HCC项目开发社团</b> · #10<span>评论头像这个已经修了 （我这两天Ctrl+Enter按多了现在发评论也想按 （（话说我记得最开始的3代瓜田可以这么发评论来着咋不行了……</span></a>
+  <div class="prose small"><p>这边建议也加上</p>
+</div>
+  <time class="comment-time-m">2022-09-18 04:22</time>
+</div>
+</li>
+<li class="comment" id="c8005">
+<span class="avatar " style="--h:75" aria-hidden="true">M</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/6.html">modenicheng</a><time>2022-09-18 04:23</time><span class="floor">#15</span></div>
+  <a class="quote" href="#c8004"><b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg> modenicheng</b> · #14<span>这边建议也加上</span></a>
+  <div class="prose small"><p>指评论Ctrl+Enter</p>
+</div>
+  <time class="comment-time-m">2022-09-18 04:23</time>
+</div>
+</li></ol>
+</section>
+<nav class="prevnext"><a class="pn prev" href="12029.html"><small>← 上一篇</small><span>爱云校好慢啊</span></a><a class="pn next" href="12031.html"><small>下一篇 →</small><span>0000000000000000000000</span></a></nav>
+</div>
+</main>
+<script src="../assets/app.js?v=mxgdee6f" defer></script>
+</body>
+</html>

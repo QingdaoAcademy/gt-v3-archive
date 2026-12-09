@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1210" media="(prefers-color-scheme: dark)">
+<title>瓜田支持插入QQ和网易云音乐啦！ · 瓜田存档</title>
+<meta name="description" content="音乐功能使用格式如下（正则表达式）： !!!MSC-(WYYQQ)-(IDNAME):(.?)!!! 其中(ab)表示a b二者任选1，(.?)表示匹配任意内容。 下面是一个使用示例： [图片] 如果…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg transform='rotate(-20 32 30)'%3E%3Cpath d='M4 22h56a28 28 0 0 1-56 0Z' fill='%231d7a4c'/%3E%3Cpath d='M7.5 22h49a24.5 24.5 0 0 1-49 0Z' fill='%23cfeec0'/%3E%3Cpath d='M10.5 22h43a21.5 21.5 0 0 1-43 0Z' fill='%23ef4b50'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css?v=mxgdee6f">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 64 64"><g transform="rotate(-20 32 30)"><path d="M4 22h56a28 28 0 0 1-56 0Z" fill="#1d7a4c"/><path d="M7.5 22h49a24.5 24.5 0 0 1-49 0Z" fill="#cfeec0"/><path d="M10.5 22h43a21.5 21.5 0 0 1-43 0Z" fill="#ef4b50"/><path d="M10.5 22h43" stroke="#f7838a" stroke-width="2"/><g fill="#1b201d"><ellipse cx="21" cy="29" rx="1.7" ry="2.7" transform="rotate(-25 21 29)"/><ellipse cx="32" cy="34" rx="1.7" ry="2.7"/><ellipse cx="43" cy="29" rx="1.7" ry="2.7" transform="rotate(25 43 29)"/><ellipse cx="26.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(-15 26.5 38.5)"/><ellipse cx="37.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(15 37.5 38.5)"/></g></g></symbol></svg>
+<div class="progress" data-progress></div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../index.html"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg><span class="brand-text"><span class="brand-name">瓜田存档</span><span class="brand-sub">QA · ARCHIVE</span></span></a>
+    <div class="top-actions">
+      <button type="button" class="search-btn" data-search-open aria-label="搜索（快捷键 /）"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd>/</kbd></button>
+      <nav class="nav"><a href="../index.html">首页</a><a href="../articles.html" class="active" aria-current="page">文章</a><a href="../users.html">用户</a></nav>
+    </div>
+  </div>
+</header>
+<main class="main">
+<div class="wrap narrow">
+<article class="card article">
+  <nav class="crumbs"><a href="../articles.html">全部文章</a><span>/</span><span>#11093</span></nav>
+  <h1 class="article-title">瓜田支持插入QQ和网易云音乐啦！</h1>
+  <div class="byline">
+    <span class="avatar md" style="--h:58" aria-hidden="true">T</span>
+    <div class="byline-main"><div class="byline-name"><a class="user-link" href="../u/1.html">test</a></div>
+    <div class="byline-meta"><time>2022-03-11 11:22</time><span>编辑于 2022-03-11 11:42</span></div></div>
+    <a href="#comments"><span class="pill">5</span></a>
+  </div>
+  <div class="prose"><p>音乐功能使用格式如下（正则表达式）：<br />!!!MSC-(WYY|QQ)-(ID|NAME):(.<em>?)!!!<br />其中(a|b)表示a b二者任选1，(.</em>?)表示匹配任意内容。</p>
+<p>下面是一个使用示例：</p>
+<p><img src="../cdn/atc_images_old/1_1647084282.6856089.png" alt="" loading="lazy" decoding="async" /></p>
+<p>如果你使用ID来匹配音乐，网易云和QQ对应的获取方式如下：</p>
+<p><img src="../cdn/atc_images_old/1_1647084349.6504679.png" alt="" loading="lazy" decoding="async" /></p>
+<p><img src="../cdn/atc_images_old/1_1647084410.659618.png" alt="" loading="lazy" decoding="async" /></p>
+<p>如果你使用名称来匹配，那么直接在(.*?)处替换为歌曲名即可。</p>
+<p>请注意：</p>
+<ol>
+<li>对于指定名称的方式，程序将会每次获取对应音乐平台搜索结果的第一条可加载音乐，我们无法干预获取到的是哪一个音乐，也不能保证文章发布时和未来访问时获取到的是同一个音乐，因此我们十分建议你使用ID来匹配。</li>
+<li>有会员or付费要求的歌曲将无法加载。</li>
+<li>由于加密策略不同，网易云歌曲获取将在页面展示后有1-2秒的延迟，建议使用QQ音乐资源。</li>
+<li>由于音乐资源加载自外站，电脑访问带有音乐的文章，地址栏左边标记会变为”不安全“，请不要担心，你提交的一切数据仍是加密上传、保存在服务器的。</li>
+</ol>
+<p>好的，让我们开始一起听歌吧！<br />!!!MSC-WYY-ID:1927508318!!!</p>
+</div>
+</article>
+<section class="card comments-card" id="comments">
+  <div class="card-head"><h2>评论 <span class="muted">5</span></h2></div>
+  <ol class="comments"><li class="comment" id="c5869">
+<span class="avatar " style="--h:58" aria-hidden="true">T</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/1.html">test</a><span class="tag op">楼主</span><time>2022-03-11 11:25</time><span class="floor">#1</span></div>
+  
+  <div class="prose small"><p>这都不来点赞吗！</p>
+</div>
+  <time class="comment-time-m">2022-03-11 11:25</time>
+</div>
+</li>
+<li class="comment" id="c5870">
+<span class="avatar " style="--h:13" aria-hidden="true">F</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/97.html">fjwnuw</a><time>2022-03-11 11:28</time><span class="floor">#2</span></div>
+  
+  <div class="prose small"><p>太牛了太牛了！</p>
+</div>
+  <time class="comment-time-m">2022-03-11 11:28</time>
+</div>
+</li>
+<li class="comment" id="c5874">
+<span class="avatar " style="--h:146" aria-hidden="true">爱</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/32.html">爱心修勾</a><time>2022-03-11 12:47</time><span class="floor">#3</span></div>
+  
+  <div class="prose small"><p>哇哇哇好牛</p>
+</div>
+  <time class="comment-time-m">2022-03-11 12:47</time>
+</div>
+</li>
+<li class="comment" id="c5883">
+<span class="avatar " style="--h:339" aria-hidden="true">D</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/5.html">dw</a><time>2022-03-11 15:25</time><span class="floor">#4</span></div>
+  
+  <div class="prose small"><p>有一说一，这个输入对手机端确实稍微麻烦了些</p>
+</div>
+  <time class="comment-time-m">2022-03-11 15:25</time>
+</div>
+</li>
+<li class="comment" id="c5885">
+<span class="avatar " style="--h:236" aria-hidden="true">M</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/57.html">Mfu</a><time>2022-03-11 16:57</time><span class="floor">#5</span></div>
+  
+  <div class="prose small"><p>牛牛牛！！</p>
+</div>
+  <time class="comment-time-m">2022-03-11 16:57</time>
+</div>
+</li></ol>
+</section>
+<nav class="prevnext"><a class="pn prev" href="11092.html"><small>← 上一篇</small><span>碎碎念</span></a><a class="pn next" href="11094.html"><small>下一篇 →</small><span>【技术】【摸鱼】OBS使用指南（UnOfficial）</span></a></nav>
+</div>
+</main>
+<script src="../assets/app.js?v=mxgdee6f" defer></script>
+</body>
+</html>

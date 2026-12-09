@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1210" media="(prefers-color-scheme: dark)">
+<title>瓜田2.0版本的加密处理源码 · 瓜田存档</title>
+<meta name="description" content="看看就离谱…… [代码] [代码]">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg transform='rotate(-20 32 30)'%3E%3Cpath d='M4 22h56a28 28 0 0 1-56 0Z' fill='%231d7a4c'/%3E%3Cpath d='M7.5 22h49a24.5 24.5 0 0 1-49 0Z' fill='%23cfeec0'/%3E%3Cpath d='M10.5 22h43a21.5 21.5 0 0 1-43 0Z' fill='%23ef4b50'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css?v=mxgdee6f">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 64 64"><g transform="rotate(-20 32 30)"><path d="M4 22h56a28 28 0 0 1-56 0Z" fill="#1d7a4c"/><path d="M7.5 22h49a24.5 24.5 0 0 1-49 0Z" fill="#cfeec0"/><path d="M10.5 22h43a21.5 21.5 0 0 1-43 0Z" fill="#ef4b50"/><path d="M10.5 22h43" stroke="#f7838a" stroke-width="2"/><g fill="#1b201d"><ellipse cx="21" cy="29" rx="1.7" ry="2.7" transform="rotate(-25 21 29)"/><ellipse cx="32" cy="34" rx="1.7" ry="2.7"/><ellipse cx="43" cy="29" rx="1.7" ry="2.7" transform="rotate(25 43 29)"/><ellipse cx="26.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(-15 26.5 38.5)"/><ellipse cx="37.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(15 37.5 38.5)"/></g></g></symbol></svg>
+<div class="progress" data-progress></div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../index.html"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg><span class="brand-text"><span class="brand-name">瓜田存档</span><span class="brand-sub">QA · ARCHIVE</span></span></a>
+    <div class="top-actions">
+      <button type="button" class="search-btn" data-search-open aria-label="搜索（快捷键 /）"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd>/</kbd></button>
+      <nav class="nav"><a href="../index.html">首页</a><a href="../articles.html" class="active" aria-current="page">文章</a><a href="../users.html">用户</a></nav>
+    </div>
+  </div>
+</header>
+<main class="main">
+<div class="wrap narrow">
+<article class="card article">
+  <nav class="crumbs"><a href="../articles.html">全部文章</a><span>/</span><span>#12044</span></nav>
+  <h1 class="article-title">瓜田2.0版本的加密处理源码</h1>
+  <div class="byline">
+    <span class="avatar md" style="--h:339" aria-hidden="true">D</span>
+    <div class="byline-main"><div class="byline-name"><a class="user-link" href="../u/5.html">dw</a></div>
+    <div class="byline-meta"><time>2022-09-23 16:29</time></div></div>
+    
+  </div>
+  <div class="prose"><p>看看就离谱……</p>
+<pre><code class="language-javascript">!function (n) { "use strict"; function t(n, t) { var r = (65535 &amp; n) + (65535 &amp; t); return (n &gt;&gt; 16) + (t &gt;&gt; 16) + (r &gt;&gt; 16) &lt;&lt; 16 | 65535 &amp; r } function r(n, t) { return n &lt;&lt; t | n &gt;&gt;&gt; 32 - t } function e(n, e, o, u, c, f) { return t(r(t(t(e, n), t(u, f)), c), o) } function o(n, t, r, o, u, c, f) { return e(t &amp; r | ~t &amp; o, n, t, u, c, f) } function u(n, t, r, o, u, c, f) { return e(t &amp; o | r &amp; ~o, n, t, u, c, f) } function c(n, t, r, o, u, c, f) { return e(t ^ r ^ o, n, t, u, c, f) } function f(n, t, r, o, u, c, f) { return e(r ^ (t | ~o), n, t, u, c, f) } function i(n, r) { n[r &gt;&gt; 5] |= 128 &lt;&lt; r % 32, n[14 + (r + 64 &gt;&gt;&gt; 9 &lt;&lt; 4)] = r; var e, i, a, d, h, l = 1732584193, g = -271733879, v = -1732584194, m = 271733878; for (e = 0; e &lt; n.length; e += 16)i = l, a = g, d = v, h = m, g = f(g = f(g = f(g = f(g = c(g = c(g = c(g = c(g = u(g = u(g = u(g = u(g = o(g = o(g = o(g = o(g, v = o(v, m = o(m, l = o(l, g, v, m, n[e], 7, -680876936), g, v, n[e + 1], 12, -389564586), l, g, n[e + 2], 17, 606105819), m, l, n[e + 3], 22, -1044525330), v = o(v, m = o(m, l = o(l, g, v, m, n[e + 4], 7, -176418897), g, v, n[e + 5], 12, 1200080426), l, g, n[e + 6], 17, -1473231341), m, l, n[e + 7], 22, -45705983), v = o(v, m = o(m, l = o(l, g, v, m, n[e + 8], 7, 1770035416), g, v, n[e + 9], 12, -1958414417), l, g, n[e + 10], 17, -42063), m, l, n[e + 11], 22, -1990404162), v = o(v, m = o(m, l = o(l, g, v, m, n[e + 12], 7, 1804603682), g, v, n[e + 13], 12, -40341101), l, g, n[e + 14], 17, -1502002290), m, l, n[e + 15], 22, 1236535329), v = u(v, m = u(m, l = u(l, g, v, m, n[e + 1], 5, -165796510), g, v, n[e + 6], 9, -1069501632), l, g, n[e + 11], 14, 643717713), m, l, n[e], 20, -373897302), v = u(v, m = u(m, l = u(l, g, v, m, n[e + 5], 5, -701558691), g, v, n[e + 10], 9, 38016083), l, g, n[e + 15], 14, -660478335), m, l, n[e + 4], 20, -405537848), v = u(v, m = u(m, l = u(l, g, v, m, n[e + 9], 5, 568446438), g, v, n[e + 14], 9, -1019803690), l, g, n[e + 3], 14, -187363961), m, l, n[e + 8], 20, 1163531501), v = u(v, m = u(m, l = u(l, g, v, m, n[e + 13], 5, -1444681467), g, v, n[e + 2], 9, -51403784), l, g, n[e + 7], 14, 1735328473), m, l, n[e + 12], 20, -1926607734), v = c(v, m = c(m, l = c(l, g, v, m, n[e + 5], 4, -378558), g, v, n[e + 8], 11, -2022574463), l, g, n[e + 11], 16, 1839030562), m, l, n[e + 14], 23, -35309556), v = c(v, m = c(m, l = c(l, g, v, m, n[e + 1], 4, -1530992060), g, v, n[e + 4], 11, 1272893353), l, g, n[e + 7], 16, -155497632), m, l, n[e + 10], 23, -1094730640), v = c(v, m = c(m, l = c(l, g, v, m, n[e + 13], 4, 681279174), g, v, n[e], 11, -358537222), l, g, n[e + 3], 16, -722521979), m, l, n[e + 6], 23, 76029189), v = c(v, m = c(m, l = c(l, g, v, m, n[e + 9], 4, -640364487), g, v, n[e + 12], 11, -421815835), l, g, n[e + 15], 16, 530742520), m, l, n[e + 2], 23, -995338651), v = f(v, m = f(m, l = f(l, g, v, m, n[e], 6, -198630844), g, v, n[e + 7], 10, 1126891415), l, g, n[e + 14], 15, -1416354905), m, l, n[e + 5], 21, -57434055), v = f(v, m = f(m, l = f(l, g, v, m, n[e + 12], 6, 1700485571), g, v, n[e + 3], 10, -1894986606), l, g, n[e + 10], 15, -1051523), m, l, n[e + 1], 21, -2054922799), v = f(v, m = f(m, l = f(l, g, v, m, n[e + 8], 6, 1873313359), g, v, n[e + 15], 10, -30611744), l, g, n[e + 6], 15, -1560198380), m, l, n[e + 13], 21, 1309151649), v = f(v, m = f(m, l = f(l, g, v, m, n[e + 4], 6, -145523070), g, v, n[e + 11], 10, -1120210379), l, g, n[e + 2], 15, 718787259), m, l, n[e + 9], 21, -343485551), l = t(l, i), g = t(g, a), v = t(v, d), m = t(m, h); return [l, g, v, m] } function a(n) { var t, r = "", e = 32 * n.length; for (t = 0; t &lt; e; t += 8)r += String.fromCharCode(n[t &gt;&gt; 5] &gt;&gt;&gt; t % 32 &amp; 255); return r } function d(n) { var t, r = []; for (r[(n.length &gt;&gt; 2) - 1] = void 0, t = 0; t &lt; r.length; t += 1)r[t] = 0; var e = 8 * n.length; for (t = 0; t &lt; e; t += 8)r[t &gt;&gt; 5] |= (255 &amp; n.charCodeAt(t / 8)) &lt;&lt; t % 32; return r } function h(n) { return a(i(d(n), 8 * n.length)) } function l(n, t) { var r, e, o = d(n), u = [], c = []; for (u[15] = c[15] = void 0, o.length &gt; 16 &amp;&amp; (o = i(o, 8 * n.length)), r = 0; r &lt; 16; r += 1)u[r] = 909522486 ^ o[r], c[r] = 1549556828 ^ o[r]; return e = i(u.concat(d(t)), 512 + 8 * t.length), a(i(c.concat(e), 640)) } function g(n) { var t, r, e = ""; for (r = 0; r &lt; n.length; r += 1)t = n.charCodeAt(r), e += "0123456789abcdef".charAt(t &gt;&gt;&gt; 4 &amp; 15) + "0123456789abcdef".charAt(15 &amp; t); return e } function v(n) { return unescape(encodeURIComponent(n)) } function m(n) { return h(v(n)) } function p(n) { return g(m(n)) } function s(n, t) { return l(v(n), v(t)) } function C(n, t) { return g(s(n, t)) } function A(n, t, r) { return t ? r ? s(t, n) : C(t, n) : r ? m(n) : p(n) } "function" == typeof define &amp;&amp; define.amd ? define(function () { return A }) : "object" == typeof module &amp;&amp; module.exports ? module.exports = A : n.md5 = A }(this);
+
+function Sign(list, scene = "default", alt = true) {
+    const LIM = {
+        "default": {
+            1: 1,
+            10: 8,
+            60: 30,
+            300: 100,
+            600: 150,
+            1800: 300,
+            3600: 400,
+        },
+        "read_count": {
+            1: 1,
+        },
+        "login": {
+            1: 1,
+            5: 2,
+            10: 3,
+            60: 5,
+            600: 10,
+            1800: 20,
+            3600: 30,
+        },
+        "register": {
+            1800: 1
+        },
+        "article": {
+            60: 3,
+            300: 8,
+            600: 10,
+            1800: 18,
+            3600: 35,
+        },
+        "comment": {
+            5: 1,
+            15: 2,
+            30: 3,
+            60: 5,
+            300: 10,
+            1200: 20,
+            3600: 30,
+        },
+        "edit_information": {
+            60: 1,
+            300: 3,
+            600: 5,
+            3600: 6,
+        },
+    };
+    // 校验
+    if (typeof (window) === "undefined" || window === null) { return undefined; }
+    if (window.location.hostname.slice(-9) !== ".yxzl.top" &amp;&amp; window.location.hostname.slice(-17) !== ".yixiangzhilv.com") { return undefined; }
+    if (typeof (list) === "undefined" || list === null || LIM[scene] === undefined) { return undefined; }
+    if (window.localStorage.getItem("req_" + scene) === null) {
+        window.localStorage.setItem("req_" + scene, JSON.stringify([]));
+    }
+
+    // 确认请求次数
+    let req = JSON.parse(window.localStorage.getItem("req_" + scene)), now = parseInt(new Date().getTime() / 1000);
+    let lim = LIM[scene];
+    for (let i in lim) {
+        i = parseInt(i);
+        if (lim[i] &gt; req.length) { break; }
+        if (req[req.length - lim[i]] + i &gt; now) {
+            if (alt) { alert(`请求过于频繁，当前场景提交限制为每${i}秒${lim[i]}次。`); }
+            return undefined;
+        }
+    }
+
+    // 生成
+    let result = "";
+    for (let i = 0; i &lt; list.length; i++) {
+        result = result + md5(btoa(md5(String(list[i]))));
+    }
+    result = result + scene;
+
+    // 记录请求
+    now -= 86400;
+    while (req[0] &lt; now) req.shift();
+    req[req.length] = parseInt(new Date().getTime() / 1000);
+    window.localStorage.setItem("req_" + scene, JSON.stringify(req));
+    result = md5(result);
+    return result;
+}
+</code></pre>
+<pre><code class="language-python">signs = []
+
+def post_check(data, scene, sign, save=True):
+    if sign in signs:
+        return "签名已存在"
+    ans = ""
+    for i in data:
+        ans += get_md5(get_base64(get_md5(str(i))))
+    ans += scene
+    if get_md5(ans) != sign:
+        return "签名错误"
+    if save:
+        signs.append(sign)
+    return None
+</code></pre>
+</div>
+</article>
+<section class="card comments-card" id="comments">
+  <div class="card-head"><h2>评论 <span class="muted">0</span></h2></div>
+  <p class="empty">还没有人评论</p>
+</section>
+<nav class="prevnext"><a class="pn prev" href="12043.html"><small>← 上一篇</small><span>如何看待青岛中学十年级“明确反对过密的异性交往”？</span></a><a class="pn next" href="12045.html"><small>下一篇 →</small><span>最后的告别……</span></a></nav>
+</div>
+</main>
+<script src="../assets/app.js?v=mxgdee6f" defer></script>
+</body>
+</html>

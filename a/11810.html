@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1210" media="(prefers-color-scheme: dark)">
+<title>My Experience of Using FydeOS · 瓜田存档</title>
+<meta name="description" content="UPD Jul 2022: Fixed grammar mistakes UPD May 2022: Drivers for my LAN card disappeared in FydeOS 14.…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg transform='rotate(-20 32 30)'%3E%3Cpath d='M4 22h56a28 28 0 0 1-56 0Z' fill='%231d7a4c'/%3E%3Cpath d='M7.5 22h49a24.5 24.5 0 0 1-49 0Z' fill='%23cfeec0'/%3E%3Cpath d='M10.5 22h43a21.5 21.5 0 0 1-43 0Z' fill='%23ef4b50'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css?v=mxgdee6f">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 64 64"><g transform="rotate(-20 32 30)"><path d="M4 22h56a28 28 0 0 1-56 0Z" fill="#1d7a4c"/><path d="M7.5 22h49a24.5 24.5 0 0 1-49 0Z" fill="#cfeec0"/><path d="M10.5 22h43a21.5 21.5 0 0 1-43 0Z" fill="#ef4b50"/><path d="M10.5 22h43" stroke="#f7838a" stroke-width="2"/><g fill="#1b201d"><ellipse cx="21" cy="29" rx="1.7" ry="2.7" transform="rotate(-25 21 29)"/><ellipse cx="32" cy="34" rx="1.7" ry="2.7"/><ellipse cx="43" cy="29" rx="1.7" ry="2.7" transform="rotate(25 43 29)"/><ellipse cx="26.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(-15 26.5 38.5)"/><ellipse cx="37.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(15 37.5 38.5)"/></g></g></symbol></svg>
+<div class="progress" data-progress></div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../index.html"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg><span class="brand-text"><span class="brand-name">瓜田存档</span><span class="brand-sub">QA · ARCHIVE</span></span></a>
+    <div class="top-actions">
+      <button type="button" class="search-btn" data-search-open aria-label="搜索（快捷键 /）"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd>/</kbd></button>
+      <nav class="nav"><a href="../index.html">首页</a><a href="../articles.html" class="active" aria-current="page">文章</a><a href="../users.html">用户</a></nav>
+    </div>
+  </div>
+</header>
+<main class="main">
+<div class="wrap narrow">
+<article class="card article">
+  <nav class="crumbs"><a href="../articles.html">全部文章</a><span>/</span><span>#11810</span></nav>
+  <h1 class="article-title">My Experience of Using FydeOS</h1>
+  <div class="byline">
+    <span class="avatar md" style="--h:126" aria-hidden="true">A</span>
+    <div class="byline-main"><div class="byline-name"><a class="user-link" href="../u/1001.html">Alpha</a></div>
+    <div class="byline-meta"><time>2022-04-03 22:22</time><span>编辑于 2022-07-06 23:56</span></div></div>
+    <a href="#comments"><span class="pill">3</span></a>
+  </div>
+  <div class="prose"><p><strong>UPD Jul 2022: Fixed grammar mistakes</strong><br /><strong>UPD May 2022: Drivers for my LAN card disappeared in FydeOS 14.3. I'm returning to Ubuntu 20.04.</strong></p>
+<h1>Introduction</h1>
+<p>In late February, I heard that Google released a light-weight, open source and Linux-based operating system called ChromeOS. As I have great demand for testing my code in Linux environment, I surfed the Internet to find out more about it. I didn't expect to find out anything because Google was banned from mainland China, but what I found really surprised me: Tuosui Technologies in Beijing had made FydeOS from the open-sourced part of ChromeOS, and it's free to use. Immediately. I downloaded the image and flashed it onto my USB drive. Until now, I have been using FydeOS for a whole month. I found that I really underestimated it.</p>
+<h1>Installation</h1>
+<p>The install process is quite simple. Just flash the image onto the USB drive, boot via USB in BIOS, then follow the guide to install. There was a complete guide on their official website, for both single-install, or even install with dual boot. What surprised me most was that the installation of rEFI was automatic! That makes a sharp contract with Linux distros like Ubuntu, which makes you do all the work. It took no longer than 20 minutes to finish the whole process.</p>
+<h1>Advantages</h1>
+<p>Before starting to compare FydeOS with other OS, we need to have an idea of its purpose. Google said that it's "a simple access to the Internet", which means most of your work should be done in a browser. That gives FydeOS an extreme low hardware requirement. It can even run on my mum's PC with an Intel i3 Gen 3. In recent years, it added support to running Android and Linux apps in subsystems. It's a light-weight, Internet based OS for low end PCs or tablets.</p>
+<p>For me, the first and biggest advantage is the Linux container. It allows me to run Linux apps, practice Linux and run my C++ codes. But the difference between installing an ordinary Linux distro is that I can backup its system image easily, and format or restore it without modifying FydeOS. Since I installed only Visual Studio Code and C++ compiler, the backup took only half an hour and used only 1.2GB of storage. I haven't met any problems with the Linux subsystem, so the restore process has not been tested yet. </p>
+<p>Another benefit is that it's really light. I installed the OS in 64GB partition, and there's still 20% left after a month. Although it's small, it has almost all of what I need. Chinese input method, space key preview, graceful animation, remote desktop, quick search... They're all integrated into the system. It even had print drivers for my HP printer, which had no official drivers for Linux. So I don't need to install third-party apps for these functions I need to be implemented, and I no longer need to wait for these apps to autostart when I turn on my PC. </p>
+<p>Third, the UI is well-designed. All of the system apps and most apps in the Android subsystem come with Material Design, which makes the whole system look more harmonious. Compared to Windows, Microsoft said that they have "made Windows 11 with the new 'Fluent Design'", and released countless ads showing how "beautiful" it is. But in fact, if you transfer files via FTP or MTP protocol, you'll find the classic UI which accompanied us all the way from Windows 2000. Also, Windows CMD and PowerShell have been upgraded to Windows Terminal in Windows 11, also with Fluent Design. But if you run CMD as admin, you'll find yourself using the old UI again. Since Windows NT was released, none of its updates have been updated completely. But compared to ChromeOS, which was just released a few years ago and widely used in 2020 when the pandemic broke out, the latter is still new and energetic.</p>
+<h1>Disadvantages</h1>
+<p>FydeOS is good, but not perfect. There're still a lot of reasons for me to keep both FydeOS and Windows installed. The biggest problem is the lack of app support. Many apps I often use don't support FydeOS. I hoped that they'll run on the Android subsystem, but it turned out that most of them even have poor support for Android tablets, which means that I won't be able to use them in full screen. It's ok for apps like WeChat and CoolAPK, but for those I wanted to use in full screen, that's not a satisfying experience. And if I want to open more than one Android apps that uses the keyboard, the keyboard will only function on the first app, instead of the focused one. If I can have only one app using the keyboard, and running in full screen is disabled, why don't I use my phone? The last option -- web apps, is useable, but much harder to use than local apps. I'm now writing this evaluation using Shimo online docs in FydeOS, and the biggest problem is automatic spelling correction is disabled. I need to look carefully for spelling mistakes, or copy the whole document into YoudaoWriting for correction.</p>
+<p>The second disadvantage is that some of my devices are unsupported. The touch pad integrated in my laptop has no drivers in FydeOS and can't be used at all. Using a wireless mouse is also convenient sometimes, but when you're in a tough space, like the tables on high-speed trains, it's not as convenient. According to their official website, AMD's CPUs are still not supported. But the good news is all my devices expect the touch pad are supported, including the integrated keyboard and all IOs, HP laserjet printer, Logitech keyboard&amp;mouse and USB-A to RJ45 LAN port dock.</p>
+<p>Last, but definitely not least, is the lack of support. I can understand that FydeOS for PC is free, and it still has a lot to do, and it's smart to make the FydeOS community come with the system, but the idea of all problems of the system need to be solved without official support can still stop some newcomers who don't have a lot of computer knowledge from giving it a try.</p>
+<h1>Summary</h1>
+<p>I'd say that FydeOS, unlike most Linux distros, is not something built to completely replace Windows. Just have a look at all the Chromebooks in the market, Intel Cerelon processors are still mainly used, even if there's an Intel Core, it's probably an i3 8-Gen. The reason that ChromeOS has such low system requirement is that its apps depend deeply on the Internet. But currently, these web services still don't exist, especially in China, so for people who require professional apps in their work process, FydeOS isn't a good choice. But for light users like me, who only write some documents, code a few hundred code lines and browse the web, it's extremely useful. If you're also in mainland China and can hardly access Google or Microsoft's service like me, I recommend Shimo Docs, which is an online editor and supports Microsoft Office files, to edit your documents, and Visual Studio Code, on Linux, to code and edit Markdown. Another problem is that Chromium in FydeOS only supports FydeOS account, which means that you can't access your password saved on other systems. A way to solve the problem is to install the Linux version of the browser you're using, and access your password there. So to sum up, if you want something to replace Windows completely, FydeOS is not your choice. But it works great as a second system, to run Linux and Android apps, and save battery when you're outside. If you want to try something new and useful, I'll definitely recommend FydeOS to you.</p>
+</div>
+</article>
+<section class="card comments-card" id="comments">
+  <div class="card-head"><h2>评论 <span class="muted">3</span></h2></div>
+  <ol class="comments"><li class="comment" id="c7449">
+<span class="avatar " style="--h:339" aria-hidden="true">D</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/5.html">dw</a><time>2022-04-03 23:00</time><span class="floor">#1</span></div>
+  
+  <div class="prose small"><p>OK 有空一定来给你翻译</p>
+</div>
+  <time class="comment-time-m">2022-04-03 23:00</time>
+</div>
+</li>
+<li class="comment" id="c7474">
+<span class="avatar " style="--h:15" aria-hidden="true">E</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/389.html">Exist</a><time>2022-04-06 22:46</time><span class="floor">#2</span></div>
+  
+  <div class="prose small"><p>盲猜一波fxx</p>
+</div>
+  <time class="comment-time-m">2022-04-06 22:46</time>
+</div>
+</li>
+<li class="comment" id="c7478">
+<span class="avatar " style="--h:267" aria-hidden="true">Q</span>
+<div class="comment-main">
+  <div class="comment-head"><a class="user-link" href="../u/700.html">qwer</a><time>2022-04-08 21:40</time><span class="floor">#3</span></div>
+  
+  <div class="prose small"><p>fxx是你吗（doge</p>
+</div>
+  <time class="comment-time-m">2022-04-08 21:40</time>
+</div>
+</li></ol>
+</section>
+<nav class="prevnext"><a class="pn prev" href="11809.html"><small>← 上一篇</small><span>我真的会被夜间模式笑死</span></a><a class="pn next" href="11811.html"><small>下一篇 →</small><span>代码和化学，细品</span></a></nav>
+</div>
+</main>
+<script src="../assets/app.js?v=mxgdee6f" defer></script>
+</body>
+</html>

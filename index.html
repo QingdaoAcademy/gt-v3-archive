@@ -1,50 +1,63 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <title>首页</title>
-  <style>
-    body {
-      font-family: "Segoe UI", "PingFang SC", sans-serif;
-      background: #f5f7fa;
-      margin: 0;
-      padding: 20px;
-      color: #333;
-    }
-    .container {
-      max-width: 600px;
-      margin: auto;
-      background: #fff;
-      border-radius: 12px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-      padding: 30px 40px;
-      text-align: center;
-    }
-    h1 {
-      font-size: 24px;
-      margin-bottom: 30px;
-    }
-    a {
-      display: block;
-      margin: 12px 0;
-      padding: 12px 20px;
-      font-size: 16px;
-      text-decoration: none;
-      color: #fff;
-      background: #0070f3;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-    a:hover {
-      background: #0051a8;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1210" media="(prefers-color-scheme: dark)">
+<title>瓜田存档 · QA 瓜田 v3</title>
+<meta name="description" content="QA 瓜田 v3 的只读归档：2022—2024 年的全部帖子与评论">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg transform='rotate(-20 32 30)'%3E%3Cpath d='M4 22h56a28 28 0 0 1-56 0Z' fill='%231d7a4c'/%3E%3Cpath d='M7.5 22h49a24.5 24.5 0 0 1-49 0Z' fill='%23cfeec0'/%3E%3Cpath d='M10.5 22h43a21.5 21.5 0 0 1-43 0Z' fill='%23ef4b50'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css?v=mxgdee6f">
 </head>
 <body>
-  <div class="container">
-    <h1>数据展示首页</h1>
-    <a href="users.html?fetch=users.json">用户列表</a>
-    <a href="articles.html?fetch=articles.json">文章列表</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 64 64"><g transform="rotate(-20 32 30)"><path d="M4 22h56a28 28 0 0 1-56 0Z" fill="#1d7a4c"/><path d="M7.5 22h49a24.5 24.5 0 0 1-49 0Z" fill="#cfeec0"/><path d="M10.5 22h43a21.5 21.5 0 0 1-43 0Z" fill="#ef4b50"/><path d="M10.5 22h43" stroke="#f7838a" stroke-width="2"/><g fill="#1b201d"><ellipse cx="21" cy="29" rx="1.7" ry="2.7" transform="rotate(-25 21 29)"/><ellipse cx="32" cy="34" rx="1.7" ry="2.7"/><ellipse cx="43" cy="29" rx="1.7" ry="2.7" transform="rotate(25 43 29)"/><ellipse cx="26.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(-15 26.5 38.5)"/><ellipse cx="37.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(15 37.5 38.5)"/></g></g></symbol></svg>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg><span class="brand-text"><span class="brand-name">瓜田存档</span><span class="brand-sub">QA · ARCHIVE</span></span></a>
+    <div class="top-actions">
+      <button type="button" class="search-btn" data-search-open aria-label="搜索（快捷键 /）"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd>/</kbd></button>
+      <nav class="nav"><a href="index.html" class="active" aria-current="page">首页</a><a href="articles.html">文章</a><a href="users.html">用户</a></nav>
+    </div>
   </div>
+</header>
+<main class="main">
+<div class="wrap">
+<section class="intro">
+  <div class="intro-text">
+    <h1>瓜田存档</h1>
+    <p>QA 瓜田 v3 的只读归档。收录 2022 年 2 月至 2024 年 11 月间的全部帖子与评论，按原样保存，不再更新。</p>
+    <dl class="facts">
+      <div><dt>文章</dt><dd><a href="articles.html">1,037</a></dd></div>
+      <div><dt>评论</dt><dd>3,944</dd></div>
+      <div><dt>用户</dt><dd><a href="users.html?scope=all">1,249</a></dd></div>
+    </dl>
+    <button type="button" class="home-search" data-search-open><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索帖子、评论和用户…</span><kbd>/</kbd></button>
+  </div>
+  <figure class="trend">
+    <figcaption>每月发帖<span>高峰 2022 年 3 月，439 篇</span></figcaption>
+    <div class="bars"><span style="--v:43.7%" data-tip="2022 年 2 月 · 192 篇"></span><span style="--v:100.0%" data-tip="2022 年 3 月 · 439 篇"></span><span style="--v:13.0%" data-tip="2022 年 4 月 · 57 篇"></span><span style="--v:13.4%" data-tip="2022 年 5 月 · 59 篇"></span><span style="--v:13.2%" data-tip="2022 年 6 月 · 58 篇"></span><span style="--v:4.0%" data-tip="2022 年 7 月 · 13 篇"></span><span style="--v:5.5%" data-tip="2022 年 8 月 · 24 篇"></span><span style="--v:4.8%" data-tip="2022 年 9 月 · 21 篇"></span><span style="--v:14.1%" data-tip="2022 年 10 月 · 62 篇"></span><span style="--v:9.6%" data-tip="2022 年 11 月 · 42 篇"></span><span style="--v:4.0%" data-tip="2022 年 12 月 · 1 篇"></span><span style="--v:4.0%" data-tip="2023 年 1 月 · 10 篇"></span><span style="--v:4.0%" data-tip="2023 年 2 月 · 5 篇"></span><span style="--v:4.0%" data-tip="2023 年 3 月 · 11 篇"></span><span style="--v:4.0%" data-tip="2023 年 4 月 · 1 篇"></span><span style="--v:4.0%" data-tip="2023 年 5 月 · 2 篇"></span><span class="zero" style="--v:0%" data-tip="2023 年 6 月 · 0 篇"></span><span style="--v:4.0%" data-tip="2023 年 7 月 · 1 篇"></span><span style="--v:4.0%" data-tip="2023 年 8 月 · 1 篇"></span><span style="--v:4.0%" data-tip="2023 年 9 月 · 2 篇"></span><span style="--v:4.0%" data-tip="2023 年 10 月 · 6 篇"></span><span style="--v:4.0%" data-tip="2023 年 11 月 · 17 篇"></span><span style="--v:4.0%" data-tip="2023 年 12 月 · 2 篇"></span><span style="--v:4.0%" data-tip="2024 年 1 月 · 4 篇"></span><span class="zero" style="--v:0%" data-tip="2024 年 2 月 · 0 篇"></span><span style="--v:4.0%" data-tip="2024 年 3 月 · 1 篇"></span><span style="--v:4.0%" data-tip="2024 年 4 月 · 1 篇"></span><span class="zero" style="--v:0%" data-tip="2024 年 5 月 · 0 篇"></span><span class="zero" style="--v:0%" data-tip="2024 年 6 月 · 0 篇"></span><span class="zero" style="--v:0%" data-tip="2024 年 7 月 · 0 篇"></span><span class="zero" style="--v:0%" data-tip="2024 年 8 月 · 0 篇"></span><span style="--v:4.0%" data-tip="2024 年 9 月 · 1 篇"></span><span style="--v:4.0%" data-tip="2024 年 10 月 · 2 篇"></span><span style="--v:4.0%" data-tip="2024 年 11 月 · 2 篇"></span></div>
+    <div class="bars-axis"><a style="--n:11" href="articles.html?year=2022">2022<em>968 篇</em></a><a style="--n:12" href="articles.html?year=2023">2023<em>58 篇</em></a><a style="--n:11" href="articles.html?year=2024">2024<em>11 篇</em></a></div>
+  </figure>
+</section>
+<div class="grid-2">
+  <section class="card">
+    <div class="card-head"><h2>最新发布</h2><a class="more" href="articles.html?sort=new">查看更多</a></div>
+    <ul class="feature"><li><a href="a/12222.html"><span class="date"><b>11.18</b><small>2024</small></span><span class="f-body"><span class="f-title"><span>瓜田被ban了</span><span class="pill">9</span></span><span class="f-ex">隔壁的瓜田被学校禁止了，网站已经进不去了 我正磨利我的爪和牙准备战斗</span><span class="f-meta"><span>张达哥拉斯</span><span>2024-11-18</span></span></span></a></li><li><a href="a/12221.html"><span class="date"><b>11.03</b><small>2024</small></span><span class="f-body"><span class="f-title"><span>还有人吗</span><span class="pill">1</span></span><span class="f-ex">-</span><span class="f-meta"><span>0xF</span><span>2024-11-03</span></span></span></a></li><li><a href="a/12220.html"><span class="date"><b>10.26</b><small>2024</small></span><span class="f-body"><span class="f-title"><span>1</span></span><span class="f-ex">1</span><span class="f-meta"><span>zhuzijun</span><span>2024-10-26</span></span></span></a></li><li><a href="a/12219.html"><span class="date"><b>10.20</b><small>2024</small></span><span class="f-body"><span class="f-title"><span>还能用呀</span></span><span class="f-ex">还能用呀</span><span class="f-meta"><span>admin</span><span>2024-10-20</span></span></span></a></li><li><a href="a/12218.html"><span class="date"><b>09.21</b><small>2024</small></span><span class="f-body"><span class="f-title"><span>新瓜田？</span><span class="pill">2</span></span><span class="f-ex">Coming soon... [图片] [图片] [图片]</span><span class="f-meta"><span>dw</span><span>2024-09-21</span></span></span></a></li><li><a href="a/12217.html"><span class="date"><b>04.03</b><small>2024</small></span><span class="f-body"><span class="f-title"><span>再见咯</span></span><span class="f-ex">看起来不再有人用瓜田了 那么再见啦（本站点将关闭所有更改功能，保留浏览） 欢迎未来有编程兴趣的同…</span><span class="f-meta"><span>dw</span><span>2024-04-03</span></span></span></a></li></ul>
+  </section>
+  <section class="card">
+    <div class="card-head"><h2>讨论最热</h2><a class="more" href="articles.html?sort=hot">查看更多</a></div>
+    <ul class="feature"><li><a href="a/11255.html"><span class="rank">1</span><span class="f-body"><span class="f-title"><span>我心动了</span><span class="pill hot">190</span></span><span class="f-ex">有人知道青中七年级的，那个长了一个娃娃脸的小女孩吗，她真的好小一只，好可爱，有没有兴趣和学长谈场…</span><span class="f-meta"><span>素笺淡墨</span><span>2022-03-20</span></span></span></a></li><li><a href="a/125.html"><span class="rank">2</span><span class="f-body"><span class="f-title"><span>aaaaa之前帖子不知道为什么没了</span><span class="pill hot">98</span></span><span class="f-ex">对不起刚刚2楼的姐姐aaaaa 我是真的很爱shy真的很爱aaaaa 如有冒犯真的对不起aaa</span><span class="f-meta"><span>aaaaa</span><span>2022-02-25</span></span></span></a></li><li><a href="a/144.html"><span class="rank">3</span><span class="f-body"><span class="f-title"><span>为什么都要骂我aaa</span><span class="pill hot">59</span></span><span class="f-ex">我只是单纯喜欢shy哥哥为什么要骂我aaaaaa我觉得我有能力a a a</span><span class="f-meta"><span>aaaaa</span><span>2022-02-25</span></span></span></a></li><li><a href="a/11202.html"><span class="rank">4</span><span class="f-body"><span class="f-title"><span>第五题</span><span class="pill hot">51</span></span><span class="f-ex">一直在补作业的我终于把题赶出来了…… 今天是美术 [图片]</span><span class="f-meta"><span>两宽</span><span>2022-03-16</span></span></span></a></li><li><a href="a/12196.html"><span class="rank">5</span><span class="f-body"><span class="f-title"><span>不算告白的告别？</span><span class="pill hot">47</span></span><span class="f-ex">喜欢七年级的辛则成同学很久了但是听说他最近谈恋爱了 那么祝你们幸福哦</span><span class="f-meta"><span>虚拟</span><span>2023-11-05</span></span></span></a></li><li><a href="a/87.html"><span class="rank">6</span><span class="f-body"><span class="f-title"><span>来说说青中的美女吧</span><span class="pill hot">40</span></span><span class="f-ex">大家认为的美女都有谁 顺便标下年级</span><span class="f-meta"><span>qqqqqqqqqq</span><span>2022-02-25</span></span></span></a></li></ul>
+  </section>
+</div>
+<section class="card">
+  <div class="card-head"><h2>活跃作者</h2><a class="more" href="users.html?sort=new">全部用户</a></div>
+  <div class="chips"><a class="chip" href="u/5.html"><span class="avatar sm" style="--h:339" aria-hidden="true">D</span><span>dw</span><em>63 篇</em></a><a class="chip" href="u/1.html"><span class="avatar sm" style="--h:58" aria-hidden="true">T</span><span>test</span><em>50 篇</em></a><a class="chip" href="u/49.html"><span class="avatar sm" style="--h:179" aria-hidden="true">倒</span><span>倒霉熊</span><em>38 篇</em></a><a class="chip" href="u/409.html"><span class="avatar sm" style="--h:16" aria-hidden="true">M</span><span>Monday</span><em>32 篇</em></a><a class="chip" href="u/368.html"><span class="avatar sm" style="--h:183" aria-hidden="true">W</span><span>WHOAMI</span><em>31 篇</em></a><a class="chip" href="u/1001.html"><span class="avatar sm" style="--h:126" aria-hidden="true">A</span><span>Alpha</span><em>30 篇</em></a><a class="chip" href="u/6.html"><span class="avatar sm" style="--h:75" aria-hidden="true">M</span><span>modenicheng</span><em>28 篇</em></a><a class="chip" href="u/670.html"><span class="avatar sm" style="--h:165" aria-hidden="true">W</span><span>wzh</span><em>26 篇</em></a><a class="chip" href="u/420.html"><span class="avatar sm" style="--h:321" aria-hidden="true">铁</span><span>铁锅炖自己</span><em>25 篇</em></a><a class="chip" href="u/256.html"><span class="avatar sm" style="--h:73" aria-hidden="true">I</span><span>Iron_Grey_</span><em>21 篇</em></a><a class="chip" href="u/668.html"><span class="avatar sm" style="--h:15" aria-hidden="true">W</span><span>whoami</span><em>18 篇</em></a><a class="chip" href="u/65.html"><span class="avatar sm" style="--h:125" aria-hidden="true">攸</span><span>攸の心</span><em>17 篇</em></a><a class="chip" href="u/371.html"><span class="avatar sm" style="--h:118" aria-hidden="true">H</span><span>Huangsam04</span><em>16 篇</em></a><a class="chip" href="u/32.html"><span class="avatar sm" style="--h:146" aria-hidden="true">爱</span><span>爱心修勾</span><em>15 篇</em></a><a class="chip" href="u/82.html"><span class="avatar sm" style="--h:225" aria-hidden="true">焦</span><span>焦头烂鹅</span><em>14 篇</em></a><a class="chip" href="u/709.html"><span class="avatar sm" style="--h:173" aria-hidden="true">麻</span><span>麻木</span><em>13 篇</em></a></div>
+</section>
+</div>
+</main>
+<script src="assets/app.js?v=mxgdee6f" defer></script>
 </body>
 </html>

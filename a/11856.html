@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1210" media="(prefers-color-scheme: dark)">
+<title>AOSP-like Third Party ROMs--Concise or Crude? · 瓜田存档</title>
+<meta name="description" content="（我翻了翻XDA，英文里好像没有“定制ROM”和“类原生”的词语，就按照字面意思写成了“In-depth Customized ROM”和“AOSP-like ROM”，并且这一篇有一些东西我是真的查…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg transform='rotate(-20 32 30)'%3E%3Cpath d='M4 22h56a28 28 0 0 1-56 0Z' fill='%231d7a4c'/%3E%3Cpath d='M7.5 22h49a24.5 24.5 0 0 1-49 0Z' fill='%23cfeec0'/%3E%3Cpath d='M10.5 22h43a21.5 21.5 0 0 1-43 0Z' fill='%23ef4b50'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css?v=mxgdee6f">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 64 64"><g transform="rotate(-20 32 30)"><path d="M4 22h56a28 28 0 0 1-56 0Z" fill="#1d7a4c"/><path d="M7.5 22h49a24.5 24.5 0 0 1-49 0Z" fill="#cfeec0"/><path d="M10.5 22h43a21.5 21.5 0 0 1-43 0Z" fill="#ef4b50"/><path d="M10.5 22h43" stroke="#f7838a" stroke-width="2"/><g fill="#1b201d"><ellipse cx="21" cy="29" rx="1.7" ry="2.7" transform="rotate(-25 21 29)"/><ellipse cx="32" cy="34" rx="1.7" ry="2.7"/><ellipse cx="43" cy="29" rx="1.7" ry="2.7" transform="rotate(25 43 29)"/><ellipse cx="26.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(-15 26.5 38.5)"/><ellipse cx="37.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(15 37.5 38.5)"/></g></g></symbol></svg>
+<div class="progress" data-progress></div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../index.html"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg><span class="brand-text"><span class="brand-name">瓜田存档</span><span class="brand-sub">QA · ARCHIVE</span></span></a>
+    <div class="top-actions">
+      <button type="button" class="search-btn" data-search-open aria-label="搜索（快捷键 /）"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd>/</kbd></button>
+      <nav class="nav"><a href="../index.html">首页</a><a href="../articles.html" class="active" aria-current="page">文章</a><a href="../users.html">用户</a></nav>
+    </div>
+  </div>
+</header>
+<main class="main">
+<div class="wrap narrow">
+<article class="card article">
+  <nav class="crumbs"><a href="../articles.html">全部文章</a><span>/</span><span>#11856</span></nav>
+  <h1 class="article-title">AOSP-like Third Party ROMs--Concise or Crude?</h1>
+  <div class="byline">
+    <span class="avatar md" style="--h:126" aria-hidden="true">A</span>
+    <div class="byline-main"><div class="byline-name"><a class="user-link" href="../u/1001.html">Alpha</a></div>
+    <div class="byline-meta"><time>2022-05-03 12:59</time></div></div>
+    
+  </div>
+  <div class="prose"><p>（我翻了翻XDA，英文里好像没有“定制ROM”和“类原生”的词语，就按照字面意思写成了“In-depth Customized ROM”和“AOSP-like ROM”，并且这一篇有一些东西我是真的查字典也查不到，如果英文/技术有误请见谅</p>
+<h1>Why not In-depth Customized ROMs</h1>
+<p>Compared to customized ROMs, a lot of important features seem to be missing in AOSP-like ROMs. Why should we spend time moving to a system that is worse? This was my idea a few months ago, but now after trying a ton of different MIUI versions, combined with a huge amount of Magisk/LSPosed packages, when I switched to AOSP-like ROMs, I just recognized how wrong I used to be.</p>
+<p>So what exactly are AOSP-like ROMs like? I will compare MIUI(V12.0.9.0.QJECNXM, V12.5.9.0.RJECNXM) and StatiXOS(V5.1) on my Redmi Note 9 5G(cannon), and divide my comments into 4 parts.</p>
+<p>But before beginning, I should say that I'm Google's fan, and I love Google's spirit, design and products. So this review is more subjective than objective. Rational comments/discussions are welcomed.</p>
+<h2>P1: UI Design &amp; Animations</h2>
+<p>To talk about UI, material design should be introduced. Icons are made of simple lines and shapes(I'm extremely bad at arts so it's hard for me to describe). The biggest difference I noticed when switching to AOSP-like is that the theme color can change automatically with the wallpaper's color. The theme color will appear in all system apps, interfaces like lock screen and notifications and compatible apps.</p>
+<p>Compared with MIUI, AOSP-like ROMs' animations are much more simple. No nolinear animations, no animation interrput, no blur effect. But such simplicity leads to higher frame rates and less performance occupation. My Dimensity 800U always has a low frame rate if I force it to render full animations by using Magisk. But in StatiXOS, the animations aren't perfect, but it's good enough for me. At least it's complete and doesn't disappear randomly.</p>
+<h2>P2: Functions</h2>
+<p>Diversity of functions isn't really the strength of AOSP-like ROMs, especially if you're in mainland China and being blocked from the "Internet", but that's the reason why so many people choose it. Customized ROMs come with a great number of various functions, which can make them easy to use, but also make them too complex. I'd say that as a technology lover, I didn't even enable more than 60% of MIUI's functions, not to mention there're more in system apps. What's worse, I won't leave MIUI even if the system functions are complete. The input method can't import lexicon and access advanced settings, Xiaoai can't speak English, vision accessibilities functions are almost unusable in some apps. So they end up doing nothing and occupying storage. To uninstall them, I need to use root permissions and risk corrupting the system. In this case, why don't I choose a ROM with almost no extra functions and install my own?</p>
+<h2>P3: Weakness</h2>
+<p>Although AOSP-like ROMs have some advantages over customized ones, they also have weaknesses that can't be neglected. </p>
+<p>If you ask me why I am using StatiXOS, which is almost unknown, here's the first disadvantage. Your device can have a ton of compatible ROMs, like Mi 6, or you might find none of them for your device even if you look through the Internet a hundred times. For the first case, it's not as convenient as it looks. Different ROMs have different strengths and weaknesses, and probably none of them is perfect. For each try, you'll spend a few hours with your data at risk. In the second case, things get much worse. You'll have literally nothing to choose. Encounter bugs? lost all data and return to stock ROM or continue using the imperfect one.</p>
+<p>Second, AOSP-like ROMs have slack background management. So those apps which are not standardized will stay running in background and drain battery. WeChat, Amap and QQ stay running in the background for 23 hours every day. When I was using MIUI, I charge my phone two times every three days during holidays, and three times per week on workdays. After flashing StatiXOS, approximately, I need to charge it once a day.</p>
+<p>Last, is the lack of hardware drivers. Sometimes other devices can't be recognized by third party OS. For me, environment light sensor and fingerprint sensor cannot be used, and in-call volume can't be modified. These flaws will somehow affect your experience, and the only way to solve them is to wait for the developer to solve the problem.</p>
+<h2>P4: The In-depth Spirit of AOSP</h2>
+<p>If you search the Internet, you'll find most blogs and bbs about modifying your phone are about root, Magisk, LSPosed and third-party ROMs. Why are people fascinated with these? Because they want their phone to be completely controlled by themselves. By the contributions of the open-source community, we can achieve this. That's the reason I said that I love Google's spirit.</p>
+<h1>Tutorial for Flashing AOSP-like ROMs</h1>
+<p>NOTICE: This tutorial isn't generic for all phones.</p>
+<p>Unlock your phone's BootLoader. For Xiaomi and Redmi devices, you can unlock it at <a href="https://www.miui.com/unlock/index.html" target="_blank" rel="noopener noreferrer nofollow">https://www.miui.com/unlock/index.html</a>. THIS WILL WIPE ALL YOUR DATA!!! New devices will need to wait for 7 days after you log in your Xiaomi account.</p>
+<p>Find a suitable ROM for your phone. I'm using <a href="https://forum.xda-developers.com/t/rom-12-official-statixos-v5-1-cannon-cannong.4352557" target="_blank" rel="noopener noreferrer nofollow">StatiXOS</a>, but I suggest you to have a look at <a href="https://lineageos.org" target="_blank" rel="noopener noreferrer nofollow">Lineage OS</a>, <a href="https://www.droidontime.com" target="_blank" rel="noopener noreferrer nofollow">DotOS</a>, <a href="https://www.mokeedev.com" target="_blank" rel="noopener noreferrer nofollow">Mokee OS</a> or <a href="https://crdroid.net" target="_blank" rel="noopener noreferrer nofollow">crDroid</a> first, if none of them supports your device, you can search on the Internet or ask for help in your device's bbs on <a href="https://www.coolapk.com" target="_blank" rel="noopener noreferrer nofollow">CoolAPK</a>. Download a .zip file, which should be named like:</p>
+<blockquote>
+<p>statix_cannon-20220405-12-v5.1-OFFICIAL.zip</p>
+</blockquote>
+<p>If it's .tar.gz file, unzip it.</p>
+<p>Download TWRP. You can download one at their <a href="https://twrp.me" target="_blank" rel="noopener noreferrer nofollow">official website</a>, but it will be better if you can get one which is customized for your device. </p>
+<p>From now, you can follow <a href="https://forum.xda-developers.com/t/rom-12-official-statixos-v5-1-cannon-cannong.4352557/page-3#post-86489413" target="_blank" rel="noopener noreferrer nofollow">this guide</a>. </p>
+<p>Here're some useful websites I used:</p>
+<p><a href="https://forum.xda-developers.com/" target="_blank" rel="noopener noreferrer nofollow">https://forum.xda-developers.com/</a></p>
+<p><a href="https://zhuanlan.zhihu.com/p/435031254" target="_blank" rel="noopener noreferrer nofollow">https://zhuanlan.zhihu.com/p/435031254</a></p>
+</div>
+</article>
+<section class="card comments-card" id="comments">
+  <div class="card-head"><h2>评论 <span class="muted">0</span></h2></div>
+  <p class="empty">还没有人评论</p>
+</section>
+<nav class="prevnext"><a class="pn prev" href="11855.html"><small>← 上一篇</small><span>一些问题的说明</span></a><a class="pn next" href="11859.html"><small>下一篇 →</small><span>【官方】 近期上线内容公示（定期更新）[ 已经上线部分新界面的预览 ]</span></a></nav>
+</div>
+</main>
+<script src="../assets/app.js?v=mxgdee6f" defer></script>
+</body>
+</html>

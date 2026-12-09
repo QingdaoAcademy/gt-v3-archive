@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1210" media="(prefers-color-scheme: dark)">
+<title>分享一个好用的linux端微信客户端 · 瓜田存档</title>
+<meta name="description" content="众所周知 张小聋张小龙至今没有开发微信的linux版客户端\ 这对于我这种日用linux的人来说非常不友好\ 之前我试过挺多方法，包括： win虚拟机（能用，最稳定，但是我8G内存撑不住，虚拟机的转化…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg transform='rotate(-20 32 30)'%3E%3Cpath d='M4 22h56a28 28 0 0 1-56 0Z' fill='%231d7a4c'/%3E%3Cpath d='M7.5 22h49a24.5 24.5 0 0 1-49 0Z' fill='%23cfeec0'/%3E%3Cpath d='M10.5 22h43a21.5 21.5 0 0 1-43 0Z' fill='%23ef4b50'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css?v=mxgdee6f">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 64 64"><g transform="rotate(-20 32 30)"><path d="M4 22h56a28 28 0 0 1-56 0Z" fill="#1d7a4c"/><path d="M7.5 22h49a24.5 24.5 0 0 1-49 0Z" fill="#cfeec0"/><path d="M10.5 22h43a21.5 21.5 0 0 1-43 0Z" fill="#ef4b50"/><path d="M10.5 22h43" stroke="#f7838a" stroke-width="2"/><g fill="#1b201d"><ellipse cx="21" cy="29" rx="1.7" ry="2.7" transform="rotate(-25 21 29)"/><ellipse cx="32" cy="34" rx="1.7" ry="2.7"/><ellipse cx="43" cy="29" rx="1.7" ry="2.7" transform="rotate(25 43 29)"/><ellipse cx="26.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(-15 26.5 38.5)"/><ellipse cx="37.5" cy="38.5" rx="1.5" ry="2.4" transform="rotate(15 37.5 38.5)"/></g></g></symbol></svg>
+<div class="progress" data-progress></div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../index.html"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg><span class="brand-text"><span class="brand-name">瓜田存档</span><span class="brand-sub">QA · ARCHIVE</span></span></a>
+    <div class="top-actions">
+      <button type="button" class="search-btn" data-search-open aria-label="搜索（快捷键 /）"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd>/</kbd></button>
+      <nav class="nav"><a href="../index.html">首页</a><a href="../articles.html" class="active" aria-current="page">文章</a><a href="../users.html">用户</a></nav>
+    </div>
+  </div>
+</header>
+<main class="main">
+<div class="wrap narrow">
+<article class="card article">
+  <nav class="crumbs"><a href="../articles.html">全部文章</a><span>/</span><span>#12049</span></nav>
+  <h1 class="article-title">分享一个好用的linux端微信客户端</h1>
+  <div class="byline">
+    <span class="avatar md" style="--h:126" aria-hidden="true">A</span>
+    <div class="byline-main"><div class="byline-name"><a class="user-link" href="../u/1001.html">Alpha</a></div>
+    <div class="byline-meta"><time>2022-10-02 12:26</time><span>编辑于 2022-10-03 10:08</span></div></div>
+    
+  </div>
+  <div class="prose"><h1>众所周知</h1>
+<p><del>张小聋</del>张小龙至今没有开发微信的linux版客户端<br />这对于我这种日用linux的人来说非常不友好<br />之前我试过挺多方法，包括：</p>
+<ul>
+<li>win虚拟机（能用，最稳定，但是我8G内存撑不住，虚拟机的转化效率也感人）</li>
+<li>wine（安装失败，提示you have held broken packages，为了安这玩意我还把系统弄坏了）</li>
+<li>安卓兼容层（效率不错（可能因为都是linux？），但没有中文输入法）</li>
+<li>electronic-wechat（已失效）</li>
+<li>优麒麟与微信合作的linux版微信（功能严重不全，完全不可用）</li>
+<li>deepin-weixin（依赖wine）</li>
+</ul>
+<p>可以看出没一个好用的<br />所以，就有了今天的主角：</p>
+<h1>DoChat（Docker WeChat）</h1>
+<p><a href="https://github.com/huan/docker-wechat" target="_blank" rel="noopener noreferrer nofollow">链接在此</a><br />是GitHub上的一个开源项目，原理应该是在docker容器里配置好wine和微信，以达到开箱即用的体验<br />依赖docker，实测兼容ubuntu 20.04<br />只需要在终端输入<code>curl -sL https://gitee.com/mirrors/dochat/raw/main/dochat.sh | bash</code>即可使用</p>
+<h1>踩过的坑</h1>
+<p>mkdir权限不够：参考<a href="https://github.com/huan/docker-wechat/issues/165" target="_blank" rel="noopener noreferrer nofollow">issue #165</a>，不要用sudo运行，否则会出问题<br />找不到GPU驱动：在ubuntu的software&amp;updates里，选择additional drivers，将GPU的驱动改为默认的开源驱动（我的mx250是这样，或者参考<a href="https://github.com/huan/docker-wechat/issues/173" target="_blank" rel="noopener noreferrer nofollow">issue #173</a>）<br />wine提示“wechat browser出现严重问题”：关掉弹窗即可，不影响使用</p>
+<h3>UPD 22.10.3:</h3>
+<p>补上一条<br />如果中文输入法用不了，可以试试把输入法框架换成ibus再改回fcitx（我也不知道为什么但是确实能解决</p>
+<h1>现存bug</h1>
+<ul>
+<li>在XWindow11中，微信窗口的阴影效果会始终置顶，即使窗口本身已经不在顶端</li>
+<li>收到消息后会弹出“window is ready”的提示（这个可能不算bug，但是配合gnome的steal my focus插件有奇效）</li>
+<li>无法在启动台显示图标</li>
+<li>部分动态emoji无法显示或错位</li>
+</ul>
+<p>总的来说，dochat是我用过最好的linux版微信客户端了，虽然缺点也不少。功能完整，比较稳定（至少我用了三天没遇到过崩溃），使用方便，还没有封号风险，值得一试。</p>
+</div>
+</article>
+<section class="card comments-card" id="comments">
+  <div class="card-head"><h2>评论 <span class="muted">0</span></h2></div>
+  <p class="empty">还没有人评论</p>
+</section>
+<nav class="prevnext"><a class="pn prev" href="12047.html"><small>← 上一篇</small><span>瓜田IM移动版上线啦——在手机和平板上使用瓜田IM！！</span></a><a class="pn next" href="12050.html"><small>下一篇 →</small><span>可不可以有人来瓜田玩这个呢？</span></a></nav>
+</div>
+</main>
+<script src="../assets/app.js?v=mxgdee6f" defer></script>
+</body>
+</html>
