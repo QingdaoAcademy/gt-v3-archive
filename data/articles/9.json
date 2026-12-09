@@ -1,0 +1,80 @@
+{
+  "id": 9,
+  "title": "关于昵称……",
+  "content": "我不觉得透露真实姓名的昵称是个好昵称……在这个匿名BBS上",
+  "create_time": "2022-02-24 15:47:47",
+  "update_time": "2022-02-24 15:47:47",
+  "state": 0,
+  "author": {
+    "id": 6,
+    "username": "modenicheng"
+  },
+  "comments": [
+    {
+      "id": 5,
+      "author": {
+        "id": 5,
+        "username": "dw"
+      },
+      "content": "我觉得你说得对……所以我选择多注册几个账号好耶！",
+      "time": "2022-02-25 00:20:15",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 23,
+      "author": {
+        "id": 27,
+        "username": "纾怅"
+      },
+      "content": "诶嘿",
+      "time": "2022-02-25 04:29:54",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 41,
+      "author": {
+        "id": 33,
+        "username": "zzmz"
+      },
+      "content": "确实好耶",
+      "time": "2022-02-25 05:01:36",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 47,
+      "author": {
+        "id": 3,
+        "username": "Enoooo"
+      },
+      "content": "笑死了哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
+      "time": "2022-02-25 05:05:02",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 48,
+      "author": {
+        "id": 3,
+        "username": "Enoooo"
+      },
+      "content": "",
+      "time": "2022-02-25 05:05:04",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 1543,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "你说得对，Cheng Jiaqi[汪柴]",
+      "time": "2022-02-28 08:56:51",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

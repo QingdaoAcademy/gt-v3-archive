@@ -1,0 +1,25 @@
+{
+  "id": 141,
+  "title": "瓜",
+  "content": "",
+  "create_time": "2022-02-25 11:00:40",
+  "update_time": "2022-02-25 11:00:40",
+  "state": 0,
+  "author": {
+    "id": 301,
+    "username": "吃瓜老板"
+  },
+  "comments": [
+    {
+      "id": 953,
+      "author": {
+        "id": 30,
+        "username": "呱呱唧唧哇"
+      },
+      "content": "害怕",
+      "time": "2022-02-25 18:56:42",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

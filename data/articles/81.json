@@ -1,0 +1,25 @@
+{
+  "id": 81,
+  "title": "希望开发者能做一个精华帖集合的置顶贴",
+  "content": "这样就能避免每次想分享一些有意思的东西却又不好意思让吧主置顶",
+  "create_time": "2022-02-25 07:40:19",
+  "update_time": "2022-02-25 07:40:19",
+  "state": 0,
+  "author": {
+    "id": 7,
+    "username": "wbttm"
+  },
+  "comments": [
+    {
+      "id": 466,
+      "author": {
+        "id": 1,
+        "username": "test"
+      },
+      "content": "好的，收到了[好的]",
+      "time": "2022-02-25 15:45:14",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

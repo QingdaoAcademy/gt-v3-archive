@@ -1,0 +1,25 @@
+{
+  "id": 10988,
+  "title": "pushplus推送加服务token设置",
+  "content": "目前站内通知只有在大家访问的时候才能看到，通知的时效性极低。因此，我们接入了pushplus推送服务，可直接将消息推送到大家的微信上。\n\n首先说明，本消息推送策略全程是由三方平台pushplus（https://www.pushplus.plus/），我们无从得知你的微信信息，因此不存在用户信息泄露问题。\n\n绑定说明：扫描下方二维码关注公众号，将公众号自动回复的token填入个人信息编辑界面中（若没有自动回复可手动回复token获取）。然后，你就可以享受瓜田给你的推送服务了！\n\n!!!IMAGE:https://image.pushplus.plus/pc/image/pushplus_mp.jpg!!!\n\n目前该功能还在测试阶段，可能出现不通知或频繁通知的问题，若产生骚扰你可以随时前往个人信息编辑页解绑token（将那一栏删除留空后保存即可）。极端情况公众号提示你封号风险不要担心，此处所指封号与微信号无关。\n",
+  "create_time": "2022-03-05 10:49:38",
+  "update_time": "2022-03-11 17:08:19",
+  "state": 0,
+  "author": {
+    "id": 1,
+    "username": "test"
+  },
+  "comments": [
+    {
+      "id": 5828,
+      "author": {
+        "id": 32,
+        "username": "爱心修勾"
+      },
+      "content": "所以这是什么（汗",
+      "time": "2022-03-09 14:27:09",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

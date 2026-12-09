@@ -1,0 +1,25 @@
+{
+  "id": 11168,
+  "title": "语文课上大放厥词",
+  "content": "\n牛啊牛啊",
+  "create_time": "2022-03-14 00:47:09",
+  "update_time": "2022-03-14 00:47:09",
+  "state": 0,
+  "author": {
+    "id": 765,
+    "username": "王倬成骨灰粉"
+  },
+  "comments": [
+    {
+      "id": 6596,
+      "author": {
+        "id": 815,
+        "username": "kywankhldd"
+      },
+      "content": "帖主名字不错",
+      "time": "2022-03-19 18:24:11",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

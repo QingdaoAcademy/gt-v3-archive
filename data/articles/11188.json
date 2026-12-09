@@ -1,0 +1,47 @@
+{
+  "id": 11188,
+  "title": "瓜田可不可以加一个关注功能呢？",
+  "content": "rt 经常在瓜田看到有趣的人呀",
+  "create_time": "2022-03-15 08:58:15",
+  "update_time": "2022-03-15 08:58:15",
+  "state": 0,
+  "author": {
+    "id": 420,
+    "username": "铁锅炖自己"
+  },
+  "comments": [
+    {
+      "id": 6319,
+      "author": {
+        "id": 618,
+        "username": "yu_an_72"
+      },
+      "content": "+1 还有能搜到别人ID的那种",
+      "time": "2022-03-15 17:33:18",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6324,
+      "author": {
+        "id": 20,
+        "username": "qa"
+      },
+      "content": "原本是有的，但是站长给删了",
+      "time": "2022-03-15 18:28:05",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6334,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "啊确实确实",
+      "time": "2022-03-15 20:32:57",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

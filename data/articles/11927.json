@@ -1,0 +1,36 @@
+{
+  "id": 11927,
+  "title": "瓜田的青博会摊位&社团",
+  "content": "YES先宣传一下——\n\n# 瓜田联合金家岭项目开发社团，计划开办「青岛中学学生编程社团」啦！\n\n> 背景信息：金家岭学校国际部九年级取消，下学期全部八年级和九年级在校同学将来到青中。\n\n我们希望寻找一批热爱或擅长编程技术的同学们，一起在大家方便的时间，进行以Web项目开发运维为主（当然你想写本地的Python脚本 浏览器插件什么的我们也欢迎啦）的合作，例如瓜田的持续升级和维护等。\n\n我们希望加入的成员每周至少可以拿出累计3小时的时间用于项目开发，且至少已经**熟练掌握以下技术中的一个子项**或**掌握其中的两个子项及以上**：\n\n- 后端（Python3 Node.js Java Golang PHP等）\n- 前端（HTML+CSS+JS Webpack Vue.js jQuery Bootstrap等）\n- 运维（Linux命令 Nginx Apache等）\n- 开发工具（Git Docker K8S等）\n\n如果不确定自己水平如何，可以看看我们的[面试题](https://gt.yxzl.top/article/11929)\n\n唔……的确，对于瓜田这样的项目而言，如果你只是简单地会Python语法而不知道类和对象，草草了解HTML却没有写过一定的CSS和JS，很难完成开发。\n\n不过即便以上内容目前还不十分了解也没有关系，欢迎你先来找我们登记，如果我们无法召集一支项目开发的团队也会适当调整活动内容。\n\n**特别说明的是，项目开发的活动不同于信息学竞赛，参与项目开发大概率无法提高你的竞赛水平，同时信竞基础也不视为你的项目经验~**\n\n如果你有意加入，欢迎明天到青博会#91号联系我们，错过的同学们也可以在评论区留言或加微信 `yxzlwz` 联系\n\n---\n\n![](https://gtcdn.yxzl.top/atc_images/5/1654772463674jpg/30)\n\n![](https://gtcdn.yxzl.top/atc_images/5/165477247214491png/30)\n\n![](https://gtcdn.yxzl.top/atc_images/5/1654841566052qrcode_gtyxzltoppng/30)",
+  "create_time": "2022-06-09 11:01:19",
+  "update_time": "2022-06-10 06:12:53",
+  "state": 0,
+  "author": {
+    "id": 5,
+    "username": "dw"
+  },
+  "comments": [
+    {
+      "id": 7681,
+      "author": {
+        "id": 49,
+        "username": "倒霉熊"
+      },
+      "content": "这里推荐adobe之类盗版软件或者资源就别卖了，万一有人缺德往https://www.ncac.gov.cn/chinacopyright/channels/12578.shtml填了个表就出事了（比如wza）",
+      "time": "2022-06-09 13:20:35",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7682,
+      "author": {
+        "id": 49,
+        "username": "倒霉熊"
+      },
+      "content": "或者打电话给12390",
+      "time": "2022-06-09 13:22:38",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 192,
+  "title": "是不是今天大家都开始补作业了",
+  "content": "论坛如此安静",
+  "create_time": "2022-02-26 02:47:15",
+  "update_time": "2022-02-26 02:47:15",
+  "state": 0,
+  "author": {
+    "id": 1,
+    "username": "test"
+  },
+  "comments": [
+    {
+      "id": 1396,
+      "author": {
+        "id": 6,
+        "username": "modenicheng"
+      },
+      "content": "确实[狗头]",
+      "time": "2022-02-26 03:47:26",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 1401,
+      "author": {
+        "id": 27,
+        "username": "纾怅"
+      },
+      "content": "你快写吧……",
+      "time": "2022-02-26 04:13:02",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

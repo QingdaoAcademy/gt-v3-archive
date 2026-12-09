@@ -1,0 +1,47 @@
+{
+  "id": 12128,
+  "title": "重返FydeOS",
+  "content": "由于一些很××的操作（指尝试升级ubuntu22.04LTS但是升级一半寄掉\n我的ubuntu成功的寄了\n经过一番激烈的心理斗争\n我还是回到了FydeOS\n希望电脑没事\n![](https://gtcdn.qdzx.icu/atc_images/1001/1668141981987imagepng/30)",
+  "create_time": "2022-11-11 04:48:36",
+  "update_time": "2022-11-11 04:48:36",
+  "state": 0,
+  "author": {
+    "id": 1001,
+    "username": "Alpha"
+  },
+  "comments": [
+    {
+      "id": 8234,
+      "author": {
+        "id": 1001,
+        "username": "Alpha"
+      },
+      "content": "不得不说FydeOS从我在v13离开到现在v15回归变化还是挺大的。输入法虽然还不是很好用，但是至少有模糊拼音了，国际化也做的很好，即使是内置的web应用也能跟随系统语言。最重要的是终于有适合我的触控板的驱动，不用随身带鼠标了。找个机会回家的时候试试打印通用驱动如果能用，唯一的遗憾就只剩下没有vpn了。",
+      "time": "2022-11-11 07:11:06",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8235,
+      "author": {
+        "id": 6,
+        "username": "modenicheng"
+      },
+      "content": "这个Linux系统还是蛮好看的欸",
+      "time": "2022-11-11 07:19:56",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8237,
+      "author": {
+        "id": 1001,
+        "username": "Alpha"
+      },
+      "content": "这个系统其实类似于Android，虽然基于Linux，但是和传统的Linux发行版有很大区别，尤其表现在几乎不需要使用终端（指系统终端而非Linux兼容层的终端）这一点上（过去我有过半年将其作为主力系统，终端的使用一共只有两次）。其应用也不是一般Linux的*.deb/rpm/appimage，而是*.crx，也就是Chrome拓展程序，所以它和一般的Linux发行版之间没什么可比性吧",
+      "time": "2022-11-12 05:27:02",
+      "state": 0,
+      "reply": 8235
+    }
+  ]
+}

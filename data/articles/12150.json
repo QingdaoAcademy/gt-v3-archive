@@ -1,0 +1,47 @@
+{
+  "id": 12150,
+  "title": "北京大学部分学生 发表关于疫情防控问题的呼吁",
+  "content": "![](https://gtcdn.qdzx.icu/atc_images/6/1669645067195Fik3g1VWAAIpAFIjpg/30)",
+  "create_time": "2022-11-28 14:18:02",
+  "update_time": "2022-11-28 14:18:02",
+  "state": 0,
+  "author": {
+    "id": 6,
+    "username": "modenicheng"
+  },
+  "comments": [
+    {
+      "id": 8270,
+      "author": {
+        "id": 1268,
+        "username": "123123"
+      },
+      "content": "呵，把你牛逼的。懂不懂要听从国家的指挥，听从老师的指挥？校园是学习的地方，不是搞政治活动的地方。校园里面老师的话就是圣旨。不要一天天想着干这个干那个，上级的指挥才是最管用的",
+      "time": "2022-11-30 13:26:03",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8271,
+      "author": {
+        "id": 6,
+        "username": "modenicheng"
+      },
+      "content": "接旨：\n谢主隆恩，吾皇万岁万岁万万岁！！！\n",
+      "time": "2022-11-30 14:18:44",
+      "state": 0,
+      "reply": 8270
+    },
+    {
+      "id": 8272,
+      "author": {
+        "id": 33,
+        "username": "zzmz"
+      },
+      "content": "接旨：\n谢主隆恩，吾皇万岁万岁万万岁！！！",
+      "time": "2022-11-30 14:22:20",
+      "state": 0,
+      "reply": 8270
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 12032,
+  "title": "疫情情况调查",
+  "content": "现在什么情况啊 真的要网课吗",
+  "create_time": "2022-09-12 01:30:54",
+  "update_time": "2022-09-12 01:30:54",
+  "state": 0,
+  "author": {
+    "id": 8,
+    "username": "葭樱"
+  },
+  "comments": [
+    {
+      "id": 7970,
+      "author": {
+        "id": 5,
+        "username": "dw"
+      },
+      "content": "蹲",
+      "time": "2022-09-12 02:11:45",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7971,
+      "author": {
+        "id": 5,
+        "username": "dw"
+      },
+      "content": "二中好像是说去过城阳的暂缓返校，那我们在城阳的（）",
+      "time": "2022-09-12 02:12:37",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7972,
+      "author": {
+        "id": 6,
+        "username": "modenicheng"
+      },
+      "content": "我猜是除了城阳的都不让回去",
+      "time": "2022-09-12 04:22:26",
+      "state": 0,
+      "reply": 7971
+    }
+  ]
+}

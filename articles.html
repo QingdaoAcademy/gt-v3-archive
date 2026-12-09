@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>文章列表</title>
+  <style>
+    body {
+      font-family: "Segoe UI", "PingFang SC", sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      padding: 20px 30px;
+    }
+    h1 {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      border-bottom: 1px solid #eee;
+      padding: 10px 0;
+      font-size: 15px;
+    }
+    ul li a {
+      color: #0070f3;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    ul li a:hover {
+      color: #0051a8;
+    }
+    .json-raw {
+      margin-top: 30px;
+      background: #f9fafc;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 10px;
+      font-family: monospace;
+      font-size: 13px;
+      max-height: 300px;
+      overflow: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>文章列表</h1>
+    <ul id="articles"></ul>
+    <h2>原始 JSON</h2>
+    <pre class="json-raw" id="json-raw"></pre>
+  </div>
+
+  <script>
+    async function main() {
+      const params = new URLSearchParams(window.location.search);
+      const file = "/data/articles.json"; // 默认articles.json
+      try {
+        const res = await fetch(file);
+        const data = await res.json();
+
+        const ul = document.getElementById("articles");
+        Object.entries(data).forEach(([id, title]) => {
+          const li = document.createElement("li");
+          li.innerHTML = `<a href="article.html?id=${id}">(${id}) ${title}</a>`;
+          ul.appendChild(li);
+        });
+
+        document.getElementById("json-raw").innerText = JSON.stringify(data, null, 2);
+      } catch (e) {
+        document.body.innerHTML = "<p style='color:red'>加载JSON失败：" + e + "</p>";
+      }
+    }
+    main();
+  </script>
+</body>
+</html>

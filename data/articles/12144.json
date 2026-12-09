@@ -1,0 +1,47 @@
+{
+  "id": 12144,
+  "title": "为什么呢@Cheng jiaqi",
+  "content": "venv \"D:\\stable-diffusion-webui\\venv\\Scripts\\Python.exe\"\nPython 3.10.8 (tags/v3.10.8:aaaf517, Oct 11 2022, 16:50:30) [MSC v.1933 64 bit (AMD64)]\nCommit hash: 828438b4a190759807f9054932cae3a8b880ddf1\nInstalling torch and torchvision\n\n一直卡这了\n是正常现象吗",
+  "create_time": "2022-11-24 13:46:13",
+  "update_time": "2022-11-24 13:46:13",
+  "state": 0,
+  "author": {
+    "id": 1212,
+    "username": "MaxFosh"
+  },
+  "comments": [
+    {
+      "id": 8251,
+      "author": {
+        "id": 1212,
+        "username": "MaxFosh"
+      },
+      "content": "求大佬指点\n",
+      "time": "2022-11-25 02:40:27",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8254,
+      "author": {
+        "id": 6,
+        "username": "modenicheng"
+      },
+      "content": "额……算是正常现象吧……\ntorch这个包好几个G，而且是国外网站，就……你懂的",
+      "time": "2022-11-26 04:52:36",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8255,
+      "author": {
+        "id": 6,
+        "username": "modenicheng"
+      },
+      "content": "可以试试这个命令:\npip install torch===1.4.0 torchvision===0.5.0 -f https://download.pytorch.org/whl/torch_stable.html -i",
+      "time": "2022-11-26 05:05:28",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

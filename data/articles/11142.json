@@ -1,0 +1,25 @@
+{
+  "id": 11142,
+  "title": "bug反馈",
+  "content": "好家伙，代码都出来了\n!!!IMAGE:368_1647188563.3488238.PNG!!!",
+  "create_time": "2022-03-12 16:14:48",
+  "update_time": "2022-03-12 16:14:48",
+  "state": 0,
+  "author": {
+    "id": 368,
+    "username": "WHOAMI"
+  },
+  "comments": [
+    {
+      "id": 6118,
+      "author": {
+        "id": 1,
+        "username": "test"
+      },
+      "content": "谢谢，已修",
+      "time": "2022-03-13 00:01:13",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

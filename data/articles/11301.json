@@ -1,0 +1,25 @@
+{
+  "id": 11301,
+  "title": "为什么周五晚上要交作业",
+  "content": "啊啊啊啊为什么我不理解！上周还是周六呢这周周五就要交[发怒]",
+  "create_time": "2022-03-25 01:49:10",
+  "update_time": "2022-03-25 01:49:10",
+  "state": 0,
+  "author": {
+    "id": 5,
+    "username": "dw"
+  },
+  "comments": [
+    {
+      "id": 7145,
+      "author": {
+        "id": 886,
+        "username": "vwusjbdnd"
+      },
+      "content": "不是 哪一科要周五交？",
+      "time": "2022-03-25 18:38:33",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

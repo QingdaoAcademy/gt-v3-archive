@@ -1,0 +1,36 @@
+{
+  "id": 228,
+  "title": "国际部",
+  "content": "青岛中学国际部是全世界最好的国际部。",
+  "create_time": "2022-02-27 15:08:19",
+  "update_time": "2022-02-27 15:08:19",
+  "state": 0,
+  "author": {
+    "id": 304,
+    "username": "3q"
+  },
+  "comments": [
+    {
+      "id": 1526,
+      "author": {
+        "id": 224,
+        "username": "v"
+      },
+      "content": "青岛中学国际部是全世界最好的国际部。",
+      "time": "2022-02-28 02:29:34",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 1545,
+      "author": {
+        "id": 177,
+        "username": "glass"
+      },
+      "content": "这不直接咸因？",
+      "time": "2022-02-28 09:12:41",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

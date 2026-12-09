@@ -1,0 +1,13 @@
+{
+  "id": 11070,
+  "title": "test",
+  "content": "test",
+  "create_time": "2022-03-08 13:21:52",
+  "update_time": "2022-03-08 13:21:52",
+  "state": 0,
+  "author": {
+    "id": 368,
+    "username": "WHOAMI"
+  },
+  "comments": []
+}

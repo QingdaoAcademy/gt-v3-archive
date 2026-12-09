@@ -1,0 +1,25 @@
+{
+  "id": 11324,
+  "title": "公告",
+  "content": "即日起此账号test用作运营团队公用账号。",
+  "create_time": "2022-03-27 12:47:34",
+  "update_time": "2022-03-27 12:47:34",
+  "state": 0,
+  "author": {
+    "id": 1,
+    "username": "test"
+  },
+  "comments": [
+    {
+      "id": 7305,
+      "author": {
+        "id": 920,
+        "username": "qwert"
+      },
+      "content": "test",
+      "time": "2022-03-29 09:41:05",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

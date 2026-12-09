@@ -1,0 +1,47 @@
+{
+  "id": 11094,
+  "title": "【技术】【摸鱼】OBS使用指南（UnOfficial）",
+  "content": "OBS是一个虚拟摄像头应用，可以虚拟一个摄像头，让你决定你的摄像头显示什么。\n\n【1】下载与安装\nwindows：https://cdn-fastly.obsproject.com/downloads/OBS-Studio-27.2.3-Full-Installer-x64.exe\nmac：https://cdn-fastly.obsproject.com/downloads/obs-mac-27.2.2.dmg\nlinux：https://obsproject.com/wiki/install-instructions#linux\n一般无脑下一步就行了，如果遇到缺少directx的问题请安装：http://download.microsoft.com/download/8/4/A/84A35BF1-DAFE-4AE8-82AF-AD2AE20B6B14/directx_Jun2010_redist.exe\n\n【2.1】基本功能\n当你打开这个的时候应该是差不多如下的，我们点击第一栏（场景）下面的加号（新建），名字随便，点击确定\n!!!IMAGE:256_1647086971.3795743.png!!!\n我们选中刚刚新建好的场景，看到第二栏（来源），点击来源下方的加号（新建）\n!!!IMAGE:256_1647087137.8163595.png!!!\n之后我们在里面选择视频采集设备，即你的摄像机，然后随便取名，确定，确认所选设备正确就可以了\n这时候我们就添加了要显示的内容\n\n【2.2】开启虚拟摄像头\n点击右下启动虚拟摄像机即可\n!!!IMAGE:256_1647087453.673251.png!!!\n\n【3】如何在钉钉/腾讯会议中使用虚拟摄像机\n钉钉在开启视频前选择这个\n!!!IMAGE:256_1647087849.7803836.png!!!\n腾讯会议在开启视频前选择这个\n!!!IMAGE:256_1647087605.2569895.png!!!\n\n【4】\n至此，教程结束，虽然教程可能没有讲多少，但是这个软件并不是很复杂，大家可以自行试一试，来探索更多的有用功能\n如果实在不会的，b站上也有很多教程，都可以看一看\n（推流没必要学，用不上）\n\nOBS官网：https://obsproject.com/zh-cn\n开源地址：https://github.com/obsproject/obs-studio\n（有条件可以给一个star支持一下作者）\n",
+  "create_time": "2022-03-11 12:19:40",
+  "update_time": "2022-03-11 12:19:40",
+  "state": 2,
+  "author": {
+    "id": 256,
+    "username": "Iron_Grey_"
+  },
+  "comments": [
+    {
+      "id": 5873,
+      "author": {
+        "id": 32,
+        "username": "爱心修勾"
+      },
+      "content": "一把子码住了[赞]感谢大佬",
+      "time": "2022-03-11 12:46:51",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 5891,
+      "author": {
+        "id": 655,
+        "username": "tzzsyf"
+      },
+      "content": "针不戳，谢谢大佬🙏",
+      "time": "2022-03-12 01:38:45",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7229,
+      "author": {
+        "id": 440,
+        "username": "xiao"
+      },
+      "content": "补充：OBS自带录像",
+      "time": "2022-03-27 19:36:28",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

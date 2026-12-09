@@ -1,0 +1,36 @@
+{
+  "id": 12163,
+  "title": "都什么年代还在刷传统root？",
+  "content": "试试新的高权限root方案kernelsu！\n基于内核的root权限\n理论上比magisk权限更高！\n下载地址（传到rc上了）\nhttps://rc.qdzx.icu/file-upload/8cCwSbhCHabJ77cAY/kernel-aarch64-android12-5.10-101-boot.img%20(1).zip\n登录随便一个rc账号就能下载\n官网\nhttps://kernelsu.org/\ngithub地址\nhttps://github.com/tiann/KernelSU\n安装方式\nhttps://kernelsu.org/guide/installation.html\n要求\n解了bl\nlinux内核版本大于等于5.10，或者你可以自己构建内核\n兼容部分magisk模块（已测试好用 太极阳（毕竟是一个作者），已测试能刷上不知道好不好使 riru，已测试不好使 lsposed（高度依赖magisk内部细节，作者暂未支持kernelsu计划））",
+  "create_time": "2023-01-20 13:38:15",
+  "update_time": "2023-01-20 13:38:15",
+  "state": 0,
+  "author": {
+    "id": 49,
+    "username": "倒霉熊"
+  },
+  "comments": [
+    {
+      "id": 8287,
+      "author": {
+        "id": 49,
+        "username": "倒霉熊"
+      },
+      "content": "那个链接是适用于5.10.101版本内核的，因为我手机上这个内核所以下了这个",
+      "time": "2023-01-20 16:41:07",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8306,
+      "author": {
+        "id": 49,
+        "username": "倒霉熊"
+      },
+      "content": "更新  有人开发了zygsic for kernelsu，lsposed可以用了",
+      "time": "2023-03-28 08:28:07",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

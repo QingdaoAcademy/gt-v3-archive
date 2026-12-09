@@ -1,0 +1,58 @@
+{
+  "id": 82,
+  "title": "九年级怎么没瓜",
+  "content": "笑死了",
+  "create_time": "2022-02-25 07:41:23",
+  "update_time": "2022-02-25 07:41:23",
+  "state": 0,
+  "author": {
+    "id": 150,
+    "username": "h"
+  },
+  "comments": [
+    {
+      "id": 462,
+      "author": {
+        "id": 122,
+        "username": "作业是否真的能写完"
+      },
+      "content": "你去九年级推广一下[狗头]",
+      "time": "2022-02-25 15:43:44",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 487,
+      "author": {
+        "id": 177,
+        "username": "glass"
+      },
+      "content": "其实是有瓜的，但是甚至三角恋都凑不出来所以并不好玩",
+      "time": "2022-02-25 15:56:03",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 527,
+      "author": {
+        "id": 18,
+        "username": "杀了全世界"
+      },
+      "content": "glass是谁 有瓜就放 管他几脚",
+      "time": "2022-02-25 16:11:57",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 528,
+      "author": {
+        "id": 18,
+        "username": "杀了全世界"
+      },
+      "content": "九年级闹饥荒了哈哈哈哈",
+      "time": "2022-02-25 16:12:11",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

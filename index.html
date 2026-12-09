@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>首页</title>
+  <style>
+    body {
+      font-family: "Segoe UI", "PingFang SC", sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      padding: 30px 40px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+    a {
+      display: block;
+      margin: 12px 0;
+      padding: 12px 20px;
+      font-size: 16px;
+      text-decoration: none;
+      color: #fff;
+      background: #0070f3;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+    a:hover {
+      background: #0051a8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>数据展示首页</h1>
+    <a href="users.html?fetch=users.json">用户列表</a>
+    <a href="articles.html?fetch=articles.json">文章列表</a>
+  </div>
+</body>
+</html>

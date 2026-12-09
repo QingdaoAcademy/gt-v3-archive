@@ -1,0 +1,36 @@
+{
+  "id": 11903,
+  "title": "【氵】关于某谷的性别比例",
+  "content": "Rt，前两天做了个关于中学生恋爱的调查发到了luogu.com.cn  顺手根据来源看了一眼luogu老哥们的统计，你谷果然不同凡响![](https://gtcdn.yxzl.top/atc_images/112.6.126.62/409/16535214516251PNG/30)",
+  "create_time": "2022-05-25 23:31:01",
+  "update_time": "2022-05-25 23:31:01",
+  "state": 0,
+  "author": {
+    "id": 409,
+    "username": "Monday"
+  },
+  "comments": [
+    {
+      "id": 7633,
+      "author": {
+        "id": 5,
+        "username": "dw"
+      },
+      "content": "才4:1啊，意料之外了，看看身边人我以为至少40:1、、",
+      "time": "2022-05-26 05:21:11",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7634,
+      "author": {
+        "id": 409,
+        "username": "Monday"
+      },
+      "content": "其实这只是使用链接的统计数据，虽然大部分是luoguer但也不能排除其他人（",
+      "time": "2022-05-26 08:47:25",
+      "state": 0,
+      "reply": 7633
+    }
+  ]
+}

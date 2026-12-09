@@ -1,0 +1,102 @@
+{
+  "id": 12167,
+  "title": "分享一个坑人程序",
+  "content": "[下载链接](https://cloud.yixiangzhilv.com/s/7b8HA)\n**介绍：**\n这个程序叫希沃白板，图标也是希沃白板，但运行了会让电脑关机！**请勿滥用！**",
+  "create_time": "2023-02-27 06:23:38",
+  "update_time": "2023-02-27 06:23:38",
+  "state": 0,
+  "author": {
+    "id": 1298,
+    "username": "12345654321"
+  },
+  "comments": [
+    {
+      "id": 8295,
+      "author": {
+        "id": 1122,
+        "username": "QA瓜田"
+      },
+      "content": "你tm登我号是吧",
+      "time": "2023-03-02 10:11:01",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8296,
+      "author": {
+        "id": 1122,
+        "username": "QA瓜田"
+      },
+      "content": "好我密码改了",
+      "time": "2023-03-02 10:12:18",
+      "state": 0,
+      "reply": 8295
+    },
+    {
+      "id": 8297,
+      "author": {
+        "id": 1262,
+        "username": "QA瓜田 "
+      },
+      "content": "6",
+      "time": "2023-03-04 02:32:05",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8298,
+      "author": {
+        "id": 1122,
+        "username": "QA瓜田"
+      },
+      "content": "wtf",
+      "time": "2023-03-04 06:36:43",
+      "state": 0,
+      "reply": 8297
+    },
+    {
+      "id": 8300,
+      "author": {
+        "id": 1301,
+        "username": "6666"
+      },
+      "content": "这个程序是c++还是python写的？",
+      "time": "2023-03-06 06:00:56",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8301,
+      "author": {
+        "id": 1302,
+        "username": "12345654321 "
+      },
+      "content": "用c++写的",
+      "time": "2023-03-06 06:03:10",
+      "state": 0,
+      "reply": 8300
+    },
+    {
+      "id": 8302,
+      "author": {
+        "id": 1302,
+        "username": "12345654321 "
+      },
+      "content": "#include <bits/stdc++.h>\n#include <windows.h>\nusing namespace std;\nint main(){\n      system(\"shutdown /f\");\n      return 0;\n}\n",
+      "time": "2023-03-06 06:06:45",
+      "state": 0,
+      "reply": 8301
+    },
+    {
+      "id": 8303,
+      "author": {
+        "id": 1302,
+        "username": "12345654321 "
+      },
+      "content": "这鬼东西发上去怎么还会乱码！",
+      "time": "2023-03-06 06:08:31",
+      "state": 0,
+      "reply": 8302
+    }
+  ]
+}

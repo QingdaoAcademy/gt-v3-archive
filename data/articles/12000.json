@@ -1,0 +1,13 @@
+{
+  "id": 12000,
+  "title": "15岁，事刷机萌新，求dalao科普",
+  "content": "前情提要：五月给手机刷了类原生，但是当初不知道在想什么没root，导致现在叠上了类原生+残废gms+电池损耗三重debuff续航尿崩（待机续航八小时，日常中度使用大概两天三充到一天两充），并且系统适配不全，有点《小》bug~（比如听筒音量锁定在最大导致自带免提）~\n原本我还打算等系统更新解决了bug换个电池再战三年\n但是\n昨天我看到xda forums上面statixos for redmi note 9t已经discontinued（悲）\n所有现在我有~十个甚至九个~两个选择\n一是尝试root一下，继续用类原生\n二是刷回miui\n但是两个好像都不是很好的选择\n求dalao指条明路qwq\n顺便问一句类原生刷回miui应该是不用清/data的吧",
+  "create_time": "2022-08-08 13:06:55",
+  "update_time": "2022-08-08 13:06:55",
+  "state": 0,
+  "author": {
+    "id": 1001,
+    "username": "Alpha"
+  },
+  "comments": []
+}

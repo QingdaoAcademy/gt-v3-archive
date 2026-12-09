@@ -1,0 +1,36 @@
+{
+  "id": 12192,
+  "title": "谁来教我追人！",
+  "content": "真的不会追人！",
+  "create_time": "2023-10-31 13:20:04",
+  "update_time": "2023-10-31 13:20:04",
+  "state": 0,
+  "author": {
+    "id": 1335,
+    "username": "hのd"
+  },
+  "comments": [
+    {
+      "id": 8329,
+      "author": {
+        "id": 1349,
+        "username": "czf"
+      },
+      "content": "我嘞个豆 你谁👂",
+      "time": "2023-11-05 04:20:48",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8425,
+      "author": {
+        "id": 1335,
+        "username": "hのd"
+      },
+      "content": "性感大母猴",
+      "time": "2023-11-07 13:14:03",
+      "state": 0,
+      "reply": 8329
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 12129,
+  "title": "Novel AI 教科书级魔导咒术（来找你的老婆）",
+  "content": "**先上点干货，找老婆的往下翻**\n\n咒术(Prompt)：\n```\n{{masterpiece}},{best quality},{solo},highres,extremely detailed CG wallpaper,extremely detailed figure,Amazing,one girl {inside the church and grasses} with very long black hair and hold a {luminous} flower in hands,night with bright colorful lights whith richly layered clouds and clouded moon in the detailed sky,{many} glowing black {feathers},extremely detailed eyes,finely detail,detailed face,a lot of glowing particles,{crying} and smile,{black wing},Depth of field,perspective,{sacred feeling}\n```\n\n限制咒术(Negative Prompt)：\n```\nnsfw,{Multiple people},lowres,bad anatomy,bad hands, text, error, missing fingers,extra digit, fewer digits, cropped, worstquality, low quality, normal quality,jpegartifacts,signature, watermark, username,blurry,bad feet,cropped,poorly drawn hands,poorly drawn face,mutation,deformed,worst quality,low quality,normal quality,jpeg artifacts,signature,watermark,extra fingers,fewer digits,extra limbs,extra arms,extra legs,malformed limbs,fused fingers,too many fingers,long neck,cross-eyed,mutated hands,polar lowres,bad body,bad proportions,gross proportions,text,error,missing fingers,missing arms,missing legs,extra digit\n```\n\n### 咒术简单解释：\n\n#### Prompt\n\n用`{}`围住的tag会被**加权**处理，即AI会更加关注这个tag。\n\n#### Negative Prompt\n\n这里面的都是反面的tag，AI会避免这些tag中的内容。\n\n---\n\n> 这些咒术源自此视频：https://www.bilibili.com/video/av219245436/\n> 我用自己的模型又生成了几张不一样的图片，供参考\n\n---\n\n![Steps: 35, Sampler: Euler a, CFG scale: 10, Seed: 658505539, Size: 1024x512, Model hash: 925997e9](https://gtcdn.qdzx.icu/atc_images/6/166815295944800154-658505539-masterpiecebestqualitysolohighresextremelydetailedCGwallpaperextremelydetailedfigureAmazingonegirlinside_waifu2x_4x_4n_pngpng/30)\n\n\n![Steps: 35, Sampler: DDIM, CFG scale: 10, Seed: 2751259787, Size: 1024x512, Model hash: 925997e9](https://gtcdn.qdzx.icu/atc_images/6/166815203020400158-2751259787-masterpiecebestqualitysolohighresextremelydetailedCGwallpaperextremelydetailedfigureAmazingonegirlinside_waifu2x_4x_4n_pngpng/30)\n\n\n![Steps: 35, Sampler: DDIM, CFG scale: 10, Seed: 2751259788, Size: 1024x512, Model hash: 925997e9](https://gtcdn.qdzx.icu/atc_images/6/166815208956900159-2751259788-masterpiecebestqualitysolohighresextremelydetailedCGwallpaperextremelydetailedfigureAmazingonegirlinside_waifu2x_4x_4n_pngpng/30)\n\n\n![Steps: 35, Sampler: DDIM, CFG scale: 10, Seed: 2751259791, Size: 1024x512, Model hash: 925997e9](https://gtcdn.qdzx.icu/atc_images/6/166815219428000162-2751259791-masterpiecebestqualitysolohighresextremelydetailedCGwallpaperextremelydetailedfigureAmazingonegirlinside_waifu2x_4x_4n_pngpng/30)\n\n\n![Steps: 35, Sampler: DDIM, CFG scale: 10, Seed: 2751259792, Size: 1024x512, Model hash: 925997e9](https://gtcdn.qdzx.icu/atc_images/6/166815312973900163-2751259792-masterpiecebestqualitysolohighresextremelydetailedCGwallpaperextremelydetailedfigureAmazingonegirlinside_waifu2x_4x_4n_pngpng/30)\n\n\n> 图片均经过4x超分辨率，（超分辨率也是AI做的）\n\n<br />\n<br />\n\n另附运行环境以及设备信息：\n- Nvdia RTX 3050Ti Laptop\n- CUDA 11.2\n- Python 3.10.7\n- VRAM 4G\n- RAM 32G",
+  "create_time": "2022-11-11 07:47:01",
+  "update_time": "2022-11-11 10:06:45",
+  "state": 0,
+  "author": {
+    "id": 6,
+    "username": "modenicheng"
+  },
+  "comments": [
+    {
+      "id": 8236,
+      "author": {
+        "id": 6,
+        "username": "modenicheng"
+      },
+      "content": "AI手画崩已经是常态了，这里这个手已经画的不错了，剩下的我也没法用AI调了",
+      "time": "2022-11-11 08:00:44",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8238,
+      "author": {
+        "id": 1214,
+        "username": "Illumination"
+      },
+      "content": "看来除了我之外大家都买得起显卡（\n还在用surface go的我是不是没机会亲自体验AI作画了（bushi",
+      "time": "2022-11-12 09:57:59",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8239,
+      "author": {
+        "id": 49,
+        "username": "倒霉熊"
+      },
+      "content": "补充:小括号减权，正面永远大于负面",
+      "time": "2022-11-13 05:43:47",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

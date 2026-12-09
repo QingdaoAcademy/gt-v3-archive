@@ -1,0 +1,25 @@
+{
+  "id": 10960,
+  "title": "青中怎么敢的",
+  "content": "别的学校要么封校要么周日不让返校 你tm还敢让人来面试 我真的醉啦",
+  "create_time": "2022-03-04 12:04:09",
+  "update_time": "2022-03-04 12:04:09",
+  "state": 0,
+  "author": {
+    "id": 634,
+    "username": "eeee"
+  },
+  "comments": [
+    {
+      "id": 5687,
+      "author": {
+        "id": 27,
+        "username": "纾怅"
+      },
+      "content": "我趣还有人来面试？",
+      "time": "2022-03-05 01:34:44",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

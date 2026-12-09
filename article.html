@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8" />
+        <title>JSON展示</title>
+        <style>
+            body {
+                font-family: "Segoe UI", "PingFang SC", sans-serif;
+                background: #f5f7fa;
+                margin: 0;
+                padding: 20px;
+                color: #333;
+            }
+            .container {
+                max-width: 800px;
+                margin: auto;
+                background: #fff;
+                border-radius: 12px;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+                padding: 20px 30px;
+            }
+            h1 {
+                font-size: 22px;
+                margin-bottom: 10px;
+            }
+            .meta {
+                font-size: 14px;
+                color: #666;
+                margin-bottom: 15px;
+            }
+            .content {
+                white-space: pre-wrap;
+                line-height: 1.6;
+                margin-bottom: 20px;
+            }
+            .author {
+                font-weight: bold;
+                color: #0070f3;
+            }
+            .comments {
+                margin-top: 30px;
+            }
+            .comment {
+                border-top: 1px solid #eee;
+                padding: 12px 0;
+            }
+            .comment .author {
+                color: #ff5a5f;
+            }
+            .reply {
+                margin-left: 20px;
+                font-size: 14px;
+                color: #666;
+            }
+            .json-raw {
+                margin-top: 40px;
+                background: #f9fafc;
+                border: 1px solid #ddd;
+                border-radius: 8px;
+                padding: 10px;
+                font-family: monospace;
+                font-size: 13px;
+                max-height: 300px;
+                overflow: auto;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1 id="title"></h1>
+            <div class="meta">
+                <span>ID：<span id="id"></span></span><br />
+                <span>作者：<span id="author" class="author"></span></span
+                ><br />
+                <span>创建时间：<span id="create_time"></span></span><br />
+                <span>更新时间：<span id="update_time"></span></span>
+            </div>
+            <div id="content" class="content"></div>
+            <h2>评论</h2>
+            <div id="comments" class="comments"></div>
+            <h2>原始 JSON</h2>
+            <pre class="json-raw" id="json-raw"></pre>
+        </div>
+
+        <script>
+            async function main() {
+                const params = new URLSearchParams(window.location.search);
+                const file = params.get("id");
+                if (!file) {
+                    document.body.innerHTML =
+                        "<p style='color:red'>请在URL中使用 ?id=xxx 指定文章</p>";
+                    return;
+                }
+
+                try {
+                    const res = await fetch(`/data/articles/${file}.json`);
+                    const data = await res.json();
+
+                    document.getElementById("id").innerText = data.id;
+                    document.getElementById("title").innerText = data.title;
+                    document.getElementById("author").innerText =
+                        data.author.username;
+                    document.getElementById("create_time").innerText =
+                        data.create_time;
+                    document.getElementById("update_time").innerText =
+                        data.update_time;
+
+                    let content = data.content;
+
+                    // 1. 处理 Markdown 图片
+                    content = content.replace(
+                        /!\[.*?\]\((https:\/\/gtcdn\.qdzx\.icu\/[^\s)]+)\)/g,
+                        (match, url) =>
+                            `<img src="${url
+                                .replace("https://gtcdn.qdzx.icu/", "/cdn/")
+                                .replace(
+                                    /\/30$/,
+                                    ""
+                                )}" alt="" style="max-width:100%; margin:10px 0;">`
+                    );
+
+                    // 2. 处理 !!!IMAGE:filename!!! 自定义语法
+                    content = content.replace(
+                        /!!!IMAGE:([^\s!]+)!!!/g,
+                        (match, filename) =>
+                            `<img src="/cdn/atc_images_old/${filename}" alt="${filename}" style="max-width:100%; margin:10px 0;">`
+                    );
+
+                    // 3. 渲染内容（允许 HTML）
+                    document.getElementById("content").innerHTML = content;
+
+                    const commentsDiv = document.getElementById("comments");
+                    data.comments.forEach(c => {
+                        const div = document.createElement("div");
+                        div.className = "comment";
+                        div.innerHTML = `
+        <div><span class="author">${c.author.username}</span> 评论于 ${
+                            c.time
+                        }</div>
+        <div>${c.content}</div>
+        ${c.reply ? `<div class="reply">↳ 回复评论ID: ${c.reply}</div>` : ""}
+      `;
+                        commentsDiv.appendChild(div);
+                    });
+
+                    document.getElementById("json-raw").innerText =
+                        JSON.stringify(data, null, 2);
+                } catch (e) {
+                    document.body.innerHTML =
+                        "<p style='color:red'>加载JSON失败：" + e + "</p>";
+                }
+            }
+            main();
+        </script>
+    </body>
+</html>

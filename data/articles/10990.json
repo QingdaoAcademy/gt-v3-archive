@@ -1,0 +1,36 @@
+{
+  "id": 10990,
+  "title": "不想返校",
+  "content": "主要是作业没写完",
+  "create_time": "2022-03-05 11:58:57",
+  "update_time": "2022-03-05 11:58:57",
+  "state": -5,
+  "author": {
+    "id": 618,
+    "username": "yu_an_72"
+  },
+  "comments": [
+    {
+      "id": 5750,
+      "author": {
+        "id": 618,
+        "username": "yu_an_72"
+      },
+      "content": "笑死我课文文言文还没背呢",
+      "time": "2022-03-05 19:59:16",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 5751,
+      "author": {
+        "id": 618,
+        "username": "yu_an_72"
+      },
+      "content": "这么快退烧了真是不幸",
+      "time": "2022-03-05 19:59:53",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

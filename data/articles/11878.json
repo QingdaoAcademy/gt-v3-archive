@@ -1,0 +1,80 @@
+{
+  "id": 11878,
+  "title": "只会python不会office是什么体验",
+  "content": "已知:\n1.  国家希望在国内推广linux来代替windows的垄断地位,保护国家安全\n2. 教育局要进行有关office使用的考试\n3. office没有linux版本\n\n由此可知:___________",
+  "create_time": "2022-05-13 04:11:12",
+  "update_time": "2022-05-13 04:11:12",
+  "state": 0,
+  "author": {
+    "id": 1001,
+    "username": "Alpha"
+  },
+  "comments": [
+    {
+      "id": 7558,
+      "author": {
+        "id": 409,
+        "username": "Monday"
+      },
+      "content": "国家和教育局希望大家养成整虚拟系统的好习惯",
+      "time": "2022-05-13 04:20:43",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7571,
+      "author": {
+        "id": 49,
+        "username": "倒霉熊"
+      },
+      "content": "其实office365（Microsoft365）是有linux应用的，不过有且仅有一款teams，其他应该马上了吧",
+      "time": "2022-05-13 13:27:03",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7576,
+      "author": {
+        "id": 5,
+        "username": "dw"
+      },
+      "content": "在线office有一说一也挺好用的……我现在也不常开本地office",
+      "time": "2022-05-14 04:57:38",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7578,
+      "author": {
+        "id": 1001,
+        "username": "Alpha"
+      },
+      "content": "那个需要梯子吧？我上传不了文件欸",
+      "time": "2022-05-14 07:34:37",
+      "state": 0,
+      "reply": 7576
+    },
+    {
+      "id": 7579,
+      "author": {
+        "id": 5,
+        "username": "dw"
+      },
+      "content": "确实需要，不过我有，而且国内的金山文档啥的也不错",
+      "time": "2022-05-14 07:37:06",
+      "state": 0,
+      "reply": 7578
+    },
+    {
+      "id": 7581,
+      "author": {
+        "id": 1001,
+        "username": "Alpha"
+      },
+      "content": "我试过的国内在线文档好像都多少有点缺陷，最显著的是大部分上传office文件后格式会有偏差。所以一直在用石墨文档（chrome os）加office（windows），除去切换系统有点费时之外没什么毛病(￣▽￣)\"",
+      "time": "2022-05-14 07:44:14",
+      "state": 0,
+      "reply": 7579
+    }
+  ]
+}

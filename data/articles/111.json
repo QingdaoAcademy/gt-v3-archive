@@ -1,0 +1,58 @@
+{
+  "id": 111,
+  "title": "青岛中学有好看的男生吗",
+  "content": "。。",
+  "create_time": "2022-02-25 08:59:57",
+  "update_time": "2022-02-25 08:59:57",
+  "state": 0,
+  "author": {
+    "id": 243,
+    "username": "谨慎的花瓶"
+  },
+  "comments": [
+    {
+      "id": 839,
+      "author": {
+        "id": 284,
+        "username": "拆尼斯"
+      },
+      "content": "许子桢",
+      "time": "2022-02-25 18:35:33",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 865,
+      "author": {
+        "id": 24,
+        "username": "王某"
+      },
+      "content": "支持二楼，我r哥yyds",
+      "time": "2022-02-25 18:41:29",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 1306,
+      "author": {
+        "id": 365,
+        "username": "哈哈哈哈哈哈哈哈哈哈哈哈哈"
+      },
+      "content": "粥睿",
+      "time": "2022-02-25 14:37:47",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 5797,
+      "author": {
+        "id": 501,
+        "username": "张立彬"
+      },
+      "content": "九年级周锐真是太棒了同学们",
+      "time": "2022-03-08 07:28:05",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

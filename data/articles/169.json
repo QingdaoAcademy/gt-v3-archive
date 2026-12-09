@@ -1,0 +1,47 @@
+{
+  "id": 169,
+  "title": "建议增加投票功能",
+  "content": "rt",
+  "create_time": "2022-02-25 13:15:38",
+  "update_time": "2022-02-25 13:15:38",
+  "state": 0,
+  "author": {
+    "id": 219,
+    "username": "kkjlkf"
+  },
+  "comments": [
+    {
+      "id": 1272,
+      "author": {
+        "id": 6,
+        "username": "modenicheng"
+      },
+      "content": "能麻烦详细说一下么？比如如何应用之类的？",
+      "time": "2022-02-25 13:18:56",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 1273,
+      "author": {
+        "id": 219,
+        "username": "kkjlkf"
+      },
+      "content": "楼主可以发布投票 包含标题和选项，标题 选项内容和选项数目以及投票持续时间都可以自定义，投票结果在投票者投票后可以以展示（参考豆瓣小组投票或qq群投票）",
+      "time": "2022-02-25 13:20:52",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 1278,
+      "author": {
+        "id": 6,
+        "username": "modenicheng"
+      },
+      "content": "您的提议我们已经了解了，谢谢您对我们的支持。不过由于网站现在还有很多内容没有完成，bug也比较多，这个功能应该会晚一些才可以见到，还望请谅解。",
+      "time": "2022-02-25 13:27:51",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 11180,
+  "title": "能不能加一个彩色字体",
+  "content": "@test\n@Cheng jiaqi\n@dw",
+  "create_time": "2022-03-14 11:14:08",
+  "update_time": "2022-03-14 11:14:08",
+  "state": 0,
+  "author": {
+    "id": 368,
+    "username": "WHOAMI"
+  },
+  "comments": [
+    {
+      "id": 6281,
+      "author": {
+        "id": 1,
+        "username": "test"
+      },
+      "content": "有必要？",
+      "time": "2022-03-15 00:48:32",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6287,
+      "author": {
+        "id": 6,
+        "username": "modenicheng"
+      },
+      "content": "不加",
+      "time": "2022-03-15 10:05:41",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

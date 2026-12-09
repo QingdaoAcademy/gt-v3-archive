@@ -1,0 +1,69 @@
+{
+  "id": 11960,
+  "title": "求各位dalao们提一些建议",
+  "content": "考完这几天写了一个小东西，把Markdown表格和CSV表格相互转换，目的是让Markdown~大一统~包含表格、文档和演示的编辑功能，同时让没有Markdown的人（比如学校大屏）也可以阅读编辑。求各位dalao们提供一点建议（之前没怎么写过这种除竞赛之外的项目，肯定有很多不足之处\n\nhttps://cloud.yixiangzhilv.com/s/PpDsg 密码: 114514\n```cpp\n#include<iostream>\n#include<cstdio>\n#include<fstream>\n#include<sstream>\n#include<cstring>\n#include<ctime>\nusing namespace std;\nifstream fin;\nofstream fout;\nstringstream ss;\n\nnamespace displayMessage{\n    void help(){\n        printf(\"Markdown/CSV converter\\n\\\n    This program can convert Markdown and CSV spreadsheets\\n\\\n    Usage: mdcsv command file [option]\\n\\\n    commands:\\n\\\n    csv2md: convert CSV spreadsheet into Markdown format\\n\\\n    md2csv: convert Markdown spreadsheet into CSV format\\n\\\n    help: display this help message\\n\\\n    options:\\n\\\n    -f: print the result in a file instead of the console\\n\");\n    }\n    void invalidSyntax(){\n        printf(\"Invalid syntax found in the command\\n\");\n    }\n    void fileNotFound(string path){\n        printf(\"%s does not exist\\n\",path.data());\n        exit(0);\n    }\n}\n\nstring delExt(string raw){//delete the filename extension\n    string ret;\n    int idxOfDot=-1;\n    for(int i=0;i<raw.size();i++){//find the index of . in the string\n        if(raw[i]=='.') idxOfDot=i;\n    }\n    if(idxOfDot==-1) return raw;//file without extension\n    for(int i=0;i<idxOfDot;i++){//use substring before . only\n        ss<<raw[i];\n    }\n    ss>>ret;\n    ss.clear();\n    return ret;\n}\nvoid saperatePathFile(string raw,string &path,string &file){//saperate a directory into a path and a filename,similar with the delExt()\n    int pos=-1;\n    for(int i=0;i<raw.size();i++){\n        if(raw[i]=='/') pos=i;\n    }\n    if(pos==-1){\n        path=\"\";\n        file=raw;\n        return;\n    }\n    for(int i=0;i<=pos;i++){\n        ss<<raw[i];\n    }\n    ss>>path;\n    ss.clear();\n    for(int i=pos+1;i<raw.size();i++){\n        ss<<raw[i];\n    }\n    ss>>file;\n    ss.clear();\n    return;\n}\nnamespace csv2md{//convert CSV to MD\n    void divide(string raw,char divCh){//divide string raw with character divCh(here comma)\n        string cur;\n        int length=0,line=0,column=0;\n        cout<<'|';\n        for(int i=0;i<raw.size();i++){\n            if(raw[i]==divCh){\n                cout<<'|';\n                continue;\n            }\n            cout<<raw[i];\n        }\n        cout<<\"|\\n\";\n    }\n    void label(){//add a label at the beginning of the file\n    //https://blog.csdn.net/sweettool/article/details/76167654\n        time_t tm;\n        struct tm *tminfo;\n        time(&tm);\n        tminfo=localtime(&tm);\n        printf(\"<!-- converted at %02d-%02d-%04d %02d:%02d.%02d -->\\n\",tminfo->tm_mon+1,tminfo->tm_mday,tminfo->tm_year+1900,tminfo->tm_hour,tminfo->tm_min,tminfo->tm_sec);\n    }\n    void heading(int level,string text){//add a heading to the MD file\n        while(level--) cout<<'#';\n        cout<<' ';\n        cout<<text<<endl;\n    }\n    void defineFormat(string raw,char divCh){//output the format line of a MD spreadsheet(|---|---|---|)\n        int colcnt=0;\n        for(int i=0;i<raw.size();i++){//count the columns in the spreadsheet\n            if(raw[i]==divCh){\n                colcnt++;\n            }\n        }\n        cout<<'|';\n        for(int i=0;i<=colcnt;i++){\n            cout<<\"---|\";\n        }\n        cout<<endl;\n    }\n    void read(string targetFileName,string targetFilePath){\n        string line;\n        bool isFirstLine=1,isSecondLine=0;\n        while(getline(fin,line)){//read a line at a time\n            if(isFirstLine){\n                isFirstLine=0;\n                isSecondLine=1;\n            }\n            else if(isSecondLine){//formatting need to be done at the second line of a table\n                defineFormat(line,',');\n                isSecondLine=0;\n            }\n            divide(line,',');\n        }\n    }\n\n    void conv(string targetFileName,string TargetFilePath,bool enableOutputToFile){\n        string targetFileNameWithoutExt;\n        targetFileNameWithoutExt=delExt(targetFileName);\n        fin.open(targetFileName.data(),ios::in);\n        if(!fin.is_open()){\n            displayMessage::fileNotFound(TargetFilePath+targetFileName);\n        }\n        if(enableOutputToFile){//writing result to file is required\n            freopen((targetFileNameWithoutExt+\".md\").data(),\"w\",stdout);\n        }\n        label();\n        heading(1,targetFileNameWithoutExt);\n        read(targetFileName,TargetFilePath);\n        fin.close();\n        fclose(stdout);\n    }\n}\n\nnamespace md2csv{//mostly same as above\n    int numOfCol=0;\n    void divide(string raw,char divCh,bool updateCnt=0){\n        string cur;\n        int length=0,line=0,column=0,curCol=0;\n        for(int i=0;i<raw.size();i++){\n            if(raw[i]=='|'&&i==0) continue;\n            if(raw[i]==divCh){\n                if(updateCnt){\n                    curCol++;\n                    numOfCol++;\n                }\n                else curCol++;\n                cout<<',';\n                continue;\n            }\n            cout<<raw[i];\n        }\n        for(;curCol<numOfCol;curCol++){//complete the comma,as CSV requires same amount of comma on every line\n            cout<<',';\n        }\n        cout<<\"\\n\";\n    }\n    void read(string targetFileName,string targetFilePath){\n        string line;\n        bool isFirstLine=1,isSecondLine=0;\n        while(getline(fin,line)){\n            if(line[0]!='|') continue;//ignore every line that is not a part of a table\n            if(isFirstLine){\n                isFirstLine=0;\n                isSecondLine=1;\n                divide(line,'|',1);\n                continue;\n            }\n            else if(isSecondLine){//the second line of a table is the format line, which need to be ignored\n                isSecondLine=0;\n                continue;\n            }\n            divide(line,'|');\n        }\n    }\n\n    void conv(string targetFileName,string TargetFilePath,bool enableOutputToFile){\n        string targetFileNameWithoutExt;\n        targetFileNameWithoutExt=delExt(targetFileName);\n        fin.open(targetFileName.data(),ios::in);\n        if(!fin.is_open()){\n            displayMessage::fileNotFound(TargetFilePath+targetFileName);\n        }\n        if(enableOutputToFile){\n            freopen((targetFileNameWithoutExt+\".csv\").data(),\"w\",stdout);\n        }\n        read(targetFileName,TargetFilePath);\n        fin.close();\n        fclose(stdout);\n    }\n}\n\nint main(int argv,char **argc){\n    string argcstr[argv];\n    for(int i=0;i<argv;i++){//convert the arguments from char* to string\n        argcstr[i]=argc[i];\n    }\n    if(argv<=1){//no arguments included\n        displayMessage::help();\n    }\n    else if(argcstr[1]==\"help\"){\n        displayMessage::help();\n    }\n    else if(argcstr[1]==\"md2csv\"){\n        if(argv<=2){//require at least 2 arguments\n            displayMessage::invalidSyntax();\n        }\n        bool fileOut=0;\n        if(argv==4&&(argcstr[3]==\"-f\"||argcstr[3]==\"-F\")){//output to file\n            fileOut=1;\n        }\n        string raw=argc[2],path,file;\n        saperatePathFile(raw,path,file);\n        md2csv::conv(file,path,fileOut);\n    }else if(argcstr[1]==\"csv2md\"){//same as above\n        if(argv<=2){\n            displayMessage::invalidSyntax();\n        }\n        bool fileOut=0;\n        if(argv==4&&(argcstr[3]==\"-f\"||argcstr[3]==\"-F\")){\n            fileOut=1;\n        }\n        string raw=argc[2],path,file;\n        saperatePathFile(raw,path,file);\n        csv2md::conv(file,path,fileOut);\n    }\n    else{\n        displayMessage::invalidSyntax();\n    }\n    return 0;\n}\n```",
+  "create_time": "2022-06-20 23:30:17",
+  "update_time": "2022-06-20 23:32:15",
+  "state": 0,
+  "author": {
+    "id": 1001,
+    "username": "Alpha"
+  },
+  "comments": [
+    {
+      "id": 7804,
+      "author": {
+        "id": 5,
+        "username": "dw"
+      },
+      "content": "嘶……勇气可嘉 虽然但是 人生苦短 我选Python[旺柴]",
+      "time": "2022-06-21 04:53:11",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7805,
+      "author": {
+        "id": 382,
+        "username": "RichardYang"
+      },
+      "content": "嗯，整体写的挺好的，非要挑毛病的话一个是处理输入参数这里可以用第三方库（比如 argtable3）代替，那种功能更强一些。还有的话就是转换成功失败的提示输出的颜色应该有些区别，没有成功转换（包括输入参数错误）的返回值不应该是0，一般习惯是1。",
+      "time": "2022-06-21 08:16:12",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7811,
+      "author": {
+        "id": 1001,
+        "username": "Alpha"
+      },
+      "content": "请问更改字体颜色有win和linux通用的方法吗？我在网上只找到了适用linux的https://blog.csdn.net/qq_41972382/article/details/90311102和windows的https://www.cnblogs.com/roadwide/p/10544773.html（虽然win也没人用CLI交互吧）",
+      "time": "2022-06-23 02:50:50",
+      "state": 0,
+      "reply": 7805
+    },
+    {
+      "id": 7821,
+      "author": {
+        "id": 382,
+        "username": "RichardYang"
+      },
+      "content": "没有，windows需要自己调windows api",
+      "time": "2022-06-24 13:55:27",
+      "state": 0,
+      "reply": 7811
+    },
+    {
+      "id": 7826,
+      "author": {
+        "id": 1001,
+        "username": "Alpha"
+      },
+      "content": "好的，谢谢！",
+      "time": "2022-06-26 07:06:30",
+      "state": 0,
+      "reply": 7821
+    }
+  ]
+}

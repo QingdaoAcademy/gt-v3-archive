@@ -1,0 +1,102 @@
+{
+  "id": 12098,
+  "title": "这Windows我真是一秒钟也呆不下去了",
+  "content": "为了CSP重返Windows的第四天\n\n我的评价是：\nSo, Microsoft, fxxk you.\n\n微软你自己看看隔壁ubuntu，fydeOS甚至deepin的动画\n\n再看看windows\n\n简直 毫无优雅可言\n\n然后再看看你的命令行，难用至极，cd还要加个引号，不用正斜杠用反斜杠，tab补全还不能列出所有可能只能一个一个遍历，可执行文件居然还有扩展名，还不能省略……\n\n蓝底白字我就忍了，点阵字体？今夕是何年？报错信息用红底黑字是怕我看清吗？\n\n说到报错，一个不能识别的命令报错，硬是从一句“command not found”扩句扩成四五行显示，嫌我屏幕太大是吧\n\n开个终端还要用一秒时间先显示出来您那宝贵的copyright\n\n功耗控制还离谱至极，从Debian回Windows我感觉我的续航起码少了三分之一\n\n这Windows我是一秒钟也用不下去了\n\n希望微软好自为之，Win12把NT内核扬了，至少让powershell能用一点\n\nThe biggest problem of Microsoft is that they have no taste.（希望我没记错）\n\n--Steve Jobs",
+  "create_time": "2022-10-23 06:43:41",
+  "update_time": "2022-10-23 06:43:41",
+  "state": 0,
+  "author": {
+    "id": 1001,
+    "username": "Alpha"
+  },
+  "comments": [
+    {
+      "id": 8152,
+      "author": {
+        "id": 256,
+        "username": "Iron_Grey_"
+      },
+      "content": "我windows都是关着动画用的，还挺不错",
+      "time": "2022-10-23 07:49:22",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8157,
+      "author": {
+        "id": 49,
+        "username": "倒霉熊"
+      },
+      "content": "指正：windows可以不用输入文件拓展名启动，只需要在它的文件夹内的cmd输入它的名字就行",
+      "time": "2022-10-23 23:04:17",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8160,
+      "author": {
+        "id": 49,
+        "username": "倒霉熊"
+      },
+      "content": "还有就是我这边cd正斜杠反斜杠/\\都可以（甚至能混用），也能不加引号直接cd，不知道为啥，其他没得洗\n",
+      "time": "2022-10-24 10:04:25",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8161,
+      "author": {
+        "id": 1001,
+        "username": "Alpha"
+      },
+      "content": "好吧刚刚试了一下你是对的，但是再补一条，powershell不能用alt+f4关闭",
+      "time": "2022-10-25 08:34:56",
+      "state": 0,
+      "reply": 8160
+    },
+    {
+      "id": 8216,
+      "author": {
+        "id": 49,
+        "username": "倒霉熊"
+      },
+      "content": "还真是，powershell5和powershell7都不能，不过termux上启动的两种都能关（但是不能ctrl+w关闭单个标签页）已经在微软支持论坛提了，等回复",
+      "time": "2022-11-05 04:02:27",
+      "state": 0,
+      "reply": 8161
+    },
+    {
+      "id": 8217,
+      "author": {
+        "id": 49,
+        "username": "倒霉熊"
+      },
+      "content": "哦对powershell7预览版没有版权提示，如果你实在看不惯可以去试试，基本无缝衔接（Ait+F4还是关不掉）",
+      "time": "2022-11-05 04:24:31",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8219,
+      "author": {
+        "id": 49,
+        "username": "倒霉熊"
+      },
+      "content": "是terminal，指正，刚才说错了",
+      "time": "2022-11-05 19:27:07",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8222,
+      "author": {
+        "id": 49,
+        "username": "倒霉熊"
+      },
+      "content": "powershell解决方案\nhttps://answers.microsoft.com/zh-hans/windows/forum/windows_11-wintop_apps-win_subtopwinapps/powershell%e6%97%a0%e6%b3%95%e4%bd%bf%e7%94%a8aitf/05ea1f4f-b9c5-476b-ad7d-3adf163ed13a?messageId=18f9f136-8174-451f-a854-6ac9831ee36d\n微软支持论坛还是挺快的\n",
+      "time": "2022-11-06 07:04:08",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

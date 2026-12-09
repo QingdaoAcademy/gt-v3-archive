@@ -1,0 +1,13 @@
+{
+  "id": 11979,
+  "title": "bug反馈",
+  "content": "有时候微信认证了也不能发帖，需要重新登录",
+  "create_time": "2022-06-29 09:10:18",
+  "update_time": "2022-06-29 09:10:50",
+  "state": -5,
+  "author": {
+    "id": 49,
+    "username": "倒霉熊"
+  },
+  "comments": []
+}

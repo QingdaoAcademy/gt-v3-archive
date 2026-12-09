@@ -1,0 +1,36 @@
+{
+  "id": 11097,
+  "title": "忽然想到 有没有人好奇瓜田服务器长啥样？",
+  "content": "就是它\n\n!!!IMAGE:1_1647090409.8954716.jpg!!!\n\n（我绝对不是来给ThinkPad打广告的这是我用过最难用的电脑之一！）",
+  "create_time": "2022-03-11 12:58:56",
+  "update_time": "2022-03-11 13:17:52",
+  "state": 0,
+  "author": {
+    "id": 1,
+    "username": "test"
+  },
+  "comments": [
+    {
+      "id": 5876,
+      "author": {
+        "id": 1,
+        "username": "test"
+      },
+      "content": "上网课之后，他要是出问题修起来应该还是很快的",
+      "time": "2022-03-11 13:00:41",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 5898,
+      "author": {
+        "id": 256,
+        "username": "Iron_Grey_"
+      },
+      "content": "开机70度的好电脑2333",
+      "time": "2022-03-12 02:13:11",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

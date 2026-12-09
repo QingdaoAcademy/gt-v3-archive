@@ -1,0 +1,25 @@
+{
+  "id": 238,
+  "title": "表白贴",
+  "content": "我喜欢谁呢？~\n程家麒我好喜欢你啊，我要和你造机器人",
+  "create_time": "2022-02-28 09:41:03",
+  "update_time": "2022-02-28 09:41:03",
+  "state": -2,
+  "author": {
+    "id": 408,
+    "username": "迅哥"
+  },
+  "comments": [
+    {
+      "id": 1557,
+      "author": {
+        "id": 408,
+        "username": "迅哥"
+      },
+      "content": "图片显示不出来\r\n@chengjaiqi\r\n出bug了啊",
+      "time": "2022-02-28 09:41:48",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

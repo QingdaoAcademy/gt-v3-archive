@@ -1,0 +1,58 @@
+{
+  "id": 11315,
+  "title": "woc,这真是源站？",
+  "content": "懂了，下次往这里打\n测试服报错Api Root\nThe default basic root view for DefaultRouter\n\nGET /\nHTTP 200 OK\nAllow: GET, HEAD, OPTIONS\nContent-Type: application/json\nVary: Accept\n\n{\n    \"user\": \"https://gt.own.yixiangzhilv.com/user/\",\n    \"article\": \"https://gt.own.yixiangzhilv.com/article/\",\n    \"topic\": \"https://gt.own.yixiangzhilv.com/topic/\",\n    \"like\": \"https://gt.own.yixiangzhilv.com/like/\",\n    \"comment\": \"https://gt.own.yixiangzhilv.com/comment/\",\n    \"collect\": \"https://gt.own.yixiangzhilv.com/collect/\",\n    \"follow\": \"https://gt.own.yixiangzhilv.com/follow/\"\n}\n这个gt.own.yixiangzhilv.com就是源站，简单扫了下发现端口还是祖传7399，就进来了，不过似乎这里不像源ip直接访问那样不能发帖",
+  "create_time": "2022-03-26 16:38:04",
+  "update_time": "2022-03-26 16:38:04",
+  "state": 0,
+  "author": {
+    "id": 368,
+    "username": "WHOAMI"
+  },
+  "comments": [
+    {
+      "id": 7193,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "果然是源站，还同步过来了",
+      "time": "2022-03-27 00:38:39",
+      "state": -2,
+      "reply": null
+    },
+    {
+      "id": 7194,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "同步过来了，还真是源站",
+      "time": "2022-03-27 00:39:00",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7195,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "根据我对你们的了解，7400应该就是测试站点了，不过现在好像进不去",
+      "time": "2022-03-27 00:40:37",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7220,
+      "author": {
+        "id": 440,
+        "username": "xiao"
+      },
+      "content": "明明买了服务器还不用433的屑",
+      "time": "2022-03-27 19:07:00",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

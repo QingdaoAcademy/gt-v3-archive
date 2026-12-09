@@ -1,0 +1,58 @@
+{
+  "id": 189,
+  "title": "权限诉求",
+  "content": "想要分享图片，能不能给个不限制数量的权限？现在限制为9张",
+  "create_time": "2022-02-26 01:40:12",
+  "update_time": "2022-02-26 01:40:12",
+  "state": 0,
+  "author": {
+    "id": 187,
+    "username": "耿卫平局长"
+  },
+  "comments": [
+    {
+      "id": 1370,
+      "author": {
+        "id": 1,
+        "username": "test"
+      },
+      "content": "下周开放吧，今天实在不想改代码了作业没写完……",
+      "time": "2022-02-26 02:01:53",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 1371,
+      "author": {
+        "id": 1,
+        "username": "test"
+      },
+      "content": "想发更多可以先传九张，然后发布后重新编辑",
+      "time": "2022-02-26 02:02:18",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 1372,
+      "author": {
+        "id": 1,
+        "username": "test"
+      },
+      "content": "u1s1 虽然我答应开了 但是图片的成本有那么亿点点高还是尽量节约点[捂脸]",
+      "time": "2022-02-26 02:07:03",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 1378,
+      "author": {
+        "id": 6,
+        "username": "modenicheng"
+      },
+      "content": "建议站外上传\r\n",
+      "time": "2022-02-26 02:44:00",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

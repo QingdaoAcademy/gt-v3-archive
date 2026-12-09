@@ -1,0 +1,25 @@
+{
+  "id": 5,
+  "title": "好东西！",
+  "content": "太棒啦我们有匿名墙啦！",
+  "create_time": "2022-02-24 13:28:51",
+  "update_time": "2022-02-24 13:28:51",
+  "state": 0,
+  "author": {
+    "id": 3,
+    "username": "Enoooo"
+  },
+  "comments": [
+    {
+      "id": 4,
+      "author": {
+        "id": 5,
+        "username": "dw"
+      },
+      "content": "是的太棒啦！",
+      "time": "2022-02-24 15:07:49",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

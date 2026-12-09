@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>安全检查 | Security Check - 一个小站</title>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=0">
+<style type="text/css">
+.ui-uam-box  {
+	text-align: center;
+	font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+	font-size: 16px;
+}
+
+.ui-uam-box h1 {
+	font-weight: normal;
+}
+
+.ui-uam-box .ui-counter {
+	font-weight: 450;
+}
+
+</style>
+<script type="text/javascript">
+var cpk = "ge_ua_p"
+var step = "prev";
+var nonce = 4962;
+function loadFunc(){var e=document.cookie,t=5;if(null!=e){for(var n=e.toString().split(";"),o="",i=0;i<n.length;i++){var a=(e=n[i].trim()).split("=");if(2==a.length&&a[0]==cpk){o=a[1];break}}if(0!=o.length){for(var d=0,i=0;i<o.length;i++){var r=o[i];/^[a-zA-Z0-9]$/.test(r)&&(d+=o.charCodeAt(i)*(nonce+i))}var l=window.location.toString(),s=new XMLHttpRequest;s.open("POST",l,!0),s.setRequestHeader("Content-type","application/x-www-form-urlencoded"),s.setRequestHeader("X-GE-UA-Step",step),s.onreadystatechange=function(){4==this.readyState&&200==this.status&&(window.setTimeout(function(){window.location.reload()},1e3*t),window.setInterval(function(){if(!(t<=0)){var e=document.getElementsByClassName("ui-counter");if(0<e.length)for(var n=0;n<e.length;n++)e[n].innerHTML=t.toString(),t--}},1e3))},s.send("sum="+d+"&nonce="+nonce)}}else window.setTimeout(function(){window.location.reload()},sleepMs)}window.addEventListener?window.addEventListener("load",loadFunc):window.onload=loadFunc;
+</script>
+</head>
+<body><!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>安全检查 | Security Check</title>
+    <style>
+        :root {
+            --main-color: #03c9a9;
+            --text-color: #2c3e50;
+            --bg-color: #f8f9fa;
+            --light-color: #ffffff;
+            --shadow-color: rgba(44, 62, 80, 0.1);
+            --debug-color: rgba(44, 62, 80, 0.5);
+        }
+
+        body, html {
+            height: 100%;
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            overflow: hidden;
+        }
+
+        .container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .card {
+            background-color: var(--light-color);
+            border-radius: 24px;
+            box-shadow: 0 20px 40px var(--shadow-color);
+            width: 100%;
+            max-width: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 30px;
+            box-sizing: border-box;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 1;
+        }
+
+        .logo {
+            width: 120px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: var(--main-color);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+
+        .progress-container {
+            width: 120px;
+            height: 120px;
+            position: relative;
+            margin: 20px 0;
+        }
+
+        .progress-ring {
+            transform: rotate(-90deg);
+            width: 100%;
+            height: 100%;
+        }
+
+        .progress-ring-circle {
+            stroke: var(--main-color);
+            stroke-linecap: round;
+            transition: stroke-dashoffset 0.35s;
+        }
+
+        .progress-ring-bg {
+            stroke: #e6e6e6;
+        }
+
+        .counter {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--main-color);
+        }
+
+        .product-info {
+            font-size: 0.8rem;
+            color: var(--text-color);
+            opacity: 0.7;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .debug-info {
+            position: absolute;
+            bottom: 5px;
+            left: 0;
+            right: 0;
+            font-size: 0.25rem;
+            color: var(--debug-color);
+            text-align: center;
+            padding: 5px;
+            background-color: rgba(248, 249, 250, 0.8);
+            display: flex;
+            flex-direction: column;
+            width: 80%;
+            margin: 0 auto;
+            box-sizing: border-box;
+            line-height: 1.2;
+        }
+
+        .debug-info p {
+            margin: 1px 0;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .bg-pattern {
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            right: -50%;
+            bottom: -50%;
+            background: 
+                radial-gradient(circle at 25% 25%, var(--main-color) 1%, transparent 1%),
+                radial-gradient(circle at 75% 75%, var(--main-color) 1%, transparent 1%);
+            background-size: 40px 40px;
+            opacity: 0.05;
+            z-index: 0;
+            animation: moveBackground 60s linear infinite;
+        }
+
+        @keyframes moveBackground {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(40px, 40px); }
+        }
+
+        @media (max-width: 768px) {
+            .debug-info {
+                font-size: 0.22rem;
+            }
+            
+            body {
+                min-height: 100vh;
+                min-height: -webkit-fill-available;
+            }
+            
+            .container {
+                height: 100%;
+                align-items: center;
+                justify-content: center;
+            }
+            
+            .card {
+                max-height: 100%;
+                overflow-y: auto;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .card {
+                max-width: 800px;
+                flex-direction: row;
+                align-items: center;
+                padding: 50px;
+            }
+
+            .content {
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+                width: 100%;
+            }
+
+            .text-content {
+                text-align: left;
+                margin-right: 50px;
+                flex: 1;
+            }
+
+            .logo {
+                margin-bottom: 30px;
+            }
+
+            h1 {
+                font-size: 2rem;
+                text-align: left;
+            }
+
+            p {
+                font-size: 1rem;
+                text-align: left;
+            }
+
+            .progress-container {
+                width: 180px;
+                height: 180px;
+                margin: 0;
+            }
+
+            .counter {
+                font-size: 3rem;
+            }
+
+            .product-info {
+                margin-top: 30px;
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="bg-pattern"></div>
+            <div class="content">
+                <div class="text-content">
+                    <img src="https://cdn-bitiful-s4.ygxz.xyz/in/logo_clip.svg" alt="Logo" class="logo">
+                    <h1 id="title">正在进行安全检查</h1>
+                    <p id="description">请稍候，我们正在验证您的浏览器。此过程有助于保护您和我们的服务免受恶意攻击。</p>
+                    <p id="redirect">验证通过后将自动跳转...</p>
+                    <div class="product-info">
+                        <p>DDoS protection by <span id="product-name">一个小站的 CDN</span></p>
+                        <p id="host-info">正在访问: alist.ygxz.xyz</p>
+                    </div>
+                </div>
+                <div class="progress-container">
+                    <svg class="progress-ring" viewBox="0 0 100 100">
+                        <circle class="progress-ring-bg" stroke-width="8" fill="transparent" r="46" cx="50" cy="50"/>
+                        <circle class="progress-ring-circle" stroke-width="8" fill="transparent" r="46" cx="50" cy="50"/>
+                    </svg>
+                    <span id="countdown" class="counter">5</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="debug-info">
+        <p>173190150942841000001 | 香港 G (4) | BYPASS | 200 OK</p>
+        <p>  / DogeCloudRemoteFetcher  | 49.232.242.153 (中国 北京市 北京市 - 腾讯)</p>
+    </div>
+
+    <script>
+    (function() {
+        const translations = {
+            'zh': {
+                title: '正在进行安全检查',
+                description: '请稍候，我们正在验证您的浏览器。此过程有助于保护您和我们的服务免受恶意攻击。',
+                redirect: '验证通过后将自动跳转...',
+                hostInfo: '正在访问:'
+            },
+            'en': {
+                title: 'Performing Security Check',
+                description: 'Please wait while we verify your browser. This process helps protect you and our services from malicious attacks.',
+                redirect: 'You will be redirected automatically...',
+                hostInfo: 'Accessing:'
+            }
+        };
+
+        function getLanguage() {
+            const language = navigator.language.split('-')[0];
+            return translations[language] ? language : 'en';
+        }
+
+        function setLanguage(lang) {
+            document.getElementById('title').textContent = translations[lang].title;
+            document.getElementById('description').textContent = translations[lang].description;
+            document.getElementById('redirect').textContent = translations[lang].redirect;
+            document.getElementById('host-info').textContent = `${translations[lang].hostInfo} alist.ygxz.xyz`;
+            document.documentElement.lang = lang;
+        }
+
+        const lang = getLanguage();
+        setLanguage(lang);
+
+        const circle = document.querySelector('.progress-ring-circle');
+        const radius = circle.r.baseVal.value;
+        const circumference = radius * 2 * Math.PI;
+
+        circle.style.strokeDasharray = `${circumference} ${circumference}`;
+        circle.style.strokeDashoffset = `${circumference}`;
+
+        function setProgress(percent) {
+            const offset = circumference - percent / 100 * circumference;
+            circle.style.strokeDashoffset = offset;
+        }
+
+        let count = 5;
+        const countdownElement = document.getElementById('countdown');
+        const countDown = setInterval(() => {
+            setProgress((5 - count + 1) * 20);
+            countdownElement.textContent = count;
+            if (count <= 0) {
+                clearInterval(countDown);
+                console.log('验证完成，准备重定向');
+            } else {
+                count--;
+            }
+        }, 1000);
+        
+        // Prevent scrolling on mobile devices
+        document.body.addEventListener('touchmove', function(e) {
+            e.preventDefault();
+        }, { passive: false });
+        
+        // Ensure content fits on screen
+        function adjustContentSize() {
+            const container = document.querySelector('.container');
+            const card = document.querySelector('.card');
+            const scale = Math.min(container.clientHeight / card.offsetHeight, 1);
+            card.style.transform = `scale(${scale})`;
+        }
+        
+        // Ensure debug info doesn't overflow
+        function adjustDebugInfo() {
+            const debugInfo = document.querySelector('.debug-info');
+            const container = document.querySelector('.container');
+            if (debugInfo.offsetHeight > container.offsetHeight * 0.1) {
+                debugInfo.style.fontSize = 'calc(0.22rem * ' + (container.offsetHeight * 0.1 / debugInfo.offsetHeight) + ')';
+            }
+        }
+
+        window.addEventListener('resize', () => {
+            adjustContentSize();
+            adjustDebugInfo();
+        });
+        window.addEventListener('load', () => {
+            adjustContentSize();
+            adjustDebugInfo();
+        });
+    })();
+    </script>
+</body>
+</html></body>
+</html>

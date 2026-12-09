@@ -1,0 +1,69 @@
+{
+  "id": 11882,
+  "title": "瓜田复刻的Tape提问箱成功了！",
+  "content": "嗨害嗨，欢迎大家来提问！\n\nhttps://gt.yxzl.top/tapebox/1\n\n该功能可在[设置界面](/user/edit)开启\n\n![](https://gtcdn.yxzl.top/atc_images/119.165.82.170/5/1652503700488imagepng/30)\n\n由于提问会复制识别码到剪切板，因此建议大家不要使用浏览器无痕模式（会导致复制不成功），你的身份信息不会因为此暴露的！",
+  "create_time": "2022-05-14 04:42:02",
+  "update_time": "2022-05-14 04:48:26",
+  "state": 0,
+  "author": {
+    "id": 5,
+    "username": "dw"
+  },
+  "comments": [
+    {
+      "id": 7577,
+      "author": {
+        "id": 1001,
+        "username": "Alpha"
+      },
+      "content": "（很想知道有几个人在开发，兼顾学业的同时还可以达到这么快的更新速度",
+      "time": "2022-05-14 07:33:21",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7580,
+      "author": {
+        "id": 5,
+        "username": "dw"
+      },
+      "content": "我和 @Cheng Jiaqi 两个人，不过这个功能只有我一个人在做。我们合作的表单模块我还没适配完后端",
+      "time": "2022-05-14 07:38:14",
+      "state": 0,
+      "reply": 7577
+    },
+    {
+      "id": 7582,
+      "author": {
+        "id": 1001,
+        "username": "Alpha"
+      },
+      "content": "这就是大佬吗……这么一对比感觉我除了文化课成绩稍微好一点就没什么优点和特长了……",
+      "time": "2022-05-14 07:47:55",
+      "state": 0,
+      "reply": 7580
+    },
+    {
+      "id": 7583,
+      "author": {
+        "id": 256,
+        "username": "Iron_Grey_"
+      },
+      "content": "在网页中强行注入js:\nnew_element = document.createElement(\"style\");\nnew_element.innerHTML =(\"html::-webkit-scrollbar{display: none;}html{scrollbar-width: none;-ms-overflow-style:none;overflow-x: hidden;overflow-y: auto;}\");\ndocument.body.appendChild(new_element);\n即可取消难看的滚动条",
+      "time": "2022-05-14 08:22:43",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7584,
+      "author": {
+        "id": 256,
+        "username": "Iron_Grey_"
+      },
+      "content": "将html改为*即可取消所有滚动条",
+      "time": "2022-05-14 08:25:32",
+      "state": 0,
+      "reply": 7582
+    }
+  ]
+}

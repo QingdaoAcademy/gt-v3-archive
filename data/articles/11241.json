@@ -1,0 +1,36 @@
+{
+  "id": 11241,
+  "title": "成功让某人感到了疑惑(每日真理：学信竞会变得不幸！！！)",
+  "content": "笑死\nvs的bug\n你根本不知道为什么会有这个离谱bug\n\n***code+\n在所有的while或者for循环内\n如果在循环内的if判断语句之前有//注释\nif循环就会概率不运行\n解决方案：\n在前面bool定义一个变量\nif前面写一行a(bool)=!a;\n(if前面的语句不能被省略，例如不能是a=a;或者1+1;或者另一句if语句)",
+  "create_time": "2022-03-19 02:50:16",
+  "update_time": "2022-03-19 05:05:04",
+  "state": -5,
+  "author": {
+    "id": 783,
+    "username": "faceybro_"
+  },
+  "comments": [
+    {
+      "id": 6561,
+      "author": {
+        "id": 783,
+        "username": "faceybro_"
+      },
+      "content": "有奖问答，题目中疑惑的人是谁，奖励是告诉你答案是MR.test [doge]",
+      "time": "2022-03-19 10:51:09",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6563,
+      "author": {
+        "id": 1,
+        "username": "test"
+      },
+      "content": "学信竞会变得不幸！！！",
+      "time": "2022-03-19 11:08:59",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

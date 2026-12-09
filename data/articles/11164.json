@@ -1,0 +1,256 @@
+{
+  "id": 11164,
+  "title": "第三题",
+  "content": "今天考察的是信息技术。\r\n\r\n!2@2#3*1*1 47 42 4B 42 36 41 34 42 36 41 34 44 35 45 36 42 32 42 42 43 41 43 37 43 41 42 32 43 33 42 34 42 41 43 33 42 36 41 42 43 45 46 37",
+  "create_time": "2022-03-13 22:46:49",
+  "update_time": "2022-03-14 00:05:30",
+  "state": 0,
+  "author": {
+    "id": 42,
+    "username": "两宽"
+  },
+  "comments": [
+    {
+      "id": 6230,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "16进制转换出来是GBKB6A4B6A4D5E6B2BBCAC7CAB2C3B4BAC3B6ABCEF7",
+      "time": "2022-03-14 11:51:08",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6231,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "GBK是编码格式，那么后面东西应该就是密文",
+      "time": "2022-03-14 11:53:00",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6232,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "47 42 4B 42 36 41 34 42 36 41 34 44 35 45 36 42 32 42 42 43 41 43 37 43 41 42 32 43 33 42 34 42 41 43 33 42 36 41 42 43 45 46 37",
+      "time": "2022-03-14 11:54:32",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6233,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "B6A4 B6A4 D5E6 B2BB CAC7 CAB2 C3B4 BAC3 B6AB CEF7",
+      "time": "2022-03-14 11:56:22",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6234,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "ざ ざ 嬲 徊 鞘 彩 疵 煤  东 魑   ",
+      "time": "2022-03-14 12:01:55",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6235,
+      "author": {
+        "id": 708,
+        "username": "偷砧板的小浣熊"
+      },
+      "content": "楼上已经做出来了啊",
+      "time": "2022-03-14 12:05:01",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6236,
+      "author": {
+        "id": 708,
+        "username": "偷砧板的小浣熊"
+      },
+      "content": "好吧还没",
+      "time": "2022-03-14 12:05:15",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6237,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "得出答案，钉钉真不是什么好东西",
+      "time": "2022-03-14 12:05:28",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6238,
+      "author": {
+        "id": 708,
+        "username": "偷砧板的小浣熊"
+      },
+      "content": "去用GBK编码转换器，能翻译出来一句话",
+      "time": "2022-03-14 12:05:42",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6239,
+      "author": {
+        "id": 708,
+        "username": "偷砧板的小浣熊"
+      },
+      "content": "好耶————————————————————",
+      "time": "2022-03-14 12:06:02",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6240,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "BA64=钉，BA64=钉 D5E6=真 B2BB=不 CAC7=是 CAB2=什 C3B4=么 BAC3=好 B6AB=东 CEF7=西",
+      "time": "2022-03-14 12:08:21",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6241,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "wzl对这句话表示认可",
+      "time": "2022-03-14 12:08:45",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6242,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "第一个是对着表查的，似乎是查错表了",
+      "time": "2022-03-14 12:09:32",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6243,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "比昨天的简单太多",
+      "time": "2022-03-14 12:10:08",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6244,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "GBK：B6A4\n字符钉\nGB2312B6A4\nBIG5没有\nGB18030B6A4\nUnicode00009489\nUTF-8E99289\nUTF-16BE9489\nUTF-16LE8994\n1\nGBK：B6A4\n字符钉\nGB2312B6A4\nBIG5没有\nGB18030B6A4\nUnicode00009489\nUTF-8E99289\nUTF-16BE9489\nUTF-16LE8994\n2\nGB",
+      "time": "2022-03-14 12:10:23",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6245,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "!!!IMAGE:https://imgtu.com/i/bv9oMn!!!",
+      "time": "2022-03-14 12:13:58",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6246,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "!!!IMAGE:https://s1.ax1x.com/2022/03/15/bv9oMn.jpg!!! ",
+      "time": "2022-03-14 12:14:57",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6247,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "@test 对吗",
+      "time": "2022-03-14 12:15:26",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6250,
+      "author": {
+        "id": 5,
+        "username": "dw"
+      },
+      "content": "……对",
+      "time": "2022-03-14 13:19:22",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6251,
+      "author": {
+        "id": 5,
+        "username": "dw"
+      },
+      "content": "然而我还没公布奖励[旺柴]",
+      "time": "2022-03-14 13:19:36",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6268,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "建议沈环，时代少年团各来个几吨[旺柴]",
+      "time": "2022-03-14 18:33:37",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6270,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "@dw",
+      "time": "2022-03-14 18:34:04",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

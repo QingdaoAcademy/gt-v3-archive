@@ -1,0 +1,25 @@
+{
+  "id": 12006,
+  "title": "【项目发布】Python入门教程",
+  "content": "~~市面上的Python教程文档都是些什么**~~\n\n要么晦涩难懂，要么内容缺三少四\n\n于是——\n\n他来了！\n\n![](https://gtcdn.yxzl.top/atc_images/1116/1660739901340png/30)\n\nhttps://python.qdzx.icu/\n\n该文档本着新手友好为核心编写，从语法入门到面向对象、语法进阶和库使用面面俱到，适合各水平阶段的同学前来学习\n\n如果这套教程真的帮不上你任何忙了，那么欢迎你来我们社团当社长[旺柴]\n\n最后附上目录：\n\n![](https://gtcdn.yxzl.top/atc_images/1116/1660739969615png/30)",
+  "create_time": "2022-08-17 12:41:25",
+  "update_time": "2022-08-17 12:41:25",
+  "state": 0,
+  "author": {
+    "id": 1116,
+    "username": "青岛中学HCC项目开发社团"
+  },
+  "comments": [
+    {
+      "id": 7899,
+      "author": {
+        "id": 1041,
+        "username": "Aleph-1"
+      },
+      "content": "大佬nb 我学到面向对象就转到信竞去了",
+      "time": "2022-08-19 07:59:52",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

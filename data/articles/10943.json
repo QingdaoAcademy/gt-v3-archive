@@ -1,0 +1,36 @@
+{
+  "id": 10943,
+  "title": "【官贴】对十一学校杨中天同学表示感谢！！",
+  "content": "OK兄弟们\n\n让我们感谢前北京十一学校HCC社团学生社长杨中天同学\n\n百忙中抽出时间给我的小破站改bug加功能[合十]\n\n不得不说\n\n如果没有他提出前端验证思路\n\n今天站点可能就已经炸了\n\n他的GitHub地址https://github.com/yangzhongtian001，有账号的都帮忙给个star吧\n\n-----手打分割线-----\n\n目前我们正在根据他的指引对代码进行重构\n\n重构后之前我们提到过的一切功能一定都会加（除了回复贴子引用，还有完善的站内通知，这些真的要我想想怎么加）\n\n好的\n\n所以\n\n原谅我再画个饼 但是要改的代码真的很多 作业更多……",
+  "create_time": "2022-03-03 14:28:52",
+  "update_time": "2022-03-10 17:50:07",
+  "state": 2,
+  "author": {
+    "id": 1,
+    "username": "test"
+  },
+  "comments": [
+    {
+      "id": 5780,
+      "author": {
+        "id": 603,
+        "username": "Fangyanbo"
+      },
+      "content": "114514",
+      "time": "2022-03-07 12:52:10",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 5848,
+      "author": {
+        "id": 1,
+        "username": "test"
+      },
+      "content": "好耶",
+      "time": "2022-03-10 13:55:00",
+      "state": -2,
+      "reply": null
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 11043,
+  "title": "更好的网盘",
+  "content": "有时候我在想，为什么不把用现成的，更稳定，权限更分明的方式传世文件呢？\n我尝试使用ftp搭建一个网盘",
+  "create_time": "2022-03-07 12:52:32",
+  "update_time": "2022-03-07 12:52:32",
+  "state": 0,
+  "author": {
+    "id": 256,
+    "username": "Iron_Grey_"
+  },
+  "comments": [
+    {
+      "id": 5788,
+      "author": {
+        "id": 256,
+        "username": "Iron_Grey_"
+      },
+      "content": "chrome停止对ftp的支持，遂用sftp",
+      "time": "2022-03-07 13:03:39",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 5789,
+      "author": {
+        "id": 256,
+        "username": "Iron_Grey_"
+      },
+      "content": "sftp不会，遂改为ftps",
+      "time": "2022-03-07 13:07:38",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

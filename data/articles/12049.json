@@ -1,0 +1,13 @@
+{
+  "id": 12049,
+  "title": "分享一个好用的linux端微信客户端",
+  "content": "# 众所周知\n~张小聋~张小龙至今没有开发微信的linux版客户端\\\n这对于我这种日用linux的人来说非常不友好\\\n之前我试过挺多方法，包括：\n- win虚拟机（能用，最稳定，但是我8G内存撑不住，虚拟机的转化效率也感人）\n- wine（安装失败，提示you have held broken packages，为了安这玩意我还把系统弄坏了）\n- 安卓兼容层（效率不错（可能因为都是linux？），但没有中文输入法）\n- electronic-wechat（已失效）\n- 优麒麟与微信合作的linux版微信（功能严重不全，完全不可用）\n- deepin-weixin（依赖wine）\n\n可以看出没一个好用的\n所以，就有了今天的主角：\n# DoChat（Docker WeChat）\n[链接在此](https://github.com/huan/docker-wechat)\\\n是GitHub上的一个开源项目，原理应该是在docker容器里配置好wine和微信，以达到开箱即用的体验\\\n依赖docker，实测兼容ubuntu 20.04\\\n只需要在终端输入`curl -sL https://gitee.com/mirrors/dochat/raw/main/dochat.sh | bash`即可使用\n# 踩过的坑\nmkdir权限不够：参考[issue #165](https://github.com/huan/docker-wechat/issues/165)，不要用sudo运行，否则会出问题\\\n找不到GPU驱动：在ubuntu的software&updates里，选择additional drivers，将GPU的驱动改为默认的开源驱动（我的mx250是这样，或者参考[issue #173](https://github.com/huan/docker-wechat/issues/173)）\\\nwine提示“wechat browser出现严重问题”：关掉弹窗即可，不影响使用\n### UPD 22.10.3:\n补上一条\\\n如果中文输入法用不了，可以试试把输入法框架换成ibus再改回fcitx（我也不知道为什么但是确实能解决\n# 现存bug\n- 在XWindow11中，微信窗口的阴影效果会始终置顶，即使窗口本身已经不在顶端\n- 收到消息后会弹出“window is ready”的提示（这个可能不算bug，但是配合gnome的steal my focus插件有奇效）\n- 无法在启动台显示图标\n- 部分动态emoji无法显示或错位\n\n总的来说，dochat是我用过最好的linux版微信客户端了，虽然缺点也不少。功能完整，比较稳定（至少我用了三天没遇到过崩溃），使用方便，还没有封号风险，值得一试。",
+  "create_time": "2022-10-02 12:26:24",
+  "update_time": "2022-10-03 10:08:04",
+  "state": 0,
+  "author": {
+    "id": 1001,
+    "username": "Alpha"
+  },
+  "comments": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": 11593,
+  "title": "头像上传说明",
+  "content": "新版瓜田中新增了头像的功能，但是由于开发周期以及手机端等的适配，不得不妥协。\n因此，在此我们提供一篇教程供各位参考。\n## 一、图片上传\n你可以选择使用下面的几种方式之一：\n### 1.使用瓜田的服务器\n你可以在文章页面上传文件以获得一张图片的链接：\n![上传方式](https://gtcdn.yxzl.top/atc_images/113.120.117.172/6/image.png/30)\n\n然后，你会获得一串这样的字符：\n> ```\n> ![](https://gtcdn.yxzl.top/atc_images/113.120.117.172/6/image.png/30)\n> ```\n>> 这串字符是自动生成的\n\n圆括号（小括号）中的网址就是你图片的链接\n\n### 2.外站上传\n你可以找自己喜欢的[图床](https://baike.baidu.com/item/%E5%9B%BE%E5%BA%8A/10721348)网站进行上传并获取直链\n> \n\n## 二、修改头像\n打开用户信息编辑界面：\n![](https://cloud.yixiangzhilv.com/api/v3/file/source/267/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-04-02%20151037.png?sign=8csjQp_Ndb6g6UlcP3lDe0scockSJUW1suBH1ofCr5Y%3D%3A0)\n在最底部的 **头像** 一栏中填充你刚才获得的链接，就好了。",
+  "create_time": "2022-04-01 15:07:37",
+  "update_time": "2022-04-01 15:43:18",
+  "state": 0,
+  "author": {
+    "id": 6,
+    "username": "modenicheng"
+  },
+  "comments": []
+}

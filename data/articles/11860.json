@@ -1,0 +1,47 @@
+{
+  "id": 11860,
+  "title": "有没有信竞大神教DP",
+  "content": "自学学不懂aaa",
+  "create_time": "2022-05-05 11:39:12",
+  "update_time": "2022-05-05 11:39:12",
+  "state": 0,
+  "author": {
+    "id": 1041,
+    "username": "Aleph-1"
+  },
+  "comments": [
+    {
+      "id": 7522,
+      "author": {
+        "id": 1041,
+        "username": "Aleph-1"
+      },
+      "content": "为什么不去洛谷问 因为洛谷没人回我（大悲）",
+      "time": "2022-05-05 11:39:40",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7523,
+      "author": {
+        "id": 5,
+        "username": "dw"
+      },
+      "content": "笑死了dp我也不大会",
+      "time": "2022-05-05 12:29:26",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7525,
+      "author": {
+        "id": 1001,
+        "username": "Alpha"
+      },
+      "content": "看了你的帖子我发现我已经整整7天没有做题了，于是做了一下https://codeforces.com/contest/1673/problem/C?locale=en，发现我好像也不会dp了（",
+      "time": "2022-05-06 07:10:08",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

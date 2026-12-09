@@ -1,0 +1,69 @@
+{
+  "id": 16,
+  "title": "关于wzl同学炸实验室",
+  "content": "有没有人能告诉我到底怎么回事啊！",
+  "create_time": "2022-02-25 04:15:24",
+  "update_time": "2022-02-25 04:15:24",
+  "state": 0,
+  "author": {
+    "id": 20,
+    "username": "qa"
+  },
+  "comments": [
+    {
+      "id": 92,
+      "author": {
+        "id": 49,
+        "username": "倒霉熊"
+      },
+      "content": "不是他炸的，是沈校，你这样说小心辣椒碱",
+      "time": "2022-02-25 05:15:34",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 179,
+      "author": {
+        "id": 33,
+        "username": "zzmz"
+      },
+      "content": "哈哈哈哈哈哈哈哈哈哈倒霉熊说得对但是这事跟倒倒没啥关系炸的是张艳（老师）的实验室",
+      "time": "2022-02-25 05:57:42",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 469,
+      "author": {
+        "id": 77,
+        "username": "你猜我是谁"
+      },
+      "content": "倒霉熊哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
+      "time": "2022-02-25 15:46:01",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 489,
+      "author": {
+        "id": 177,
+        "username": "glass"
+      },
+      "content": "一楼是fireball吗",
+      "time": "2022-02-25 15:58:28",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 1394,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "我不知道，但是支持一楼，别啥事都找我，小心辣椒碱",
+      "time": "2022-02-26 03:45:44",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": 10964,
+  "title": "所以有通知停课吗",
+  "content": "要不然就不回学校要不然就不停课\n别让我想回家回不了OK？",
+  "create_time": "2022-03-04 14:11:17",
+  "update_time": "2022-03-04 14:11:17",
+  "state": 0,
+  "author": {
+    "id": 8,
+    "username": "葭樱"
+  },
+  "comments": [
+    {
+      "id": 5684,
+      "author": {
+        "id": 5,
+        "username": "dw"
+      },
+      "content": "希望有（小声哔哔）",
+      "time": "2022-03-04 19:05:17",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

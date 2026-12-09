@@ -1,0 +1,25 @@
+{
+  "id": 11171,
+  "title": "【水帖】推一首歌",
+  "content": "https://y.qq.com/n/ryqq/songDetail/002uptP621yLuy",
+  "create_time": "2022-03-14 03:19:40",
+  "update_time": "2022-03-14 03:19:40",
+  "state": 0,
+  "author": {
+    "id": 420,
+    "username": "铁锅炖自己"
+  },
+  "comments": [
+    {
+      "id": 6249,
+      "author": {
+        "id": 5,
+        "username": "dw"
+      },
+      "content": "!!!MSC-QQ-ID:002uptP621yLuy!!!",
+      "time": "2022-03-14 13:18:11",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

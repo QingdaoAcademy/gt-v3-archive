@@ -1,0 +1,36 @@
+{
+  "id": 94,
+  "title": "tttttttt",
+  "content": "谁是t 咱ptl",
+  "create_time": "2022-02-25 08:15:38",
+  "update_time": "2022-02-25 08:15:38",
+  "state": 0,
+  "author": {
+    "id": 205,
+    "username": "bnnb"
+  },
+  "comments": [
+    {
+      "id": 550,
+      "author": {
+        "id": 209,
+        "username": "是这样的"
+      },
+      "content": "是这样的",
+      "time": "2022-02-25 16:17:08",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 551,
+      "author": {
+        "id": 211,
+        "username": "鲁智深"
+      },
+      "content": "什么意思呢",
+      "time": "2022-02-25 16:17:11",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

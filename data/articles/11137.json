@@ -1,0 +1,102 @@
+{
+  "id": 11137,
+  "title": "钉钉后台检测分析",
+  "content": "【0】原理：利用Monitor API进行捕获\n【1】结论：\nWindows平台：钉钉只会进行自检（知道你离开），不会进行整体的应用扫描（不知道你离开了去干啥）（仅捕获了win 有关窗口的api）\n【2】具体解释：\n这个是钉钉调用win api的部分数据\n!!!IMAGE:256_1647179733.349305.png!!!\n通过分析可得，钉钉无论何时都在检测自己，但是直播时检测的更多\n其中用于检测的主要是GetWindowRect，IsZoomed，IsWindowVisible，IsIconic\n均为自检，不会查看你在看其他的窗口，但是会知道你离开了\n没有扫描性较强的Enum、GetTopwindow、GetForegroundWindow等api\n【3】可以基本确定钉钉没有扫描后台的功能",
+  "create_time": "2022-03-12 13:52:31",
+  "update_time": "2022-03-12 13:52:31",
+  "state": 2,
+  "author": {
+    "id": 256,
+    "username": "Iron_Grey_"
+  },
+  "comments": [
+    {
+      "id": 6103,
+      "author": {
+        "id": 256,
+        "username": "Iron_Grey_"
+      },
+      "content": "防止自行扫描的可能的解决方案：API拦截/篡改，拦截那些自我检测的api。\n笔者不会写，遂放弃，到此为止",
+      "time": "2022-03-12 13:59:38",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6104,
+      "author": {
+        "id": 1,
+        "username": "test"
+      },
+      "content": "删/改dll如何",
+      "time": "2022-03-12 14:02:38",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6105,
+      "author": {
+        "id": 256,
+        "username": "Iron_Grey_"
+      },
+      "content": "纠正一下，有同学反映说可以查到后台，我将再看看",
+      "time": "2022-03-12 14:18:52",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6106,
+      "author": {
+        "id": 256,
+        "username": "Iron_Grey_"
+      },
+      "content": "回2楼，api拦截差不多的原理，但是一个动的是系统，一个动的是应用",
+      "time": "2022-03-12 14:25:40",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6107,
+      "author": {
+        "id": 256,
+        "username": "Iron_Grey_"
+      },
+      "content": "回三楼，没啥问题，应该还是自我检测",
+      "time": "2022-03-12 14:31:31",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6108,
+      "author": {
+        "id": 256,
+        "username": "Iron_Grey_"
+      },
+      "content": "实在不行的可以用虚拟机",
+      "time": "2022-03-12 14:31:43",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6109,
+      "author": {
+        "id": 269,
+        "username": "lin mu yang"
+      },
+      "content": "有个很简单的办法:电脑上别下钉钉下隐私空间里，然后电脑开网课。",
+      "time": "2022-03-12 14:43:42",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6112,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "直接扔虚拟机里，那种屁驱动都没有只有shell的windows server（其实就算没有桌面依旧有窗口，不愧是你微软）",
+      "time": "2022-03-12 15:28:38",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

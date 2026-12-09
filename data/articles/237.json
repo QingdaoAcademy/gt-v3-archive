@@ -1,0 +1,47 @@
+{
+  "id": 237,
+  "title": "svg图片上传测试",
+  "content": "",
+  "create_time": "2022-02-28 09:24:47",
+  "update_time": "2022-02-28 09:24:47",
+  "state": 0,
+  "author": {
+    "id": 6,
+    "username": "modenicheng"
+  },
+  "comments": [
+    {
+      "id": 1554,
+      "author": {
+        "id": 6,
+        "username": "modenicheng"
+      },
+      "content": "看起来失败了（Edge浏览器）",
+      "time": "2022-02-28 09:23:48",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 1555,
+      "author": {
+        "id": 6,
+        "username": "modenicheng"
+      },
+      "content": "看起来还是失败了……（FireFox）",
+      "time": "2022-02-28 09:25:20",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 1556,
+      "author": {
+        "id": 6,
+        "username": "modenicheng"
+      },
+      "content": "建议加一个SVG图片支持啊。@test ?",
+      "time": "2022-02-28 09:26:33",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

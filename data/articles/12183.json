@@ -1,0 +1,36 @@
+{
+  "id": 12183,
+  "title": "两个月没帖子了",
+  "content": "我正式宣布瓜田死亡",
+  "create_time": "2023-07-13 13:15:54",
+  "update_time": "2023-07-13 13:15:54",
+  "state": 0,
+  "author": {
+    "id": 5,
+    "username": "dw"
+  },
+  "comments": [
+    {
+      "id": 8313,
+      "author": {
+        "id": 256,
+        "username": "Iron_Grey_"
+      },
+      "content": "要不是、，我都快忘了还有这么个网站了",
+      "time": "2023-07-29 14:09:07",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 8316,
+      "author": {
+        "id": 1292,
+        "username": "dw "
+      },
+      "content": "不信",
+      "time": "2023-09-28 03:40:50",
+      "state": -2,
+      "reply": 8313
+    }
+  ]
+}

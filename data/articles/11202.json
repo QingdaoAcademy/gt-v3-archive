@@ -1,0 +1,575 @@
+{
+  "id": 11202,
+  "title": "第五题",
+  "content": "一直在补作业的我终于把题赶出来了……\n\n今天是美术\n!!!IMAGE:42_1647482079.015404.jpeg!!!",
+  "create_time": "2022-03-16 01:46:43",
+  "update_time": "2022-03-16 01:46:43",
+  "state": 0,
+  "author": {
+    "id": 42,
+    "username": "两宽"
+  },
+  "comments": [
+    {
+      "id": 6371,
+      "author": {
+        "id": 708,
+        "username": "偷砧板的小浣熊"
+      },
+      "content": "图像……是怎么打开的（泪）",
+      "time": "2022-03-16 11:26:59",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6372,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "诶？怎么了？",
+      "time": "2022-03-16 11:58:58",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6373,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "你是否只看到一串不明所以的代码？换成电脑来看[旺柴]",
+      "time": "2022-03-16 11:59:55",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6374,
+      "author": {
+        "id": 708,
+        "username": "偷砧板的小浣熊"
+      },
+      "content": "是用电脑看的啊（大悲）",
+      "time": "2022-03-16 12:04:24",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6375,
+      "author": {
+        "id": 708,
+        "username": "偷砧板的小浣熊"
+      },
+      "content": "原来这个论坛是能看到图的啊（",
+      "time": "2022-03-16 12:05:34",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6376,
+      "author": {
+        "id": 708,
+        "username": "偷砧板的小浣熊"
+      },
+      "content": "话说今天的题是要解出来什么东西呢？",
+      "time": "2022-03-16 14:14:01",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6377,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "能看到图……",
+      "time": "2022-03-16 14:23:20",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6378,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "里面有一句话",
+      "time": "2022-03-16 14:23:33",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6379,
+      "author": {
+        "id": 708,
+        "username": "偷砧板的小浣熊"
+      },
+      "content": "所以要解出来的是那句话？",
+      "time": "2022-03-16 14:26:10",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6380,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "—————————————————\n|***************************************|\n|************* **************************|\n|*******************人*******************|\n",
+      "time": "2022-03-16 14:36:58",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6381,
+      "author": {
+        "id": 708,
+        "username": "偷砧板的小浣熊"
+      },
+      "content": "看是看到了，懵也是真懵了",
+      "time": "2022-03-16 14:37:14",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6382,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "|***********手人手*************|\n|***********腿     腿***********|\n|***********脚    脚************|\n|*****************************|\n————————————————————————",
+      "time": "2022-03-16 14:38:31",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6383,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "画画吧\n",
+      "time": "2022-03-16 14:39:00",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6384,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "毕竟是美术题",
+      "time": "2022-03-16 14:39:15",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6385,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "情\n（ 顾城）\n一片朦胧的夕光\n衬着暗绿的楼影\n你从雾雨中显现\n带着浴后的红晕\n多少语言和往事\n都在微笑中消溶\n我们走进了夜海\n去打捞遗失的繁星 ",
+      "time": "2022-03-16 14:41:07",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6386,
+      "author": {
+        "id": 709,
+        "username": "麻木"
+      },
+      "content": "所以要给的答案是话还是画……",
+      "time": "2022-03-16 14:58:03",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6387,
+      "author": {
+        "id": 708,
+        "username": "偷砧板的小浣熊"
+      },
+      "content": "我来蹲一个提示（",
+      "time": "2022-03-16 16:11:15",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6389,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "提示啊……图里面～有一句话～请你把它找出来～[旺柴]",
+      "time": "2022-03-16 18:32:27",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6391,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "我们走进了夜海\n去打捞遗失的繁星",
+      "time": "2022-03-16 19:13:19",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6392,
+      "author": {
+        "id": 708,
+        "username": "偷砧板的小浣熊"
+      },
+      "content": "弱弱问一句，和首字母有关系么",
+      "time": "2022-03-16 19:14:15",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6394,
+      "author": {
+        "id": 708,
+        "username": "偷砧板的小浣熊"
+      },
+      "content": "不会真的是19楼那样子把那句诗找出来吧",
+      "time": "2022-03-16 19:22:00",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6396,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "肯定不是，估计是亮度图或者无影坦克之类的东西",
+      "time": "2022-03-16 20:01:50",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6397,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "和首字母无关，不是和19楼那样",
+      "time": "2022-03-16 20:08:35",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6398,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "回22:你多试试呗",
+      "time": "2022-03-16 20:09:06",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6403,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "我单方面宣布:这道题没人解出来我就先不发第六题了(才不是为了鸽……)[旺柴]",
+      "time": "2022-03-17 00:03:00",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6454,
+      "author": {
+        "id": 783,
+        "username": "faceybro_"
+      },
+      "content": "有没有一种可能，这是一道艺术题ばか",
+      "time": "2022-03-17 13:48:43",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6460,
+      "author": {
+        "id": 783,
+        "username": "faceybro_"
+      },
+      "content": "<a href=\"https://ffis.me/baidu/index.html?%E6%88%91%E4%BB%AC%E8%B5%B0%E8%BF%9B%E4%BA%86%E5%A4%9C%E6%B5%B7%20%E5%8E%BB%E6%89%93%E6%8D%9E%E9%81%97%E5%A4%B1%E7%9A%84%E7%B9%81%E6%98%9F\">大聪明式答案获取</a>",
+      "time": "2022-03-17 13:57:05",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6461,
+      "author": {
+        "id": 783,
+        "username": "faceybro_"
+      },
+      "content": "</td><a href=\"https://ffis.me/baidu/index.html?%E6%88%91%E4%BB%AC%E8%B5%B0%E8%BF%9B%E4%BA%86%E5%A4%9C%E6%B5%B7%20%E5%8E%BB%E6%89%93%E6%8D%9E%E9%81%97%E5%A4%B1%E7%9A%84%E7%B9%81%E6%98%9F\">大聪明式答案获取</a>",
+      "time": "2022-03-17 13:58:24",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6481,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "想想都不可能吧……",
+      "time": "2022-03-17 19:33:56",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6515,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "我们打捞繁星？",
+      "time": "2022-03-18 14:54:52",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6520,
+      "author": {
+        "id": 783,
+        "username": "faceybro_"
+      },
+      "content": "幻影坦克之类啥的我都试过了，没用der",
+      "time": "2022-03-18 16:55:59",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6571,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "图片里！有一句话！字面意思！",
+      "time": "2022-03-19 14:54:11",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6611,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "用txt打开，只发现了一个头",
+      "time": "2022-03-19 21:25:07",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6612,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "用16进制编辑器删掉了一部分，后面没东西，图片只有一层",
+      "time": "2022-03-19 21:33:40",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6621,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "【捂额】",
+      "time": "2022-03-20 09:37:08",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6622,
+      "author": {
+        "id": 835,
+        "username": "0"
+      },
+      "content": "总不会是暗水印吧",
+      "time": "2022-03-20 14:31:27",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6656,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "不是但有点像",
+      "time": "2022-03-20 17:05:43",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6657,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "【扶额】终于有人往字面意思去想了……",
+      "time": "2022-03-20 17:06:07",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 6915,
+      "author": {
+        "id": 835,
+        "username": "0"
+      },
+      "content": "打印机的黄点追踪？",
+      "time": "2022-03-21 08:27:23",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7030,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "透露下，请问用ps处理这张图片可以找到答案吗",
+      "time": "2022-03-22 16:29:48",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7031,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "或者说用常规的图像处理软件可以找到答案吗",
+      "time": "2022-03-22 16:34:32",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7048,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "跟打印机没关系",
+      "time": "2022-03-22 21:17:35",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7049,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "PS没怎么用过，应该是可以的……-不过你为什么不直接用手机呢？",
+      "time": "2022-03-22 21:18:12",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7089,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "手机版PS（没错，就是adobe的）可以还原出来吗，或者Canva可以把它找出来吗",
+      "time": "2022-03-24 01:03:18",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7230,
+      "author": {
+        "id": 440,
+        "username": "xiao"
+      },
+      "content": "黄点追踪可还行，但是黄点追踪怎么在线造出来的？",
+      "time": "2022-03-27 19:40:26",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7250,
+      "author": {
+        "id": 368,
+        "username": "WHOAMI"
+      },
+      "content": "打出来然后扫一遍",
+      "time": "2022-03-27 22:13:12",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7251,
+      "author": {
+        "id": 440,
+        "username": "xiao"
+      },
+      "content": "wzl，看我QQ",
+      "time": "2022-03-27 22:15:08",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7322,
+      "author": {
+        "id": 708,
+        "username": "偷砧板的小浣熊"
+      },
+      "content": "所以这道题现在有答案了吗（",
+      "time": "2022-03-29 23:05:09",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7502,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "我当时是先把亮度调暗，再加一行字，再把亮度调回来，全程手机操作……难不成是出了什么bug？",
+      "time": "2022-04-22 17:07:20",
+      "state": 0,
+      "reply": 7322
+    },
+    {
+      "id": 7503,
+      "author": {
+        "id": 42,
+        "username": "两宽"
+      },
+      "content": "抱歉啊被盗号了这么晚才回你……",
+      "time": "2022-04-22 17:07:44",
+      "state": 0,
+      "reply": 7322
+    },
+    {
+      "id": 7849,
+      "author": {
+        "id": 49,
+        "username": "倒霉熊"
+      },
+      "content": "不清楚，我记得亮度图我是第一个试的",
+      "time": "2022-07-09 14:33:35",
+      "state": 0,
+      "reply": 7502
+    }
+  ]
+}

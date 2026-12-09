@@ -1,0 +1,322 @@
+{
+  "id": 11929,
+  "title": "编程社团面试题",
+  "content": "~~出完题我感觉我们社团大概是没人了~~\n\n满足以下任意要求可以成为我们社团的**联合创始人**\n\n1. 从Python3和前端部分任选5题回答正确\n2. 从Python3部分任选3题或前端部分任选4题回答正确（不可混选）\n3. 正确回答其它相关知识简答部分的10题\n4. 从Python3和前端部分任选4题回答正确，正确回答其它相关知识简答部分的5题\n5. 从Python3和前端部分任选3题回答正确，正确回答其它相关知识简答部分的7题\n\n从所有题目中任选五道题作答，即可加入我们开发团队一起贡献代码/学习。\n\n> 虽然我们是一个项目社团，但是也会对必要知识做讲授！\n\n## Python3\n\n### 1. 请阅读程序，说出程序的输出\n\n```python\na, b, c = 1, 2, 3\ndef main(a):\n    b = a\n    return a\nprint(main(100), b)\n```\n\n- A. 1 2\n- B. 100 2\n- C. 1 100\n- D. 100 100\n\n### 2. 请阅读程序，说出程序的输出\n\n```python\nclass A:\n    chinese = '你好'\n    english = 'Hello'\n    def __init__(self, chinese):\n        self.chinese = chinese\n\na = A('晚上好')\na.chinese = '早上好'\nprint(a.chinese, a.english)\n```\n\n- A. 你好 Hello\n- B. 早上好 Hello\n- C. 晚上好 Hello\n- D. 早上好 晚上好\n### 3. 请阅读程序，说出程序的输出\n\n```python\nclass Father:\n    id: int\n    name: str\n    living: bool\n    def __str__(self):\n        return f\"{self.name}\"\n\nclass Son(Father):\n    age: int\n    def __init__(self, name):\n        self.name = name\n\na = Son('QA瓜田')\nprint(a)\n```\n\n输出：_________\n\n### 4. 请阅读程序，说出程序的输出\n\n这道题太难了我也不会、、大家图一乐吧[破涕为笑]\n\n```python\n# a.py\n\nx = 1\n\ndef print_x():\n    print(x)\n\ndef plus_x():\n    global x\n    x += 1\n\n```\n\n```python\n# b.py\n\nimport a\nfrom a import print_x, x, plus_x\n\na.x = 10\nprint_x()\nplus_x()\nprint(x, a.x)\nprint_x()\n```\n\n## 前端\n\n### 1. 请读下方HTML+CSS代码，绘制出其渲染出的\n\n（防国家一级抬杠运动员）设备UA：Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/102.0.5005.63 Safari/537.36；可用渲染屏幕尺寸：1920*1080像素\n\n```html\n<html>\n    <head>\n        <style>\n            div {\n                background-color: lightgrey;\n                width: 300px;\n                border: 5px solid green;\n                padding: 25px;\n                margin: 425px;\n            }\n        </style>\n    </head>\n    <body>\n        <h2>盒子模型演示</h2>\n\n        <p>\n            CSS盒模型本质上是一个盒子，封装周围的HTML元素。\n            它包括：边距，边框，填充，和实际内容。\n        </p>\n\n        <div>这里是盒子内的实际内容。</div>\n    </body>\n</html>\n```\n\n### 2. 说出下列HTML语句的作用\n\n```html\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<link rel=\"stylesheet\" href=\"https://cdn.staticfile.org/twitter-bootstrap/4.3.1/css/bootstrap.min.css\" />\n<script src=\"//cdn.yixiangzhilv.com/js/yxzl.js\" type=\"module\"></script>\n```\n\n### 3. 说出下列路径转换为绝对路径后的值\n\n假设当前网页地址为 `https://gt.yxzl.top/test/index.html`\n\n```\n./about.html\n//cdn.yixiangzhilv.com/js/yxzl.js\n/favicon.ico\n```\n\n### 4. JS阅读程序写结果\n\n在第一个输入框中填写 `5`，第二个输入框中填写 `20`，点击“提交”按钮，请问在按钮下方会显示出什么文字？\n\n```javascript\n<input id=\"numb\" />\n<input name=\"numb\" />\n<button type=\"button\" onclick=\"myFunction()\">提交</button>\n\n<p id=\"demo\"></p>\n\n<script>\nfunction myFunction() {\n    let x, text;\n    x = document.getElementById(\"numb\").value;\n    if (isNaN(x) || x < 1 || x > 10)\n        text = \"输入错误\";\n    else\n        text = \"输入正确\";\n    document.getElementById(\"demo\").innerHTML = text;\n}\n</script>\n```\n\n- A. 输入正确\n- B. 输入错误\n- C. （空）\n- D. 无法确定\n\n### 5. JS阅读程序写结果\n\n```\nfor (let i = 0; i < 10; i++) {\n    setTimeout(() => {\n        console.log(i);\n    }, 100);\n}\n```\n\n### 6. JS阅读程序写结果（送分题）\n\n阅读代码，点击按钮后产生的行为可能是\n\n```html\n<button onclick=\"this.innerHTML=Date()\">现在的时间是?</button>\n```\n\n- A. 页面无变化\n- B. 按钮文本变为 `Fri Jun 10 2022 13:53:44 GMT+0800 (中国标准时间)`\n- C. 按钮文本变为 `1654840444000`\n- D. 按钮文本变为 `2022-06-10 13:53:44`\n\n\n## 其它相关知识简答\n\n### 云开发相关\n\n- 简述CDN的优势、使用场景和原理\n- 简述对象存储优略势\n- 以下哪些云服务商不支持未成年实名认证：阿里 腾讯 百度 华为 七牛\n- DNS解析类型有哪些\n- DNS与hosts关系\n- 以下http错误码含义：200 201 301 302 304 400 403 404 405 500 502\n- http和https区别\n- tcp和udp区别\n- HTTP头 `User-Agent` 和 `Referer` 是什么？\n- 简述跨域问题\n- 常见的HTTP请求方法？\n- 简述IP和Mac的关系和区别**（能解释清楚免试直接来副社长起步！！）**\n\n### 常识题\n- Git/Linux开发者是谁？\n- Github属于哪个科技公司？\n- SEO是什么？\n- 与其余网站主要功能不同的：开源中国 github gitlab gitee\n- API和SDK区别\n\n### Linux和运维相关\n- 提权命令是什么？\n- ls会隐藏什么样的文件？如何显示出来？\n- 简述软链接是什么\n- 以下哪个Linux发行版不内置apt-get：Ubuntu Debian Deepin CentOS\n- 以下与其余者功能不同的是：pip npm yarn yum vim\n- 以下与其余者功能不同的是：nginx tomcat mongodb Apache\n\n### Git相关\n- github克隆项目到本地可用的协议类型？\n- git协议进行推送和拉取时如何进行操作者身份认证？\n- git添加远程源站的命令\n- git分支合并和pull request\n\n### 数据和数据库\n- 关系型数据库有哪些？\n- SQL语言基本主句操作（增删改查）\n- 非关系型数据库有哪些？\n- redis用途？\n- 简述json数据类型的结构和用途",
+  "create_time": "2022-06-10 01:37:38",
+  "update_time": "2022-06-10 07:57:50",
+  "state": -3,
+  "author": {
+    "id": 5,
+    "username": "dw"
+  },
+  "comments": [
+    {
+      "id": 7683,
+      "author": {
+        "id": 256,
+        "username": "Iron_Grey_"
+      },
+      "content": "1没有加global",
+      "time": "2022-06-10 02:45:32",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7684,
+      "author": {
+        "id": 33,
+        "username": "zzmz"
+      },
+      "content": "1",
+      "time": "2022-06-10 08:02:57",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7685,
+      "author": {
+        "id": 1091,
+        "username": "test114514"
+      },
+      "content": "python第一题，D，100 100",
+      "time": "2022-06-10 08:04:13",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7686,
+      "author": {
+        "id": 1091,
+        "username": "test114514"
+      },
+      "content": "第二题 早上好 Hello",
+      "time": "2022-06-10 08:05:43",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7687,
+      "author": {
+        "id": 1091,
+        "username": "test114514"
+      },
+      "content": "python 密码QA瓜田",
+      "time": "2022-06-10 08:06:33",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7688,
+      "author": {
+        "id": 1091,
+        "username": "test114514"
+      },
+      "content": "python第三题答案QA瓜田",
+      "time": "2022-06-10 08:06:54",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7689,
+      "author": {
+        "id": 1091,
+        "username": "test114514"
+      },
+      "content": "云开发最后一题\n  最近参加一个考试，总是遇到mac地址的相关问题，于是在网上做一个知识整理，记得这些知识还是大二的时候学的，已经基本还回给黄沛杰老师了，不过很感谢他耐心又负责地教导我们计算机组成原理的知识，起码还是记得他曾经给我们带来很多美好的大学记忆。\nMAC地址和IP地址的区别与联系\n简单地说：ip地址是服务商给你的，mac地址是你的网卡物理地址。\n",
+      "time": "2022-06-10 08:16:24",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7690,
+      "author": {
+        "id": 1091,
+        "username": "test114514"
+      },
+      "content": "\n　　一、IP地址\n\n　　对于IP地址，相信大家都很熟悉，即指使用TCP/IP协议指定给主机的32位地址。IP地址由用点分隔开的4个8八位组构成，如192.168.0.1就是一个IP地址，这种写法叫点分十进制格式。IP地址由网络地址和主机地址两部分组成，分配给这两部分的位数随地址类（A类、B类、C类等）的不同而不同。网络地址用于路由选择，而主机地址用于在网络或子网内部寻找一个单独的主机。一个IP地址使得将来自源地址的数据通过路由而传送到目的地址变为可能。",
+      "time": "2022-06-10 08:16:37",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7691,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "\n　　二、MAC地址\n\n　　对于MAC地址，由于我们不直接和它接触，所以大家不一定很熟悉。在OSI（Open System Interconnection，开放系统互连）7层网络协议（物理层，数据链路层，网络层，传输层，会话层，表示层，应用层）参考模型中，第二层为数据链路层（Data Link）。",
+      "time": "2022-06-10 08:18:31",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7692,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "它包含两个子层，上一层是逻辑链路控制（LLC：Logical Link Control），下一层即是我们前面所提到的MAC（Media Access Control）层，即介质访问控制层。所谓介质（Media），是指传输信号所通过的多种物理环境。常用网络介质包括电缆（如：双绞线，同轴电缆，光纤），还有微波、激光、红外线等，有时也称介质为物理介质。",
+      "time": "2022-06-10 08:18:44",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7693,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "MAC地址也叫物理地址、硬件地址或链路地址，由网络设备制造商生产时写在硬件内部。这个地址与网络无关，也即无论将带有这个地址的硬件（如网卡、集线器、路由器等）接入到网络的何处，它都有相同的MAC地址，MAC地址一般不可改变，不能由用户自己设定。\n",
+      "time": "2022-06-10 08:19:00",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7694,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "三、MAC地址的长度、表示方法、分配方法及其唯一性\n\n　　MAC地址的长度为48位（6个字节），通常表示为12个16进制数，每2个16进制数之间用冒号隔开，如：08:00:20:0A:8C:6D就是一个MAC地址，其中前6位16进制数08:00:20代表网络硬件制造商的编号，它由IEEE（Istitute of Electrical and Electronics Engineers，电气与电子工程师协会）分配，而后3位16进制数0A:8C:6D代表该制造商所制造的某个网络产品（如网卡）的系列号。\n",
+      "time": "2022-06-10 08:19:25",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7695,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "每个网络制造商必须确保它所制造的每个以太网设备都具有相同的前三字节以及不同的后三个字节。这样就可保证世界上每个以太网设备都具有唯一的MAC地址。",
+      "time": "2022-06-10 08:19:29",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7696,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "　四、IP地址与MAC地址在互连网中的作用\n\n　　既然每个以太网设备在出厂时都有一个唯一的MAC地址了，那为什么还需要为每台主机再分配一个IP地址呢？或者说为什么每台主机都分配唯一的IP地址了，为什么还要在网络设备（如网卡，集线器，路由器等）生产时内嵌一个唯一的MAC地址呢？主要原因有以下几点：",
+      "time": "2022-06-10 08:19:43",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7697,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "（1）IP地址的分配是根据网络的拓朴结构，而不是根据谁制造了网络设置。若将高效的路由选择方案建立在设备制造商的基础上而不是网络所处的拓朴位置基础上，这种方案是不可行的。",
+      "time": "2022-06-10 08:19:54",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7698,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "2）当存在一个附加层的地址寻址时，设备更易于移动和维修。例如，如果一个以太网卡坏了，可以被更换，而无须取得一个新的IP地址。如果一个IP主机从一个网络移到另一个网络，可以给它一个新的IP地址，而无须换一个新的网卡",
+      "time": "2022-06-10 08:20:06",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7699,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "（3）无论是局域网，还是广域网中的计算机之间的通信，最终都表现为将数据包从某种形式的链路上的初始节点出发，从一个节点传递到另一个节点，最终传送到目的节点。数据包在这些节点之间的移动都是由ARP（Address Resolution Protocol：地址解析协议）负责将IP地址映射到MAC地址上来完成的。下面我们来通过一个例子看看IP地址和MAC地址是怎样结合来传送数据包的。\n",
+      "time": "2022-06-10 08:20:21",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7700,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "　　假设网络上要将一个数据包（名为PAC）由北京的一台主机（名称为A，IP地址为IP_A，MAC地址为MAC_A）发送到华盛顿的一台主机（名称为B，IP地址为IP_B，MAC地址为MAC_B）。这两台主机之间不可能是直接连接起来的，因而数据包在传递时必然要经过许多中间节点（如路由器，服务器等等），我们假定在传输过程中要经过C1、C2、C3（其MAC地址分别为M1，M2，M3）三个节点。",
+      "time": "2022-06-10 08:20:47",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7701,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "A在将PAC发出之前，先发送一个ARP请求，找到其要到达IP_B所必须经历的第一个中间节点C1的MAC地址M1，然后在其数据包中封装（Encapsulation）这些地址：IP_A、IP_B，MAC_A和M1。当PAC传到C1后，再由ARP根据其目的IP地址IP_B，找到其要经历的第二个中间节点C2的MAC地址M2，然后再将带有M2的数据包传送到C2。",
+      "time": "2022-06-10 08:20:50",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7702,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "如此类推，直到最后找到带有IP地址为IP_B的B主机的地址MAC_B，最终传送给主机B。在传输过程中，IP_A、IP_B和MAC_A不变，而中间节点的MAC地址通过ARP在不断改变（M1，M2，M3），直至目的地址MAC_B。\n",
+      "time": "2022-06-10 08:21:00",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7703,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "　综合上面所述，我们可以归纳出IP地址和MAC地址相同点是它们都唯一，不同的特点主要有：\n\n　　1. 对于网络上的某一设备，如一台计算机或一台路由器，其IP地址可变（但必须唯一），而MAC地址不可变。我们可以根据需要给一台主机指定任意的IP地址，如我们可以给局域网上的某台计算机分配IP地址为192.168.0.112 ，也可以将它改成192.168.0.200。而任一网络设备（如网卡，路由器）一旦生产出来以后，其MAC地址永远唯一且不能由用户改变。\n\n　　2. 长度不同。IP地址为32位，MAC地址为48位。\n\n",
+      "time": "2022-06-10 08:21:16",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7704,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "　　3. 分配依据不同。IP地址的分配是基于网络拓朴，MAC地址的分配是基于制造商。\n\n　　4. 寻址协议层不同。IP地址应用于OSI第三层，即网络层，而MAC地址应用在OSI第二层，即数据链路层。 数据链路层协议可以使数据从一个节点传递到相同链路的另一个节点上（通过MAC地址），",
+      "time": "2022-06-10 08:21:20",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7705,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "　　4. 寻址协议层不同。IP地址应用于OSI第三层，即网络层，而MAC地址应用在OSI第二层，即数据链路层。 数据链路层协议可以使数据从一个节点传递到相同链路的另一个节点上（通过MAC地址），而网络层协议使数据可以从一个网络传递到另一个网络上（ARP根据目的IP地址，找到中间节点的MAC地址，通过中间节点传送，从而最终到达目的网络）。\n\n\n",
+      "time": "2022-06-10 08:21:30",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7706,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "mac地址和ip地址有什么区别\n\nIP地址是指Internet协议使用的地址，而MAC地址是Ethernet协议使用的地址。IP地址与MAC地址之间并没有什么必然的联系，MAC地址是Ethernet网卡上带的地址，长度为48位。\n",
+      "time": "2022-06-10 08:21:50",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7707,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "每个Ethernet网卡生产厂家必须向IEEE组织申请一组MAC地址，在生产网卡时在网卡的串行EEPROM中写入一个唯一的MAC地址。任何两个Ethernet网卡的MAC地址，不管是哪一个厂家生产的都不应相同。Ethernet芯片厂家不必负责MAC地址的申请，MAC地址存在于每一个Ethernet包中，是Ethernet包头的组成部分，Ethernet交换机根据Ethernet包头中的MAC源地址和MAC目的地址实现包的交换和传递。",
+      "time": "2022-06-10 08:21:53",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7708,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": "\nIP地址是Internet协议地址，每个Internet包必须带有IP地址，每个Internet服务提供商（ISP）必须向有关组织申请一组IP地址，然后一般是动态分配给其用户。IP地址现是32位长，正在扩充到128位。IP地址与MAC地址无关，因为Ethernet的用户，仍然可通过Modem连接Internet，取得一个动态的IP地址，这个地址每次可以不一致。IP地址通常工作于广域网，路由器处理的就是IP地址。",
+      "time": "2022-06-10 08:22:08",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7709,
+      "author": {
+        "id": 1092,
+        "username": "test1145141919"
+      },
+      "content": " MAC地址工作于局域网，局域网之间的互连一般通过现有的公用网或专用线路，需要进行网间协议转换。可以在Ethernet上传送IP信息，此时IP地址只是Ethernet信息包数据域的一部分，Ethernet交换机或处理器看不见IP地址，只是将其作为普通数据处理。",
+      "time": "2022-06-10 08:22:11",
+      "state": 0,
+      "reply": null
+    },
+    {
+      "id": 7717,
+      "author": {
+        "id": 1083,
+        "username": "朱梓骏"
+      },
+      "content": "Mac地址是数据链路层的，IP地址是网络层；Mac地址是硬件制造商分配的，IP是网络运营商分配",
+      "time": "2022-06-10 11:56:39",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

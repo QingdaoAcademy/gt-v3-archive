@@ -1,0 +1,25 @@
+{
+  "id": 12132,
+  "title": "安利一下FydeOS",
+  "content": "经过我两天的使用\n我发现Fyde在这半年里进步还是很大的\n之前那些问题，像没有日历、安卓子系统应用间输入法切换、简陋的OOBE、缺少驱动、文件中转站（Tote），局域网共享（FyDrop），中文输入法（RIME）难用、通过LiveUSB安装时令人混淆的UI，部分自带应用无法在搜索栏搜索到等问题都解决了。动画也丝滑了很多\nFydeOS开发组身上真的很有当年MIUI的影子（很巧的是，它们俩也都是先从软件出发后来才开始做硬件的）\n来几张图欣赏一下这个优雅的系统：\n![](https://gtcdn.qdzx.icu/atc_images/1001/1668311360403Screenshot2022-11-13114637png/30)\n![](https://gtcdn.qdzx.icu/atc_images/1001/1668311341655Screenshot2022-11-13114755png/30)\n![](https://gtcdn.qdzx.icu/atc_images/1001/1668311152231imagepng/30)\n![](https://gtcdn.qdzx.icu/atc_images/1001/1668311569956imagepng/30)",
+  "create_time": "2022-11-13 03:54:48",
+  "update_time": "2022-11-13 04:22:28",
+  "state": 0,
+  "author": {
+    "id": 1001,
+    "username": "Alpha"
+  },
+  "comments": [
+    {
+      "id": 8269,
+      "author": {
+        "id": 1093,
+        "username": "Windows10000"
+      },
+      "content": "好看啊",
+      "time": "2022-11-30 05:02:57",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}

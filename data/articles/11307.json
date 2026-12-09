@@ -1,0 +1,25 @@
+{
+  "id": 11307,
+  "title": "有的时候BUG真的不是我的问题！",
+  "content": "测试站换新地址http://nextqa.yxzl.top/#/index\n\n之前那个不能修改资料等的原因：阿里云CDN服务支持的HTTP方法只有GET和POST，新版本网站启用Restful API规范依赖全部的请求方法(GET POST PUT PATCH DELETE HEAD OPTIONS)。\n\n国外的服务商有一些支持的，但是大家不翻墙访问起来会很慢肯定不能用。\n\n于是 刚刚真的打遍了全国大厂小厂的客服电话 只有DogeCloud一家把这些请求方法支持全了！大爱这个服务商的开发者们还有态度很好的客服[流泪]虽然目前这个网站用户量相对不多但是一定会越来越好！我也会尽力帮忙宣传！\n\n新版本的网站CDN自然要使用他们的啦！",
+  "create_time": "2022-03-25 10:09:44",
+  "update_time": "2022-03-25 10:09:44",
+  "state": -5,
+  "author": {
+    "id": 1,
+    "username": "test"
+  },
+  "comments": [
+    {
+      "id": 7140,
+      "author": {
+        "id": 1,
+        "username": "test"
+      },
+      "content": "而且Doge还有很高的免费额度 不说了超感动",
+      "time": "2022-03-25 18:10:57",
+      "state": 0,
+      "reply": null
+    }
+  ]
+}
